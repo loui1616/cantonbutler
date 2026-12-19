@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Canton Butler Shop</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; background: #e8eef5; color: #3d4654; font-family: "PingFang SC", "Helvetica Neue", sans-serif; }
+      .phone { width: min(390px, 100%); min-height: 100vh; margin: 0 auto; background: #f4f7fb; display: flex; flex-direction: column; }
+      main { flex: 1; padding: 14px 14px 120px; }
+      .top { display: flex; justify-content: space-between; align-items: center; }
+      .brand { color: #172033; letter-spacing: 0.14em; font-size: 11px; font-weight: 700; }
+      .langs { color: #6d7684; font-size: 13px; }
+      .langs button { width: auto; margin: 0; padding: 0; border: 0; background: none; color: #6d7684; }
+      .langs button.on { color: #1f4f8a; font-weight: 700; }
+      .hero { position: relative; margin-top: 12px; height: 168px; border-radius: 16px; overflow: hidden; background: #d5deea; }
+      .hero img { width: 100%; height: 168px; object-fit: cover; display: block; }
+      .hero-mask { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px; background: linear-gradient(180deg, rgba(15,32,56,0) 0%, rgba(15,32,56,0.74) 100%); }
+      .hero-kicker { color: #d6e6f7; font-size: 11px; letter-spacing: 0.14em; }
+      .hero h1 { margin: 6px 0 0; color: #fff; font-size: 24px; font-weight: 650; line-height: 1.2; }
+      .hero p { margin: 6px 0 0; color: #eef4fb; font-size: 13px; }
+      .credit, .lede, .zh, .foot { color: #6d7684; line-height: 1.55; }
+      .credit { margin-top: 8px; font-size: 11px; }
+      .lede { margin-top: 8px; font-size: 14px; }
+      .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 14px; }
+      .chip { padding: 12px 4px; border: 0; border-radius: 12px; background: #fff; color: inherit; }
+      .chip-en { color: #172033; font-size: 12px; font-weight: 700; }
+      .chip-zh { margin-top: 4px; color: #6d7684; font-size: 11px; }
+      .section { margin-top: 20px; color: #172033; font-size: 15px; font-weight: 700; }
+      .goods { display: flex; gap: 12px; margin-top: 10px; padding: 10px; background: #fff; border-radius: 14px; cursor: pointer; }
+      .goods-photo { width: 88px; height: 88px; border-radius: 10px; background: #eaf1f8; color: #6d7684; font-size: 11px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; flex-shrink: 0; }
+      .name { color: #172033; font-size: 16px; font-weight: 700; }
+      .zh { margin-top: 4px; font-size: 13px; }
+      .tag { display: inline-block; margin-top: 8px; padding: 2px 8px; background: #eaf1f8; color: #3d5674; font-size: 11px; border-radius: 6px; }
+      .price { margin-top: 8px; color: #1f4f8a; font-size: 16px; font-weight: 700; }
+      .draft { color: #6d7684; font-size: 12px; font-weight: 400; margin-left: 6px; }
+      .kind, .empty, .notice, .line { margin-top: 10px; padding: 14px; background: #fff; border-radius: 14px; }
+      .kicker { margin-top: 16px; color: #1f4f8a; font-size: 11px; letter-spacing: 0.14em; }
+      h1.page-title { margin: 8px 0 0; color: #172033; font-size: 28px; }
+      .notice { border-left: 3px solid #1f4f8a; color: #172033; }
+      .meta { margin-top: 16px; background: #fff; border-radius: 14px; padding: 4px 14px; }
+      .meta-row { padding: 12px 0; border-bottom: 1px solid #e4eaf2; }
+      .meta-row:last-child { border-bottom: 0; }
+      .meta-label { color: #6d7684; font-size: 12px; }
+      .meta-value { margin-top: 4px; color: #172033; }
+      label { display: block; margin-top: 14px; color: #5c6776; font-size: 13px; }
+      input, textarea { width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #d9e2ee; background: #fff; color: #172033; border-radius: 8px; }
+      button.buy { width: 100%; margin-top: 18px; margin-bottom: 24px; padding: 12px; border: 0; border-radius: 10px; background: #1f4f8a; color: #fff; font-size: 16px; font-weight: 700; }
+      nav { position: sticky; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #e4eaf2; background: #fff; }
+      nav button { margin: 0; background: transparent; color: #6d7684; padding: 14px 6px; border: 0; }
+      nav button.active { color: #1f4f8a; font-weight: 700; }
+      .row { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; }
+      .remove { width: auto; margin: 0; padding: 0; border: 0; background: none; color: #1f4f8a; }
+    </style>
+  </head>
+  <body>
+    <div class="phone">
+      <main id="app"></main>
+      <nav>
+        <button data-page="shop">Shop</button>
+        <button data-page="kinds">Collections</button>
+        <button data-page="cart">Cart</button>
+        <button data-page="orders">Orders</button>
+      </nav>
+    </div>
+    <script>
+      const app = document.getElementById("app");
+      const navButtons = [...document.querySelectorAll("nav button")];
+      const strings = {
+        en: { goodsOnly: "Objects to take home.", goodsLede: "This shop sells goods only. A butler day is booked separately.", heroLede: "Silk, craft, tea, and porcelain.", credit: "Chen Clan Ancestral Hall · Shujianyang, CC BY-SA 4.0", list: "The list", draft: "Draft price", photo: "Photograph to come", collections: "Collections", collectionsLede: "Choose by craft. The origin sits on each piece.", emptyKind: "Nothing in this collection yet.", cart: "Cart", emptyCart: "The cart is empty.", orders: "Orders", emptyOrders: "No orders yet.", remove: "Remove", total: "Total", checkout: "Checkout", confirm: "Confirm order", confirmLede: "Leave the delivery details. WeChat Pay stays closed until the merchant account is ready.", recipient: "Recipient", phone: "Phone", address: "Address", submit: "Place order", add: "Add to cart", butler: "A butler day is booked separately.", pending: "Awaiting payment", origin: "Origin", material: "Material", size: "Size", weight: "Weight", care: "Care", shipping: "Shipping", returns: "Returns", recorded: "saved" },
+        zh: { goodsOnly: "可以带走的物件。", goodsLede: "这里只卖货。管家的日子另外约。", heroLede: "丝织、手作、茶和瓷。", credit: "广州陈家祠 · Shujianyang, CC BY-SA 4.0", list: "在售", draft: "草稿价", photo: "待实拍", collections: "分类", collectionsLede: "按手艺选。产地写在每件货上。", emptyKind: "这一类还没有上架。", cart: "购物车", emptyCart: "购物车是空的。", orders: "订单", emptyOrders: "还没有订单。", remove: "移除", total: "合计", checkout: "去结算", confirm: "确认订单", confirmLede: "先记下收货信息。微信支付要等商户号开通后才能收款。", recipient: "收货人", phone: "电话", address: "地址", submit: "提交订单", add: "加入购物车", butler: "管家的日子另外约。", pending: "待支付", origin: "产地", material: "材料", size: "尺寸", weight: "重量", care: "保存", shipping: "寄送", returns: "退换", recorded: "已记下" },
+      };
+      const zhErrors = {
+        "That collection is not here.": "没有这一类。",
+        "That piece is not here.": "没有这件商品。",
+        "Please fill in recipient, phone, and address.": "请填写收货人、电话和地址。",
+        "The cart is empty.": "购物车是空的。",
+        "The cart has a piece that is no longer listed.": "购物车里有已经下架的商品。",
+        "WeChat Pay is not open yet. This order has not been charged.": "微信支付尚未开通，这笔订单还没有收款。",
+        "No such endpoint.": "没有这个接口。",
+        "The request is not valid JSON.": "请求内容不是有效的 JSON。",
+        "Request failed.": "请求失败。",
+      };
+      const state = { page: "shop", lang: localStorage.getItem("lang") || "en", kindId: "", productId: "", categories: [], products: [], orders: [], error: "", notice: "" };
+      const t = () => strings[state.lang];
+      const pick = (value) => (value && typeof value === "object" ? value[state.lang] || value.en : value || "");
+      const localize = (message) => (state.lang === "zh" ? zhErrors[message] || message : message);
+      function cart() { return JSON.parse(localStorage.getItem("cart") || "[]"); }
+      function setCart(next) { localStorage.setItem("cart", JSON.stringify(next)); }
+      async function api(path, method, body) {
+        const res = await fetch(path, { method: method || "GET", headers: body ? { "Content-Type": "application/json" } : undefined, body: body ? JSON.stringify(body) : undefined });
+        const data = await res.json();
+        if (!res.ok) throw new Error(localize(data.error || "Request failed."));
+        return data;
+      }
+      function go(page, extra) {
+        state.page = page;
+        if (extra && extra.kindId) state.kindId = extra.kindId;
+        if (extra && extra.productId) state.productId = extra.productId;
+        state.error = "";
+        render();
+      }
+      function topbar() {
+        return `<div class="top"><div class="brand">CANTON BUTLER</div><div class="langs"><button data-lang="en" class="${state.lang === "en" ? "on" : ""}">EN</button> / <button data-lang="zh" class="${state.lang === "zh" ? "on" : ""}">中文</button></div></div>`;
+      }
+      function bindLang() {
+        app.querySelectorAll("[data-lang]").forEach((button) => {
+          button.onclick = () => { state.lang = button.dataset.lang; localStorage.setItem("lang", state.lang); render(); };
+        });
+      }
+      function goodsCard(item) {
+        return `<div class="goods" data-product="${item.id}"><div class="goods-photo">${t().photo}</div><div><div class="name">${item.name.en}</div><div class="zh">${item.name.zh}</div><div class="tag">${pick(item.origin)}</div><div class="price">¥${item.price}${item.draft ? `<span class="draft">${t().draft}</span>` : ""}</div></div></div>`;
+      }
+      async function load() {
+        try {
+          state.categories = await api("/categories");
+          state.products = await api("/products");
+          state.orders = await api("/orders");
+          state.error = "";
+        } catch (error) {
+          state.error = error.message;
+        }
+        render();
+      }
+      function render() {
+        navButtons.forEach((button) => {
+          button.classList.toggle("active", button.dataset.page === state.page || (state.page === "kind" && button.dataset.page === "kinds") || ((state.page === "detail" || state.page === "checkout") && button.dataset.page === (state.page === "checkout" ? "cart" : "shop")));
+        });
+        navButtons[0].textContent = state.lang === "zh" ? "商店" : "Shop";
+        navButtons[1].textContent = state.lang === "zh" ? "分类" : "Collections";
+        navButtons[2].textContent = state.lang === "zh" ? "购物车" : "Cart";
+        navButtons[3].textContent = state.lang === "zh" ? "订单" : "Orders";
+        if (state.page === "shop") {
+          app.innerHTML = `${topbar()}<div class="hero"><img src="/images/hero.jpg" alt="Chen Clan Ancestral Hall, Guangzhou" /><div class="hero-mask"><div class="hero-kicker">CANTON BUTLER</div><h1>${t().goodsOnly}</h1><p>${t().heroLede}</p></div></div><div class="credit">${t().credit}</div><p class="lede">${t().goodsLede}</p>${state.error ? `<div class="notice">${state.error}</div>` : ""}<div class="chips">${state.categories.map((item) => `<button class="chip" data-kind="${item.id}"><div class="chip-en">${item.name.en}</div><div class="chip-zh">${item.name.zh}</div></button>`).join("")}</div><div class="section">${t().list}</div>${state.products.map((item) => goodsCard(item)).join("")}<p class="foot">${t().butler}</p>`;
+        }
+        if (state.page === "kinds") {
+          app.innerHTML = `${topbar()}<div class="kicker">COLLECTIONS</div><h1 class="page-title">${t().collections}</h1><p class="lede">${t().collectionsLede}</p>${state.categories.map((item) => `<button class="kind" data-kind="${item.id}" style="width:100%;text-align:left;color:inherit;border:0;"><div class="name">${item.name.en}</div><div class="zh">${item.name.zh}</div><p class="lede">${pick(item.lede)}</p></button>`).join("")}`;
+        }
+        if (state.page === "kind") {
+          const category = state.categories.find((item) => item.id === state.kindId);
+          const list = state.products.filter((item) => item.category === state.kindId);
+          app.innerHTML = `${topbar()}<div class="kicker">COLLECTION</div><h1 class="page-title">${category ? category.name.en : ""}</h1><div class="zh">${category ? category.name.zh : ""}</div><p class="lede">${category ? pick(category.lede) : ""}</p>${list.length ? list.map((item) => goodsCard(item)).join("") : `<div class="empty">${t().emptyKind}</div>`}`;
+        }
+        if (state.page === "detail") {
+          const item = state.products.find((entry) => entry.id === state.productId);
+          app.innerHTML = item ? `${topbar()}<div class="goods-photo" style="width:100%;height:180px;margin-top:14px;">${t().photo}</div><h1 class="page-title">${item.name.en}</h1><div class="zh">${item.name.zh}</div><p class="lede">${pick(item.summary)}</p><div class="price">¥${item.price}${item.draft ? `<span class="draft">${t().draft}</span>` : ""}</div><div class="meta">${[["origin", t().origin], ["material", t().material], ["size", t().size], ["weight", t().weight], ["care", t().care], ["shipping", t().shipping], ["returns", t().returns]].map(([key, label]) => `<div class="meta-row"><div class="meta-label">${label}</div><div class="meta-value">${pick(item[key])}</div></div>`).join("")}</div><button class="buy" id="add">${t().add}</button>` : `${topbar()}<div class="notice">No piece</div>`;
+          const add = document.getElementById("add");
+          if (add) add.onclick = () => {
+            const next = cart();
+            const found = next.find((entry) => entry.id === item.id);
+            if (found) found.qty += 1;
+            else next.push({ id: item.id, nameEn: item.name.en, nameZh: item.name.zh, price: item.price, qty: 1 });
+            setCart(next);
+            go("cart");
+          };
+        }
+        if (state.page === "cart") {
+          const items = cart();
+          const total = items.reduce((sum, item) => sum + item.price * item.qty, 0);
+          app.innerHTML = `${topbar()}<div class="kicker">CART</div><h1 class="page-title">${t().cart}</h1>${!items.length ? `<div class="empty">${t().emptyCart}</div>` : items.map((item) => `<div class="line"><div class="name">${item.nameEn}</div><div class="zh">${item.nameZh}</div><div class="row"><span>${item.qty} × ¥${item.price}</span><button class="remove" data-remove="${item.id}">${t().remove}</button></div></div>`).join("")}${items.length ? `<div class="price">${t().total} ¥${total}</div><button class="buy" id="checkout">${t().checkout}</button>` : ""}`;
+          app.querySelectorAll("[data-remove]").forEach((button) => {
+            button.onclick = () => { setCart(cart().filter((item) => item.id !== button.dataset.remove)); render(); };
+          });
+          const checkout = document.getElementById("checkout");
+          if (checkout) checkout.onclick = () => go("checkout");
+        }
+        if (state.page === "checkout") {
+          app.innerHTML = `${topbar()}<div class="kicker">CHECKOUT</div><h1 class="page-title">${t().confirm}</h1><p class="lede">${t().confirmLede}</p><label>${t().recipient}<input id="name" /></label><label>${t().phone}<input id="phone" /></label><label>${t().address}<textarea id="address"></textarea></label>${state.error ? `<div class="notice">${state.error}</div>` : ""}${state.notice ? `<div class="notice">${state.notice}</div>` : ""}<button class="buy" id="submit">${t().submit}</button>`;
+          document.getElementById("submit").onclick = async () => {
+            try {
+              const order = await api("/orders", "POST", { name: document.getElementById("name").value, phone: document.getElementById("phone").value, address: document.getElementById("address").value, items: cart() });
+              try { await api("/pay", "POST", { orderId: order.id }); state.notice = `${order.id} paid.`; }
+              catch (error) { state.notice = `${order.id} ${t().recorded}. ${error.message}`; }
+              setCart([]);
+              state.orders = await api("/orders");
+              state.error = "";
+            } catch (error) {
+              state.error = error.message;
+              state.notice = "";
+            }
+            render();
+          };
+        }
+        if (state.page === "orders") {
+          app.innerHTML = `${topbar()}<div class="kicker">ORDERS</div><h1 class="page-title">${t().orders}</h1>${state.error ? `<div class="notice">${state.error}</div>` : ""}${!state.orders.length ? `<div class="empty">${t().emptyOrders}</div>` : state.orders.map((item) => `<div class="line"><div class="name">${item.id}</div><div class="zh">${item.name} · ${item.status === "待支付" ? t().pending : item.status}</div><div class="price">¥${item.total}</div></div>`).join("")}`;
+        }
+        bindLang();
+        app.querySelectorAll("[data-kind]").forEach((button) => { button.onclick = () => go("kind", { kindId: button.dataset.kind }); });
+        app.querySelectorAll("[data-product]").forEach((card) => { card.onclick = () => go("detail", { productId: card.dataset.product }); });
+      }
+      navButtons.forEach((button) => { button.onclick = () => go(button.dataset.page); });
+      load();
+    </script>
+  </body>
+</html>

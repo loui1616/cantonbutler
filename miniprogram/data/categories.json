@@ -1,0 +1,34 @@
+[
+  {
+    "id": "silk",
+    "name": { "en": "Silk", "zh": "丝与织" },
+    "lede": {
+      "en": "Xiangyunsha, Song brocade, and silk. Look at the cloth first, then the origin and the craft.",
+      "zh": "香云纱、宋锦和丝绸。先看织物本身，再看产地和工艺。"
+    }
+  },
+  {
+    "id": "craft",
+    "name": { "en": "Handcraft", "zh": "非遗手作" },
+    "lede": {
+      "en": "Handmade pieces with a named craft and a workshop that can be written down.",
+      "zh": "只收写得清项目和工坊的手作。"
+    }
+  },
+  {
+    "id": "tea",
+    "name": { "en": "Tea", "zh": "茶与茶器" },
+    "lede": {
+      "en": "Packed tea, and the bowls used to drink it.",
+      "zh": "包装好的茶，以及喝茶用的器物。"
+    }
+  },
+  {
+    "id": "porcelain",
+    "name": { "en": "Porcelain", "zh": "瓷与陶" },
+    "lede": {
+      "en": "Porcelain and ceramics. Fragile pieces will say whether they can travel.",
+      "zh": "瓷器和陶器。易碎的器物会写清能不能寄。"
+    }
+  }
+]

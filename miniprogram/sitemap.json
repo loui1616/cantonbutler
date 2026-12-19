@@ -1,0 +1,4 @@
+{
+  "desc": "Shop pages stay out of WeChat search until the catalog is real.",
+  "rules": [{ "action": "disallow", "page": "*" }]
+}

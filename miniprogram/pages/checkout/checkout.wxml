@@ -1,0 +1,21 @@
+<view class="page page-plain">
+  <topbar bind:change="onLang" />
+  <view class="kicker">CHECKOUT</view>
+  <view class="title">{{t.confirm}}</view>
+  <view class="lede">{{t.confirmLede}}</view>
+  <view class="field">
+    <view class="label">{{t.recipient}}</view>
+    <input class="input" value="{{name}}" bindinput="onName" />
+  </view>
+  <view class="field">
+    <view class="label">{{t.phone}}</view>
+    <input class="input" value="{{phone}}" bindinput="onPhone" />
+  </view>
+  <view class="field">
+    <view class="label">{{t.address}}</view>
+    <textarea class="textarea" value="{{address}}" bindinput="onAddress"></textarea>
+  </view>
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+  <view wx:if="{{notice}}" class="notice">{{notice}}</view>
+  <button class="btn" bindtap="submit">{{t.submit}}</button>
+</view>

@@ -1,0 +1,361 @@
+export const site = {
+  name: "Canton Butler",
+  url: "https://cantonbutler.com",
+  email: "hello@cantonbutler.com",
+  instagram: "https://instagram.com/cantonbutler",
+  facebook: "",
+  youtube: "",
+  tiktok: "",
+  xiaohongshu: "",
+  wechatId: "cantonbutler",
+  whatsappE164: "",
+  whatsappPrefill:
+    "Hello Canton Butler. I am planning a trip to Canton and would like to talk about a butler.",
+  entitySentence:
+    "Canton Butler is a paid butler for travelers in Guangzhou, Foshan, Shenzhen, and Macau. Payments, reservations, translation, transport, and experiences are handled for a published fee.",
+  tagline: "A premium travel butler in southern China.",
+  eyebrow: "Guangzhou · Foshan · Shenzhen · Macau",
+  dayHours: 10,
+  prices: {
+    tripDesign: { from: 150, to: 400 },
+    dayButler: { from: 300, to: 500 },
+    remote: { amount: 79 },
+  },
+} as const;
+
+export const areaServed = ["Guangzhou", "Foshan", "Shenzhen", "Macau"] as const;
+
+export const sampleDay = {
+  title: "One day in Foshan, two adults",
+  lines: [
+    "A named host beside you for the day",
+    "Lion dance, a ceramics studio, and lunch nearby",
+    "Tickets and the meal paid by you, directly",
+    "The fee confirmed from the day rate before you pay",
+  ],
+} as const;
+
+export const priceMovers = [
+  "A day that includes Shenzhen or Macau, with the train or the border",
+  "Hours beyond the agreed day",
+  "A larger party than the one quoted",
+  "A public holiday or a Canton Fair date",
+] as const;
+
+export const services = [
+  {
+    slug: "trip-design",
+    href: "/services/trip-design/",
+    name: "Trip design",
+    menu: "A private itinerary, booked and paid.",
+  },
+  {
+    slug: "day-butler",
+    href: "/services/day-butler/",
+    name: "Day butler",
+    menu: "A host beside you, all day.",
+    flagship: true,
+  },
+  {
+    slug: "remote-support",
+    href: "/services/remote-support/",
+    name: "Remote support",
+    menu: "Before you fly, and on WhatsApp after.",
+  },
+] as const;
+
+export const navExperiences = [
+  {
+    slug: "guangzhou",
+    name: "Guangzhou",
+    href: "/experiences/guangzhou/",
+    items: [
+      { title: "Morning tea", href: "/experiences/guangzhou/yum-cha/" },
+      { title: "Shamian on foot", href: "/experiences/guangzhou/shamian/" },
+      { title: "Pearl River evening", href: "/experiences/guangzhou/pearl-river/" },
+    ],
+  },
+  {
+    slug: "foshan",
+    name: "Foshan",
+    href: "/experiences/foshan/",
+    items: [
+      { title: "Lion dance", href: "/experiences/foshan/lion-dance/" },
+      { title: "Ceramics studio", href: "/experiences/foshan/ceramics/" },
+    ],
+  },
+  {
+    slug: "shenzhen",
+    name: "Shenzhen",
+    href: "/experiences/shenzhen/",
+    items: [
+      { title: "Huaqiangbei", href: "/experiences/shenzhen/huaqiangbei/" },
+      { title: "Design studios", href: "/experiences/shenzhen/design-district/" },
+    ],
+  },
+  {
+    slug: "macau",
+    name: "Macau",
+    href: "/experiences/macau/",
+    items: [{ title: "Historic center", href: "/experiences/macau/historic-centre/" }],
+  },
+] as const;
+
+export const cities = [
+  {
+    slug: "guangzhou",
+    name: "Guangzhou",
+    menu: "Tea, arcades, Shamian, the river.",
+    h1: "A butler in Guangzhou",
+    lede: "Guangzhou is the home base. Morning tea, the arcade streets, Shamian, and an evening on the river are days we arrange with a host beside you. Restaurants and tickets are paid by you, at the venue's price, and the butler fee is the one on the price page.",
+    homeNote: "Home base for tea, arcades, Shamian, and the river.",
+    homeSpan: "lg:col-span-5",
+    ratio: "aspect-[4/5]",
+    homeOrder: 2,
+  },
+  {
+    slug: "foshan",
+    name: "Foshan",
+    menu: "Lion dance, ceramics, workshops.",
+    h1: "A butler in Foshan",
+    lede: "Foshan is the day most visitors miss. Lion dance, ceramics, and workshops sit a short ride from Guangzhou, and a host makes the studios bookable. This is the day that makes a Canton trip feel specific.",
+    homeNote: "The day most visitors miss.",
+    homeSpan: "lg:col-span-7",
+    ratio: "aspect-[4/5]",
+    homeOrder: 1,
+  },
+  {
+    slug: "shenzhen",
+    name: "Shenzhen",
+    menu: "Design, technology, Huaqiangbei.",
+    h1: "A butler in Shenzhen",
+    lede: "Shenzhen is a longer day. The high-speed train from Guangzhou is part of the plan, and the hours on the ground go to design, technology, and Huaqiangbei with a host who can ask for the right floor, the right shop, and a fair price.",
+    homeNote: "A longer day, with the train included in the plan.",
+    homeSpan: "lg:col-span-6",
+    ratio: "aspect-video",
+    homeOrder: 3,
+  },
+  {
+    slug: "macau",
+    name: "Macau",
+    menu: "One day between Portugal and China.",
+    h1: "A butler in Macau",
+    lede: "Macau is a longer day because of the border. The historic center, the Portuguese streets, and a meal are arranged with the crossing written into the schedule. The butler fee covers the host. Museums, tables, and taxis are paid by you.",
+    homeNote: "A longer day, with the border included in the plan.",
+    homeSpan: "lg:col-span-6",
+    ratio: "aspect-video",
+    homeOrder: 4,
+  },
+] as const;
+
+export const frictions = [
+  {
+    id: "paying",
+    index: "01",
+    title: "Paying",
+    body: "Cards, Alipay, deposits, and the payments that stall a day. We set them up before you land, and we stand with you when a screen is in Chinese.",
+    href: "/guides/alipay-for-foreigners/",
+  },
+  {
+    id: "booking",
+    index: "02",
+    title: "Booking",
+    body: "Many of the best tables and tickets live inside mini-programs. We place the reservation with you, at the venue's price.",
+    href: "/guides/mini-program-reservations/",
+  },
+  {
+    id: "language",
+    index: "03",
+    title: "Language",
+    body: "Menus, drivers, shopkeepers, and the occasional form. The host translates as the day moves, and tells you when something is worth a yes.",
+    href: "/guides/#practical",
+  },
+  {
+    id: "getting-around",
+    index: "04",
+    title: "Getting around",
+    body: "Metro, taxis, high-speed rail, and the border at Hong Kong or Macau. Hong Kong itself is outside the service area. The ride into Canton is part of the plan.",
+    href: "/guides/hong-kong-high-speed-rail/",
+  },
+] as const;
+
+export const entryLinks = [
+  {
+    label: "Current entry rules",
+    href: "/guides/china-visa/",
+    note: "Thirty days, 240-hour transit, or a visa issued before the flight. Read against the immigration administration in December 2026.",
+  },
+  {
+    label: "Entering and leaving",
+    href: "/guides/entering-china/",
+    note: "The stamp, Baiyun, Bao'an, the train from Hong Kong, and the Macau border.",
+  },
+] as const;
+
+export const guideCategories = [
+  {
+    id: "food",
+    name: "Food",
+    blurb: "What the four cities eat, meal by meal, including Shunde desserts.",
+    items: [
+      { label: "Eating in Canton", href: "/guides/guangzhou-food/" },
+      { label: "Double-skin milk in Shunde", href: "/guides/shunde-double-skin-milk/" },
+      { label: "Morning tea", href: "/experiences/guangzhou/yum-cha/" },
+    ],
+  },
+  {
+    id: "culture",
+    name: "Culture",
+    blurb: "Lion dance, ceramics, arcade streets, ancestral halls, Zumiao, and the diaspora towns.",
+    items: [
+      { label: "Lion dance", href: "/experiences/foshan/lion-dance/" },
+      { label: "Ceramics studio", href: "/experiences/foshan/ceramics/" },
+      { label: "Arcade streets", href: "/guides/guangzhou-arcade-streets/" },
+      { label: "Ancestral halls", href: "/guides/ancestral-halls/" },
+      { label: "Kaiping watchtowers", href: "/guides/kaiping-diaolou/" },
+      { label: "Sun Yat-sen's village", href: "/guides/zhongshan-cuiheng/" },
+    ],
+  },
+  {
+    id: "historic-places",
+    name: "Historic places",
+    blurb: "Zumiao, Liangyuan, the Nanfeng kiln, Fengjian, Shamian, and Macau's historic center.",
+    items: [
+      { label: "Zumiao", href: "/guides/zumiao/" },
+      { label: "Liangyuan", href: "/guides/liangyuan-garden/" },
+      { label: "Nanfeng Ancient Kiln", href: "/guides/nanfeng-kiln/" },
+      { label: "Fengjian", href: "/guides/fengjian-water-town/" },
+      { label: "Shamian on foot", href: "/experiences/guangzhou/shamian/" },
+      { label: "Historic center", href: "/experiences/macau/historic-centre/" },
+    ],
+  },
+  {
+    id: "hiking",
+    name: "Hiking",
+    blurb: "City hills, mountains in the bay, a Hong Kong trail, and the ranges north of Guangzhou.",
+    items: [
+      { label: "Baiyun Mountain", href: "/guides/baiyun-mountain/" },
+      { label: "Xiqiao Mountain", href: "/guides/xiqiao-mountain/" },
+      { label: "Luofu Mountain", href: "/guides/luofu-mountain/" },
+      { label: "Dinghu Mountain", href: "/guides/dinghu-mountain/" },
+      { label: "MacLehose Trail", href: "/guides/maclehose-trail/" },
+      { label: "Danxia Mountain", href: "/guides/danxia-mountain/" },
+      { label: "Yingxi Peak Forest", href: "/guides/yingxi-peak-forest/" },
+    ],
+  },
+  {
+    id: "places",
+    name: "Places",
+    blurb: "City guides, the Greater Bay, and cities a host does not work in.",
+    items: [
+      { label: "Guangzhou", href: "/places/guangzhou/" },
+      { label: "Foshan", href: "/places/foshan/" },
+      { label: "Shenzhen", href: "/places/shenzhen/" },
+      { label: "Macau", href: "/places/macau/" },
+      { label: "The Greater Bay", href: "/guides/greater-bay/" },
+      { label: "Zhuhai", href: "/guides/zhuhai/" },
+      { label: "Dongguan", href: "/guides/dongguan/" },
+    ],
+  },
+  {
+    id: "hotels",
+    name: "Hotels",
+    blurb: "Districts in Guangzhou, Foshan, Shenzhen, and Macau, foreign check-in, the fair, and hotels for a family.",
+    items: [
+      { label: "Where to stay in Guangzhou", href: "/guides/where-to-stay-guangzhou/" },
+      { label: "Where to stay in Foshan", href: "/guides/where-to-stay-foshan/" },
+      { label: "Which city to sleep in", href: "/guides/where-to-sleep/" },
+      { label: "Foreign passports at check-in", href: "/guides/hotels-foreign-passport/" },
+      { label: "Where to stay for the Canton Fair", href: "/guides/where-to-stay-canton-fair/" },
+      { label: "Where to stay in Shenzhen", href: "/guides/where-to-stay-shenzhen/" },
+      { label: "Where to stay in Macau", href: "/guides/where-to-stay-macau/" },
+      { label: "Family hotels", href: "/guides/family-hotels/" },
+      { label: "Smaller hotels in Guangzhou", href: "/guides/boutique-hotels-guangzhou/" },
+    ],
+  },
+  {
+    id: "itineraries",
+    name: "Itineraries",
+    blurb: "How the days fit together.",
+    items: [
+      { label: "Ten days in Canton", href: "/guides/ten-days-guangzhou-foshan-shenzhen/" },
+      { label: "Foshan, often skipped", href: "/guides/foshan-overlooked/" },
+    ],
+  },
+  {
+    id: "getting-around",
+    name: "Getting around",
+    blurb: "The train in from Hong Kong.",
+    items: [{ label: "Hong Kong by high-speed rail", href: "/guides/hong-kong-high-speed-rail/" }],
+  },
+  {
+    id: "practical",
+    name: "Practical",
+    blurb: "The border rules, paying, weather, and a working phone.",
+    items: [
+      { label: "Current entry rules", href: "/guides/china-visa/" },
+      { label: "Entering and leaving", href: "/guides/entering-china/" },
+      { label: "Paying in China", href: "/guides/alipay-for-foreigners/" },
+      { label: "Climate", href: "/guides/climate/" },
+      { label: "Mini-program reservations", href: "/guides/mini-program-reservations/" },
+      { label: "An eSIM for China", href: "/guides/china-esim/" },
+      { label: "Is China safe?", href: "/guides/is-china-safe/" },
+      { label: "The Canton Fair", href: "/guides/canton-fair/" },
+      { label: "Do you need a butler?", href: "/guides/do-you-need-a-butler/" },
+    ],
+  },
+] as const;
+
+export function guideCategoryHref(category: (typeof guideCategories)[number]) {
+  return category.items.length === 1 ? category.items[0].href : `/guides/#${category.id}`;
+}
+
+export type GuideCategory = (typeof guideCategories)[number]["name"];
+
+export const faqs = [
+  {
+    question: "What does the day rate include?",
+    answer:
+      "The host, for up to 10 hours: translation, reservations made with you, and the plan for moving through the city. Admission, meals, shopping, and hotels are paid by you, to those businesses.",
+  },
+  {
+    question: "How is the butler fee paid?",
+    answer:
+      "The fee is confirmed on WhatsApp before you pay it. It is separate from anything you buy during the day. Supplier bills are paid by you directly.",
+  },
+  {
+    question: "Which cities do you cover?",
+    answer:
+      "Guangzhou, Foshan, Shenzhen, and Macau. Shenzhen and Macau are longer days because of the train or the border. Hong Kong is outside the service area.",
+  },
+  {
+    question: "What if I only need help before the flight?",
+    answer:
+      "Remote support is $79 for one case: payments, an eSIM, or reservations, plus WhatsApp cover on the trip dates you book.",
+  },
+  {
+    question: "How quickly do you reply?",
+    answer:
+      "We reply within 24 hours. A date is held only once both sides have confirmed it in the chat.",
+  },
+] as const;
+
+export function usd(amount: number) {
+  return `$${amount.toLocaleString("en-US")}`;
+}
+
+export function whatsappUrl() {
+  if (!site.whatsappE164) return "";
+  const text = encodeURIComponent(site.whatsappPrefill);
+  return `https://wa.me/${site.whatsappE164}?text=${text}`;
+}
+
+export function citiesForHome() {
+  return [...cities].sort((a, b) => a.homeOrder - b.homeOrder);
+}
+
+export function servicePriceLabel(slug: string) {
+  if (slug === "trip-design") return `From ${usd(site.prices.tripDesign.from)}`;
+  if (slug === "day-butler") return `From ${usd(site.prices.dayButler.from)}`;
+  return usd(site.prices.remote.amount);
+}

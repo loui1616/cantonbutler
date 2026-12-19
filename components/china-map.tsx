@@ -1,0 +1,177 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { chinaCities, type ChinaCity } from "@/data/china-cities";
+import { chinaMap, type ChinaProvince } from "@/data/china-map";
+import { placeHref, placeSlug } from "@/data/place-slugs";
+import { areaServed } from "@/data/site";
+
+const hostedProvince = new Set(["Guangdong", "Macau"]);
+
+function isHosted(city: ChinaCity) {
+  return (areaServed as readonly string[]).includes(city.name);
+}
+
+function citiesFor(province: ChinaProvince) {
+  if (province.id === "Taiwan") return [];
+  if (province.region === "municipal" || province.region === "autonomous") {
+    return chinaCities.filter((city) => city.name === province.name);
+  }
+  if (province.id === "Xinjiang") {
+    return chinaCities.filter((city) => city.region === "Xinjiang" || city.region === "Xinjiang (XPCC)");
+  }
+  return chinaCities.filter((city) => city.region === province.region);
+}
+
+function sortCities(cities: ChinaCity[], published: Set<string>) {
+  return [...cities].sort((a, b) => {
+    const hosted = Number(isHosted(b)) - Number(isHosted(a));
+    if (hosted) return hosted;
+    const ready = Number(published.has(placeSlug(b))) - Number(published.has(placeSlug(a)));
+    if (ready) return ready;
+    return a.name.localeCompare(b.name);
+  });
+}
+
+function provinceFor(city: ChinaCity) {
+  if (city.region === "Xinjiang (XPCC)") return chinaMap.provinces.find((province) => province.id === "Xinjiang");
+  if (city.region === "municipal" || city.region === "autonomous") {
+    return chinaMap.provinces.find((province) => province.id === city.name);
+  }
+  return chinaMap.provinces.find((province) => province.region === city.region);
+}
+
+export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
+  const published = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
+  const [selected, setSelected] = useState("Guangdong");
+  const [hovered, setHovered] = useState<string | null>(null);
+  const [query, setQuery] = useState("");
+  const activeId = hovered ?? selected;
+  const active = chinaMap.provinces.find((province) => province.id === activeId) ?? chinaMap.provinces[0];
+  const needle = query.trim().toLowerCase();
+
+  const matches = useMemo(() => {
+    if (!needle) return [];
+    return chinaCities.filter((city) => `${city.name} ${city.zh} ${city.region}`.toLowerCase().includes(needle));
+  }, [needle]);
+
+  const listed = sortCities(needle ? matches : citiesFor(active), published);
+  const hostedHere = listed.some((city) => isHosted(city));
+
+  return (
+    <div className="flex h-[min(34rem,calc(100vh-11rem))] min-w-0 flex-1 overflow-hidden border border-line bg-paper text-ink shadow-[0_16px_40px_rgba(0,0,0,0.35)]">
+      <div className="flex w-[min(16rem,42%)] shrink-0 flex-col border-r border-line">
+        <div className="border-b border-line px-4 py-3">
+          <p className="text-[12px] uppercase tracking-[0.16em] text-stone">Cities</p>
+          <p className="mt-1 text-[13px] leading-snug text-stone">A host works in Guangzhou, Foshan, Shenzhen, and Macau.</p>
+          <input
+            value={query}
+            onChange={(event) => {
+              const value = event.target.value;
+              setQuery(value);
+              const next = value.trim().toLowerCase();
+              if (!next) return;
+              const found = chinaCities.find((city) => `${city.name} ${city.zh} ${city.region}`.toLowerCase().includes(next));
+              const province = found ? provinceFor(found) : undefined;
+              if (province) setSelected(province.id);
+            }}
+            placeholder="Search a city"
+            aria-label="Search cities"
+            className="mt-3 w-full border border-line bg-transparent px-3 py-2 text-sm text-ink outline-none placeholder:text-stone focus:border-brass"
+          />
+        </div>
+        <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3">
+          <p className="font-serif text-[28px] leading-none">{needle ? "Matches" : active.name}</p>
+          <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">
+            {hostedHere
+              ? "Open a city for its guide. A host can take the day in the cities marked hosted."
+              : `Open a city for its guide. Unpublished cities say coming soon. A host works in Guangzhou, Foshan, Shenzhen, and Macau. ${active.name} is not a hosted day.`}
+          </p>
+          {active.id === "Hong Kong" && !needle ? (
+            <Link href="/guides/hong-kong-high-speed-rail/" className="link-quiet mt-2 inline-block text-[13px] text-ink">
+              The train into Canton
+            </Link>
+          ) : null}
+          <ul className="mt-3">
+            {listed.map((city) => {
+              const ready = published.has(placeSlug(city));
+              return (
+                <li key={`${city.name}-${city.region}`}>
+                  <Link href={placeHref(city)} className="flex items-baseline justify-between gap-3 py-1.5 text-sm text-ink">
+                    <span>{city.name}</span>
+                    <span className={`text-[11px] tracking-[0.08em] uppercase ${isHosted(city) ? "text-brass" : "text-stone"}`}>
+                      {isHosted(city) ? "Hosted" : ready ? "Guide" : "Soon"}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </div>
+      <div className="relative min-w-0 flex-1 bg-ivory">
+        <svg viewBox={`0 0 ${chinaMap.width} ${chinaMap.height}`} className="h-full w-full" role="group" aria-label="China">
+          {chinaMap.provinces.map((province) => {
+            const on = province.id === activeId;
+            const hosted = hostedProvince.has(province.id);
+            const matched = needle ? matches.some((city) => provinceFor(city)?.id === province.id) : false;
+            const fill = on ? (hosted ? "#d4b483" : "#d7d0c4") : matched || hosted ? "#8a704c" : "#243033";
+            return (
+              <path
+                key={province.id}
+                d={province.d}
+                fill={fill}
+                stroke="#0c1214"
+                strokeWidth={on ? 1.6 : 0.8}
+                className="cursor-pointer outline-none focus-visible:stroke-brass"
+                role="button"
+                tabIndex={0}
+                aria-label={province.name}
+                aria-pressed={province.id === selected}
+                onMouseEnter={() => setHovered(province.id)}
+                onMouseLeave={() => setHovered(null)}
+                onFocus={() => setHovered(province.id)}
+                onBlur={() => setHovered(null)}
+                onClick={() => {
+                  setSelected(province.id);
+                  setQuery("");
+                }}
+                onKeyDown={(event) => {
+                  if (event.key !== "Enter" && event.key !== " ") return;
+                  event.preventDefault();
+                  setSelected(province.id);
+                  setQuery("");
+                }}
+              />
+            );
+          })}
+          {chinaMap.provinces
+            .filter((province) => province.small)
+            .map((province) => {
+              const on = province.id === activeId;
+              const hosted = hostedProvince.has(province.id);
+              return (
+                <circle
+                  key={`${province.id}-mark`}
+                  cx={province.cx}
+                  cy={province.cy}
+                  r={on ? 11 : 8}
+                  fill={on ? (hosted ? "#d4b483" : "#d7d0c4") : hosted ? "#d4b483" : "#a39c92"}
+                  stroke="#0c1214"
+                  strokeWidth="1.5"
+                  className="cursor-pointer"
+                  onMouseEnter={() => setHovered(province.id)}
+                  onMouseLeave={() => setHovered(null)}
+                  onClick={() => {
+                    setSelected(province.id);
+                    setQuery("");
+                  }}
+                />
+              );
+            })}
+        </svg>
+      </div>
+    </div>
+  );
+}

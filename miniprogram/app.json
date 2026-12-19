@@ -1,0 +1,33 @@
+{
+  "pages": [
+    "pages/shop/shop",
+    "pages/kinds/kinds",
+    "pages/kind/kind",
+    "pages/detail/detail",
+    "pages/cart/cart",
+    "pages/checkout/checkout",
+    "pages/orders/orders"
+  ],
+  "window": {
+    "navigationBarTitleText": "Canton Butler",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f4f7fb",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#6d7684",
+    "selectedColor": "#1f4f8a",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/shop/shop", "text": "Shop" },
+      { "pagePath": "pages/kinds/kinds", "text": "Collections" },
+      { "pagePath": "pages/cart/cart", "text": "Cart" },
+      { "pagePath": "pages/orders/orders", "text": "Orders" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,23 @@
+<view class="page page-plain">
+  <topbar bind:change="onLang" />
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+  <block wx:elif="{{product}}">
+    <view class="goods-photo" style="width:100%;height:360rpx;margin-top:20rpx;">{{t.photoSoon}}</view>
+    <view class="title">{{product.nameEn}}</view>
+    <view class="zh">{{product.nameZh}}</view>
+    <view class="lede">{{product.summaryText}}</view>
+    <view class="price">¥{{product.price}} <text class="draft" wx:if="{{product.draft}}">{{t.draft}}</text></view>
+    <view class="meta">
+      <view class="meta-row"><view class="meta-label">{{t.origin}}</view><view class="meta-value">{{product.originText}}</view></view>
+      <view class="meta-row"><view class="meta-label">{{t.material}}</view><view class="meta-value">{{product.materialText}}</view></view>
+      <view class="meta-row"><view class="meta-label">{{t.size}}</view><view class="meta-value">{{product.sizeText}}</view></view>
+      <view class="meta-row"><view class="meta-label">{{t.weight}}</view><view class="meta-value">{{product.weightText}}</view></view>
+      <view class="meta-row"><view class="meta-label">{{t.care}}</view><view class="meta-value">{{product.careText}}</view></view>
+      <view class="meta-row"><view class="meta-label">{{t.shipping}}</view><view class="meta-value">{{product.shippingText}}</view></view>
+      <view class="meta-row"><view class="meta-label">{{t.returns}}</view><view class="meta-value">{{product.returnsText}}</view></view>
+    </view>
+  </block>
+</view>
+<view class="buybar" wx:if="{{product}}">
+  <button class="btn" bindtap="add">{{t.add}}</button>
+</view>

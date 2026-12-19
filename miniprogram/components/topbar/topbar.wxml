@@ -1,0 +1,8 @@
+<view class="topbar">
+  <view class="brand">CANTON BUTLER</view>
+  <view class="langs">
+    <text class="lang {{lang === 'en' ? 'on' : ''}}" data-lang="en" bindtap="choose">EN</text>
+    <text class="split">/</text>
+    <text class="lang {{lang === 'zh' ? 'on' : ''}}" data-lang="zh" bindtap="choose">中文</text>
+  </view>
+</view>

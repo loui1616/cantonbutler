@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>集合页修正计划 · Canton Butler</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0c1214;
+        --paper: #171f22;
+        --ink: #f3eee6;
+        --soft: #d7d0c4;
+        --stone: #a39c92;
+        --line: #2a3436;
+        --brass: #d4b483;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--soft);
+        font-family: "Segoe UI", "PingFang SC", sans-serif;
+        line-height: 1.65;
+      }
+      main { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
+      .kicker { color: var(--brass); letter-spacing: 0.16em; font-size: 12px; text-transform: uppercase; }
+      h1 { margin: 12px 0 0; color: var(--ink); font-size: 40px; line-height: 1.15; font-weight: 500; }
+      h2 { margin: 48px 0 12px; color: var(--ink); font-size: 26px; font-weight: 500; }
+      h3 { margin: 28px 0 8px; color: var(--ink); font-size: 18px; font-weight: 500; }
+      p { margin: 0 0 12px; }
+      .lede { font-size: 18px; max-width: 42rem; }
+      .note, .card, li { color: var(--soft); }
+      .card {
+        margin-top: 14px;
+        padding: 18px 20px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+      }
+      .card strong { color: var(--ink); }
+      ol, ul { margin: 8px 0 0; padding-left: 1.2rem; }
+      li { margin: 8px 0; }
+      table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+      th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; vertical-align: top; }
+      th { color: var(--brass); font-weight: 500; font-size: 13px; letter-spacing: 0.04em; }
+      td:first-child, th:first-child { width: 28%; color: var(--ink); }
+      .step {
+        display: grid;
+        grid-template-columns: 64px 1fr;
+        gap: 16px;
+        margin-top: 16px;
+        padding: 18px 0;
+        border-top: 1px solid var(--line);
+      }
+      .num { color: var(--brass); font-size: 22px; }
+      .muted { color: var(--stone); font-size: 14px; }
+      a { color: var(--brass); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="kicker">Plan · not yet built</p>
+      <h1>集合页先修什么</h1>
+      <p class="lede">小程序先停在现在的白蓝版。下一步修公开站的集合页。这份计划只说明顺序和做法，还没有改页面。</p>
+
+      <h2>先看清现在的问题</h2>
+      <div class="card">
+        <strong>城市集合页已经是目录，但还不能当一座城的入口。</strong>
+        <p>佛山页写出了祖庙、梁园、南风古灶、清晖园、西樵，点进去却是祠堂通稿、西樵山、陶瓷工作室。美食卡写了顺德，链接却去广州吃饭和订座说明。纪念品、活动又重复陶瓷和舞狮。深圳只有分区、美食、酒店三张卡。澳门美食链到广州吃饭和支付页。</p>
+      </div>
+      <div class="card">
+        <strong>城市总入口太薄。</strong>
+        <p><code>/places/</code> 现在是四行名单，标题是 Open a city from the map。没有图，也看不出每座城能看什么。</p>
+      </div>
+      <div class="card">
+        <strong>酒店页内容够，形态还是长文。</strong>
+        <p>佛山住宿页已经按禅城、千灯湖、顺德、西樵、佛山西站分开写，店名和地址可核对，也不写房价。客人要往下读才能扫到分区。它适合获客，但不像集合页。</p>
+      </div>
+
+      <h2>先做什么</h2>
+      <p>先修四座城的城市集合页，并用佛山做样板。地图点进去就是这些页。酒店集合页放在城市页之后，因为酒店长文已经能用，缺的是扫读结构。</p>
+
+      <div class="step">
+        <div class="num">01</div>
+        <div>
+          <h3>先定三种页面，不再混用</h3>
+          <p>城市集合页只负责分流：这座城有什么，下一步去哪一页。分区和题目页负责写完整。单店页以后再做，一家店一页。集合页继续当目录，长文留在内页。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <div>
+          <h3>先改佛山集合页</h3>
+          <p>这是样板。页上保留短介绍和分区跳转。每张卡写出这座城真正的名字：祖庙、清晖园、顺德、舞狮、石湾陶。卡上的链接必须指向对得上的内页。还没有成页的名字，先写成卡上的说明，不假装已经有专页。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <div>
+          <h3>按同一骨架改广州、深圳、澳门</h3>
+          <p>广州补齐已有内页能撑住的栏目。深圳先把已有的华强北、设计区、住宿页收进对应卡片，没有内页的栏目继续不出现。澳门把历史城区、住宿、入境分开，不再把吃饭链到广州页充数。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <div>
+          <h3>再改城市总入口</h3>
+          <p><code>/places/</code> 改成四座城的入口卡，带现有城市图和一句这座城看什么。未完成的城市仍从地图进 Coming soon，不在总入口铺几百个空城。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">05</div>
+        <div>
+          <h3>然后做酒店集合</h3>
+          <p>加一个酒店总入口，列出四城住宿、护照入住、广交会、家庭酒店。四城住宿页改成可扫的分区集合：每个分区先写住这里是为了哪个早上，再列可核对的店名和地址。不写房价、不写空房、不做排名、不抄去哪儿的筛选条。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">06</div>
+        <div>
+          <h3>缺页按一座城、一个题目补</h3>
+          <p>顺德饮食、佛山商场、博物馆、医院，要等能写成完整内页再挂上集合页。一次只补一页。接待范围仍是广州、佛山、深圳、澳门。香港仍在范围外。</p>
+        </div>
+      </div>
+
+      <h2>佛山样板页会变成什么样</h2>
+      <table>
+        <thead>
+          <tr><th>栏目</th><th>集合页上写什么</th><th>链到哪里</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>分区</td><td>禅城、南海、顺德不是同一个早上</td><td>佛山住宿、住哪座城</td></tr>
+          <tr><td>古迹</td><td>祖庙、梁园、南风古灶、清晖园、西樵分开写名字</td><td>已有的祠堂、西樵、陶瓷页；没有专页的先只列名字和所在区</td></tr>
+          <tr><td>饮食</td><td>顺德是专程吃饭的一趟</td><td>先链现有饮食页；顺德专页做好后再换</td></tr>
+          <tr><td>文化 / 活动</td><td>舞狮看当天有没有队，龙舟只写季节</td><td>舞狮接待日</td></tr>
+          <tr><td>手信</td><td>石湾陶、盲公饼</td><td>陶瓷工作室</td></tr>
+          <tr><td>酒店</td><td>祖庙住禅城，吃饭住大良</td><td>佛山住宿、护照入住</td></tr>
+          <tr><td>商场 / 博物馆 / 医院</td><td>现在不出现</td><td>等完整内页</td></tr>
+        </tbody>
+      </table>
+
+      <h2>这次不做</h2>
+      <ul>
+        <li>不把集合页重新写成一篇长文。</li>
+        <li>不编商场、医院、酒店排名、实时房价或空房。</li>
+        <li>不把小程序商店挂到公开站。</li>
+        <li>不扩大接待城市，不把香港写成服务范围。</li>
+        <li>不先做单店页。酒店名只在已有、可公开核对的住宿页里出现。</li>
+      </ul>
+
+      <h2>你看完后怎么走</h2>
+      <p>如果这个顺序可以，下一步就只改佛山集合页，改完给你看。广州、深圳、澳门和酒店集合等佛山样板定了再动。</p>
+      <p class="muted">对照页：本地 <a href="http://127.0.0.1:3000/places/foshan/">佛山集合页</a>、<a href="http://127.0.0.1:3000/places/">城市总入口</a>、<a href="http://127.0.0.1:3000/guides/where-to-stay-foshan/">佛山住宿页</a>。</p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "xiangyunsha-scarf",
+    "category": "silk",
+    "featured": true,
+    "draft": true,
+    "name": { "en": "Xiangyunsha scarf", "zh": "香云纱巾" },
+    "summary": {
+      "en": "A draft listing for gambiered Guangdong silk. Replace the photograph, price, and workshop before sale.",
+      "zh": "香云纱草稿条目。上架前请换成真实照片、价格和工坊。"
+    },
+    "price": 680,
+    "origin": { "en": "Guangdong, to be confirmed", "zh": "广东，待确认" },
+    "material": { "en": "Xiangyunsha silk", "zh": "香云纱" },
+    "size": { "en": "To be measured", "zh": "待测量" },
+    "weight": { "en": "To be weighed", "zh": "待称重" },
+    "care": { "en": "Keep dry, away from long sun.", "zh": "保持干燥，避免长时间暴晒。" },
+    "shipping": { "en": "Mainland China first. Rate to be set.", "zh": "先做国内寄送。运费待定。" },
+    "returns": { "en": "Return rules to be written.", "zh": "退换规则待写。" }
+  },
+  {
+    "id": "song-brocade",
+    "category": "silk",
+    "featured": false,
+    "draft": true,
+    "name": { "en": "Song brocade piece", "zh": "宋锦一件" },
+    "summary": {
+      "en": "A draft listing for Song brocade. Replace the photograph, price, and origin before sale.",
+      "zh": "宋锦草稿条目。上架前请换成真实照片、价格和产地。"
+    },
+    "price": 880,
+    "origin": { "en": "To be confirmed", "zh": "待确认" },
+    "material": { "en": "Song brocade", "zh": "宋锦" },
+    "size": { "en": "To be measured", "zh": "待测量" },
+    "weight": { "en": "To be weighed", "zh": "待称重" },
+    "care": { "en": "Keep dry.", "zh": "保持干燥。" },
+    "shipping": { "en": "Mainland China first. Rate to be set.", "zh": "先做国内寄送。运费待定。" },
+    "returns": { "en": "Return rules to be written.", "zh": "退换规则待写。" }
+  },
+  {
+    "id": "handcraft-piece",
+    "category": "craft",
+    "featured": false,
+    "draft": true,
+    "name": { "en": "Handcrafted piece", "zh": "手作一件" },
+    "summary": {
+      "en": "A draft listing for a handmade object. Name the craft and the workshop before sale.",
+      "zh": "手作草稿条目。上架前请写清工艺和工坊。"
+    },
+    "price": 420,
+    "origin": { "en": "To be confirmed", "zh": "待确认" },
+    "material": { "en": "To be confirmed", "zh": "待确认" },
+    "size": { "en": "To be measured", "zh": "待测量" },
+    "weight": { "en": "To be weighed", "zh": "待称重" },
+    "care": { "en": "To be written.", "zh": "待写。" },
+    "shipping": { "en": "Mainland China first. Rate to be set.", "zh": "先做国内寄送。运费待定。" },
+    "returns": { "en": "Return rules to be written.", "zh": "退换规则待写。" }
+  },
+  {
+    "id": "packed-tea",
+    "category": "tea",
+    "featured": false,
+    "draft": true,
+    "name": { "en": "Packed tea", "zh": "包装茶" },
+    "summary": {
+      "en": "A draft listing for sealed tea. Add the tea name, packing date, and food filing before sale.",
+      "zh": "包装茶草稿条目。上架前请补茶名、包装日期和食品备案。"
+    },
+    "price": 168,
+    "origin": { "en": "To be confirmed", "zh": "待确认" },
+    "material": { "en": "Packed tea", "zh": "包装茶" },
+    "size": { "en": "To be measured", "zh": "待测量" },
+    "weight": { "en": "To be weighed", "zh": "待称重" },
+    "care": { "en": "Keep sealed, dry, and away from scent.", "zh": "密封、干燥、避味。" },
+    "shipping": { "en": "Mainland China first. Rate to be set.", "zh": "先做国内寄送。运费待定。" },
+    "returns": { "en": "Food returns to be written.", "zh": "食品退换规则待写。" }
+  },
+  {
+    "id": "tea-bowl",
+    "category": "tea",
+    "featured": false,
+    "draft": true,
+    "name": { "en": "Tea bowl", "zh": "茶盏" },
+    "summary": {
+      "en": "A draft listing for a tea bowl. Replace the photograph, price, and maker before sale.",
+      "zh": "茶盏草稿条目。上架前请换成真实照片、价格和作者。"
+    },
+    "price": 260,
+    "origin": { "en": "To be confirmed", "zh": "待确认" },
+    "material": { "en": "To be confirmed", "zh": "待确认" },
+    "size": { "en": "To be measured", "zh": "待测量" },
+    "weight": { "en": "To be weighed", "zh": "待称重" },
+    "care": { "en": "Wash by hand.", "zh": "手洗。" },
+    "shipping": { "en": "Fragile. Packing and rate to be set.", "zh": "易碎。包装和运费待定。" },
+    "returns": { "en": "Return rules to be written.", "zh": "退换规则待写。" }
+  },
+  {
+    "id": "bone-china-cup",
+    "category": "porcelain",
+    "featured": false,
+    "draft": true,
+    "name": { "en": "Bone china cup", "zh": "骨瓷杯" },
+    "summary": {
+      "en": "A draft listing for bone china. Replace the photograph, price, and maker before sale.",
+      "zh": "骨瓷草稿条目。上架前请换成真实照片、价格和作者。"
+    },
+    "price": 320,
+    "origin": { "en": "To be confirmed", "zh": "待确认" },
+    "material": { "en": "Bone china", "zh": "骨瓷" },
+    "size": { "en": "To be measured", "zh": "待测量" },
+    "weight": { "en": "To be weighed", "zh": "待称重" },
+    "care": { "en": "Wash by hand.", "zh": "手洗。" },
+    "shipping": { "en": "Fragile. Packing and rate to be set.", "zh": "易碎。包装和运费待定。" },
+    "returns": { "en": "Return rules to be written.", "zh": "退换规则待写。" }
+  }
+]

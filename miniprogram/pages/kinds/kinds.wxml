@@ -1,0 +1,13 @@
+<view class="page">
+  <topbar bind:change="onLang" />
+  <view class="kicker">COLLECTIONS</view>
+  <view class="title">{{t.collections}}</view>
+  <view class="lede">{{t.collectionsLede}}</view>
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+  <view class="kind" wx:for="{{categories}}" wx:key="id" bindtap="open" data-id="{{item.id}}">
+    <view class="index">{{item.index}}</view>
+    <view class="name">{{item.nameEn}}</view>
+    <view class="zh">{{item.nameZh}}</view>
+    <view class="lede">{{lang === 'zh' ? item.ledeZh : item.ledeEn}}</view>
+  </view>
+</view>

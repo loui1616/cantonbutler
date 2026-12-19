@@ -1,0 +1,14 @@
+{
+  "appid": "touristappid",
+  "projectname": "cantonbutler-shop",
+  "compileType": "miniprogram",
+  "libVersion": "3.8.0",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "minified": false,
+    "enhance": true
+  },
+  "miniprogramRoot": "./",
+  "description": "Replace touristappid with a test AppID for local DevTools, then with the official AppID after filing."
+}

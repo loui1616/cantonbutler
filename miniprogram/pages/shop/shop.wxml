@@ -1,0 +1,48 @@
+<view class="page">
+  <topbar bind:change="onLang" />
+
+  <view class="hero">
+    <image class="hero-photo" src="/images/hero.jpg" mode="aspectFill" />
+    <view class="hero-mask">
+      <view class="hero-kicker">CANTON BUTLER</view>
+      <view class="hero-title">{{t.goodsOnly}}</view>
+      <view class="hero-lede">{{t.heroLede}}</view>
+    </view>
+  </view>
+  <view class="credit">{{t.photoCredit}}</view>
+  <view class="lede">{{t.goodsLede}}</view>
+
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+
+  <view class="chips">
+    <view
+      class="chip"
+      wx:for="{{categories}}"
+      wx:key="id"
+      bindtap="openKind"
+      data-id="{{item.id}}"
+    >
+      <view class="chip-en">{{item.nameEn}}</view>
+      <view class="chip-zh">{{item.nameZh}}</view>
+    </view>
+  </view>
+
+  <view class="section">{{t.theList}}</view>
+  <view
+    class="goods"
+    wx:for="{{products}}"
+    wx:key="id"
+    bindtap="open"
+    data-id="{{item.id}}"
+  >
+    <view class="goods-photo">{{t.photoSoon}}</view>
+    <view class="goods-body">
+      <view class="name">{{item.nameEn}}</view>
+      <view class="zh">{{item.nameZh}}</view>
+      <view class="tag">{{lang === 'zh' ? item.originZh : item.originEn}}</view>
+      <view class="price">¥{{item.price}} <text class="draft" wx:if="{{item.draft}}">{{t.draft}}</text></view>
+    </view>
+  </view>
+
+  <view class="foot">{{t.butler}}</view>
+</view>

@@ -1,0 +1,305 @@
+page {
+  background: #f4f7fb;
+  color: #3d4654;
+  font-family: "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+}
+
+.page {
+  padding: 20rpx 24rpx 180rpx;
+}
+
+.page-plain {
+  padding-bottom: 240rpx;
+}
+
+.kicker,
+.index {
+  color: #1f4f8a;
+  font-size: 22rpx;
+  letter-spacing: 3rpx;
+}
+
+.title {
+  margin-top: 12rpx;
+  color: #172033;
+  font-size: 48rpx;
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.zh {
+  margin-top: 8rpx;
+  color: #6d7684;
+  font-size: 26rpx;
+}
+
+.lede {
+  margin-top: 14rpx;
+  color: #5c6776;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+.hero {
+  position: relative;
+  margin-top: 20rpx;
+  height: 320rpx;
+  border-radius: 24rpx;
+  overflow: hidden;
+  background: #d5deea;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 320rpx;
+}
+
+.hero-mask {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28rpx 28rpx 24rpx;
+  background: linear-gradient(180deg, rgba(15, 32, 56, 0) 0%, rgba(15, 32, 56, 0.74) 100%);
+}
+
+.hero-kicker {
+  color: #d6e6f7;
+  font-size: 20rpx;
+  letter-spacing: 3rpx;
+}
+
+.hero-title {
+  margin-top: 8rpx;
+  color: #ffffff;
+  font-size: 40rpx;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.hero-lede {
+  margin-top: 8rpx;
+  color: #eef4fb;
+  font-size: 24rpx;
+}
+
+.credit {
+  margin-top: 10rpx;
+  color: #6d7684;
+  font-size: 20rpx;
+}
+
+.chips {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20rpx;
+}
+
+.chip {
+  width: 23.5%;
+  padding: 22rpx 8rpx;
+  background: #ffffff;
+  border-radius: 18rpx;
+  text-align: center;
+}
+
+.chip-en {
+  color: #172033;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.chip-zh {
+  margin-top: 6rpx;
+  color: #6d7684;
+  font-size: 20rpx;
+}
+
+.goods {
+  display: flex;
+  margin-top: 18rpx;
+  padding: 18rpx;
+  background: #ffffff;
+  border-radius: 20rpx;
+}
+
+.goods-photo {
+  width: 176rpx;
+  height: 176rpx;
+  border-radius: 14rpx;
+  background: #eaf1f8;
+  color: #6d7684;
+  font-size: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12rpx;
+  flex-shrink: 0;
+}
+
+.goods-body {
+  flex: 1;
+  margin-left: 20rpx;
+  min-width: 0;
+}
+
+.name {
+  color: #172033;
+  font-size: 30rpx;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 12rpx;
+  margin-right: 8rpx;
+  padding: 4rpx 12rpx;
+  background: #eaf1f8;
+  color: #3d5674;
+  font-size: 20rpx;
+  border-radius: 8rpx;
+}
+
+.price {
+  margin-top: 14rpx;
+  color: #1f4f8a;
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.draft {
+  margin-left: 10rpx;
+  color: #6d7684;
+  font-size: 22rpx;
+  font-weight: 400;
+}
+
+.section {
+  margin-top: 32rpx;
+  color: #172033;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.kind {
+  margin-top: 18rpx;
+  padding: 28rpx 24rpx;
+  background: #ffffff;
+  border-radius: 20rpx;
+}
+
+.meta {
+  margin-top: 28rpx;
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 8rpx 24rpx;
+}
+
+.meta-row {
+  padding: 22rpx 0;
+  border-bottom: 1rpx solid #e4eaf2;
+}
+
+.meta-row:last-child {
+  border-bottom: 0;
+}
+
+.meta-label {
+  color: #6d7684;
+  font-size: 22rpx;
+}
+
+.meta-value {
+  margin-top: 8rpx;
+  color: #172033;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.foot {
+  margin-top: 36rpx;
+  color: #6d7684;
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+
+.empty,
+.notice {
+  margin-top: 24rpx;
+  padding: 28rpx 24rpx;
+  background: #ffffff;
+  border-radius: 18rpx;
+  color: #172033;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+.notice {
+  border-left: 6rpx solid #1f4f8a;
+}
+
+.btn {
+  margin-top: 28rpx;
+  background: #1f4f8a;
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.btn[disabled] {
+  background: #d9e2ee;
+  color: #6d7684;
+}
+
+.buybar {
+  position: sticky;
+  bottom: 0;
+  padding: 20rpx 24rpx 40rpx;
+  background: #ffffff;
+  border-top: 1rpx solid #e4eaf2;
+}
+
+.field {
+  margin-top: 24rpx;
+}
+
+.label {
+  color: #5c6776;
+  font-size: 24rpx;
+}
+
+.input,
+.textarea {
+  margin-top: 8rpx;
+  padding: 20rpx;
+  border: 1rpx solid #d9e2ee;
+  background: #ffffff;
+  color: #172033;
+  border-radius: 12rpx;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 24rpx;
+  margin-top: 16rpx;
+}
+
+.line {
+  margin-top: 18rpx;
+  padding: 24rpx;
+  background: #ffffff;
+  border-radius: 18rpx;
+}
+
+.remove {
+  color: #1f4f8a;
+}
+
+.origin {
+  margin-top: 10rpx;
+  color: #6d7684;
+  font-size: 24rpx;
+}

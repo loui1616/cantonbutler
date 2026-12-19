@@ -1,0 +1,12 @@
+<view class="page">
+  <topbar bind:change="onLang" />
+  <view class="kicker">ORDERS</view>
+  <view class="title">{{t.orders}}</view>
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+  <view wx:elif="{{!orders.length}}" class="empty">{{t.emptyOrders}}</view>
+  <view wx:for="{{orders}}" wx:key="id" class="line">
+    <view class="name">{{item.id}}</view>
+    <view class="zh">{{item.name}} · {{item.statusText}}</view>
+    <view class="price">¥{{item.total}}</view>
+  </view>
+</view>

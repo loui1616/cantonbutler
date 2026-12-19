@@ -1,0 +1,26 @@
+<view class="page">
+  <topbar bind:change="onLang" />
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+  <block wx:elif="{{category}}">
+    <view class="kicker">COLLECTION</view>
+    <view class="title">{{category.nameEn}}</view>
+    <view class="zh">{{category.nameZh}}</view>
+    <view class="lede">{{lang === 'zh' ? category.ledeZh : category.ledeEn}}</view>
+    <view wx:if="{{!products.length}}" class="empty">{{t.emptyKind}}</view>
+    <view
+      class="goods"
+      wx:for="{{products}}"
+      wx:key="id"
+      bindtap="open"
+      data-id="{{item.id}}"
+    >
+      <view class="goods-photo">{{t.photoSoon}}</view>
+      <view class="goods-body">
+        <view class="name">{{item.nameEn}}</view>
+        <view class="zh">{{item.nameZh}}</view>
+        <view class="tag">{{lang === 'zh' ? item.originZh : item.originEn}}</view>
+        <view class="price">¥{{item.price}} <text class="draft" wx:if="{{item.draft}}">{{t.draft}}</text></view>
+      </view>
+    </view>
+  </block>
+</view>

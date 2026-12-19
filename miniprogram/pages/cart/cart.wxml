@@ -1,0 +1,16 @@
+<view class="page">
+  <topbar bind:change="onLang" />
+  <view class="kicker">CART</view>
+  <view class="title">{{t.cart}}</view>
+  <view wx:if="{{!cart.length}}" class="empty">{{t.emptyCart}}</view>
+  <view wx:for="{{cart}}" wx:key="id" class="line">
+    <view class="name">{{item.nameEn}}</view>
+    <view class="zh">{{item.nameZh}}</view>
+    <view class="row">
+      <text>{{item.qty}} × ¥{{item.price}}</text>
+      <text class="remove" bindtap="remove" data-id="{{item.id}}">{{t.remove}}</text>
+    </view>
+  </view>
+  <view wx:if="{{cart.length}}" class="price">{{t.total}} ¥{{total}}</view>
+  <button class="btn" disabled="{{!cart.length}}" bindtap="checkout">{{t.checkout}}</button>
+</view>
