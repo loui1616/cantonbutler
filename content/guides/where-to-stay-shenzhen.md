@@ -25,7 +25,7 @@ Luohu is louder than a Futian tower, and it is the wrong base for a morning in S
 
 ## Nanshan and Shekou
 
-Nanshan is the west side: design, the bay, OCT, and the parks. Stay here when the first appointment is on this side. Crossing the city in the morning to save a nicer photograph of a Futian lobby is a bad trade.
+Nanshan is the west side: design, [Shenzhen Bay](/guides/shenzhen-bay/), [Nantou](/guides/nantou-ancient-city/), OCT, and the parks. Stay here when the first appointment is on this side. Crossing the city in the morning to save a nicer photograph of a Futian lobby is a bad trade.
 
 Shekou is the waterfront end of Nanshan. Hilton Shenzhen Shekou Nanhai is on Wanghai Road, near Sea World, with pools, which is why families look at it. Raffles Shenzhen faces Shenzhen Bay. Choose Shekou for the waterfront, the restaurants, and a ferry, and accept that Futian and Luohu are a ride away.
 

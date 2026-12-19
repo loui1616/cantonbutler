@@ -31,7 +31,16 @@ export default function PrivacyPage() {
         </p>
         <h2>Contact</h2>
         <p>
-          Privacy questions go to <a className="link-quiet" href={`mailto:${site.email}`}>{site.email}</a>.
+          Privacy questions go to <a className="link-quiet" href={`mailto:${site.email}`}>{site.email}</a>
+          {site.whatsappE164 ? (
+            <>
+              , or WhatsApp{" "}
+              <a className="link-quiet" href={`https://wa.me/${site.whatsappE164}`} target="_blank" rel="noreferrer">
+                {site.whatsappDisplay}
+              </a>
+            </>
+          ) : null}
+          {"."}
         </p>
       </div>
     </>

@@ -77,7 +77,7 @@ Markets are for looking and for fruit, not for a meal you assemble from samples.
 
 Foshan eats the same Cantonese food, and it has a few things of its own. A day at [Zumiao](/guides/zumiao/) or a studio can include a proper lunch nearby. It should not include a famous restaurant in Guangzhou as well. Pick the city the morning is in.
 
-Shunde, still inside Foshan, is the district people mean when they say the delta takes food seriously: fish, milk, double-skin milk, and a style of cooking that is plainer and more exact than a banquet. It is a detour from Chancheng, not a stop on the way to the temple. Go to Shunde when the meal is the reason. Stay in Chancheng when the lion dance is the reason, and eat well there without the extra ride. The dessert itself is on [double-skin milk in Shunde](/guides/shunde-double-skin-milk/). The canal village is on [Fengjian](/guides/fengjian-water-town/).
+Shunde, still inside Foshan, is the district people mean when they say the delta takes food seriously: fish, milk, double-skin milk, and a style of cooking that is plainer and more exact than a banquet. It is a detour from Chancheng, not a stop on the way to the temple. Go to Shunde when the meal is the reason. Stay in Chancheng when the lion dance is the reason, and eat well there without the extra ride. The district food page is [eating in Shunde](/guides/shunde-food/). The dessert itself is on [double-skin milk in Shunde](/guides/shunde-double-skin-milk/). The garden is [Qinghui](/guides/qinghui-garden/). The canal village is on [Fengjian](/guides/fengjian-water-town/).
 
 Blind-man cakes, 盲公饼, are a Foshan biscuit, filled and not sweet in the way a cookie is sweet. Buy a small box if you want the edible souvenir. Do not build the day around the shop.
 
@@ -93,7 +93,7 @@ Macau eats Cantonese food and a local Macanese table that came out of Portuguese
 
 The Cantonese side is roast meats, seafood, and dim sum, close to what you ate in Guangzhou, sometimes at a higher price because of the rent. The Macanese side is what you cannot get properly in Liwan: a Portuguese egg tart (葡式蛋挞), which is the one with the blistered top; a pork-chop bun (猪扒包); African chicken (非洲鸡), which is a Macanese baked chicken and not a dish from a particular African city you should quiz the cook about. Bacalhau and grilled sardines show up in the Portuguese rooms.
 
-Eat the Macanese meal on the peninsula, near the streets you are already walking on a [historic-center day](/experiences/macau/historic-centre/). Cotai has restaurants, inside large hotels, and they are a destination of their own. Do not cross back from Cotai for a tart you could have bought next to the ruins.
+Eat the Macanese meal on the peninsula, near the streets you are already walking on a [historic-center day](/experiences/macau/historic-centre/). The Macau food page is [eating in Macau](/guides/macau-food/). Cotai has restaurants, inside large hotels, and they are a destination of their own. Do not cross back from Cotai for a tart you could have bought next to the ruins.
 
 Hong Kong dollars are widely accepted in Macau. Renminbi often is too. Patacas are the local currency. The [payments page](/guides/alipay-for-foreigners/) covers the difference from a mainland QR-code day.
 

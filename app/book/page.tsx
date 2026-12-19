@@ -26,7 +26,7 @@ export default async function BookPage() {
         <p className="text-[12px] uppercase tracking-[0.14em] text-stone">Book</p>
         <h1 className="mt-4 max-w-[12em] text-[clamp(36px,4vw,56px)] leading-[1.1]">Plan my trip</h1>
         <p className="mt-6 max-w-[68ch]">
-          This page opens WhatsApp with a note to Canton Butler. The code uses the same link, for a card or a printed note.
+          This page opens WhatsApp with a note to Canton Butler. The number is {site.whatsappDisplay}. The code uses the same link, for a card or a printed note. You can also write to {site.email}.
         </p>
       </header>
       <section className="mx-auto grid max-w-[1120px] gap-10 px-6 pb-20 lg:grid-cols-[1fr_220px]">
@@ -45,11 +45,13 @@ export default async function BookPage() {
               </a>
             )}
           </div>
-          {href ? null : (
-            <p className="mt-4 max-w-[52ch] text-sm text-stone">
-              Connect a WhatsApp number in data/site.ts and this page will open the chat on its own.
-            </p>
-          )}
+          <p className="mt-4 max-w-[52ch] text-sm text-stone">
+            WhatsApp · {site.whatsappDisplay}
+            {" · "}
+            <a className="link-quiet" href={`mailto:${site.email}`}>
+              {site.email}
+            </a>
+          </p>
         </div>
         <div>
           <div

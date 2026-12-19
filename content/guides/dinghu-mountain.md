@@ -7,7 +7,7 @@ updated: "2026-12-19"
 
 ## The forest
 
-Dinghu Mountain is forest, stream, and humidity, on the north side of Zhaoqing. It was among the first national nature reserves in China, and it is a biosphere reserve. Qingyun Temple sits in that forest. You come for the trees and the path, not for a red cliff and not for a city view. [Danxia](/guides/danxia-mountain/) is the red mountain, much further north. [Baiyun](/guides/baiyun-mountain/) is the Guangzhou hill. Dinghu is the old woods of western Guangdong.
+Dinghu Mountain is forest, stream, and humidity, on the north side of [Zhaoqing](/guides/zhaoqing/). It was among the first national nature reserves in China, and it is a biosphere reserve. Qingyun Temple sits in that forest. You come for the trees and the path, not for a red cliff and not for a city view. [Danxia](/guides/danxia-mountain/) is the red mountain, much further north. [Baiyun](/guides/baiyun-mountain/) is the Guangzhou hill. Dinghu is the old woods of western Guangdong.
 
 The paths are walked, shaded, and often slick after rain. Roots and stone stay wet in the summer months. Give the mountain a morning at least, and the travel on either side. A quick photo at the gate is a different outing and does not need this page.
 

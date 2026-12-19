@@ -3,7 +3,7 @@
 import { useEffect, useId, useMemo, useRef, useState, type FormEvent, type KeyboardEvent as ReactKeyboardEvent, type MutableRefObject } from "react";
 import { createPortal } from "react-dom";
 import { chinaCities } from "@/data/china-cities";
-import { site } from "@/data/site";
+import { site, whatsappUrl } from "@/data/site";
 
 const empty = {
   name: "",
@@ -112,26 +112,25 @@ export function InquiryDialog() {
 
   const close = () => setOpen(false);
 
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const noteBody = () => {
     const people = Number(fields.people);
     if (!fields.name.trim() || !fields.email.trim() || !fields.city || !fields.dates.trim() || !fields.people.trim()) {
       setError("Add your name, email, city, dates, and how many people.");
-      return;
+      return "";
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim())) {
       setError("Use an email address we can reply to.");
-      return;
+      return "";
     }
     if (!exactCity(fields.city)) {
       setError("Choose a city from the list.");
-      return;
+      return "";
     }
     if (!Number.isInteger(people) || people < 1 || people > 30) {
       setError("Add how many people are traveling, from 1 to 30.");
-      return;
+      return "";
     }
-    const body = [
+    return [
       site.whatsappPrefill,
       "",
       `Name: ${fields.name.trim()}`,
@@ -142,10 +141,24 @@ export function InquiryDialog() {
       `People: ${people}`,
       `Note: ${fields.note.trim() || "—"}`,
     ].join("\n");
-    const href = `mailto:${site.email}?subject=${encodeURIComponent(`Trip inquiry · ${fields.city}`)}&body=${encodeURIComponent(body)}`;
-    window.location.href = href;
+  };
+
+  const send = (channel: "whatsapp" | "email") => {
+    const body = noteBody();
+    if (!body) return;
+    if (channel === "whatsapp") {
+      const href = whatsappUrl(body);
+      if (href) window.open(href, "_blank", "noopener,noreferrer");
+    } else {
+      window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(`Trip inquiry · ${fields.city}`)}&body=${encodeURIComponent(body)}`;
+    }
     setError("");
     setReady(true);
+  };
+
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    send(whatsappUrl() ? "whatsapp" : "email");
   };
 
   return (
@@ -174,7 +187,7 @@ export function InquiryDialog() {
           </button>
         </div>
         <p className="mt-4 text-sm leading-relaxed text-stone">
-          This opens an email to {site.email}. The site does not store the note.
+          This opens WhatsApp {site.whatsappDisplay} or an email to {site.email}. The site does not store the note.
         </p>
         <form className="mt-6 grid gap-4 sm:grid-cols-2" onSubmit={onSubmit}>
           <Field label="Name" value={fields.name} onChange={(name) => setFields({ ...fields, name })} autoComplete="name" />
@@ -208,11 +221,18 @@ export function InquiryDialog() {
           {error ? <p className="text-sm text-brass sm:col-span-2">{error}</p> : null}
           {ready ? (
             <p className="text-sm leading-relaxed text-ink-soft sm:col-span-2">
-              If your email app did not open, send the same note to {site.email}.
+              If WhatsApp or your email app did not open, write to {site.whatsappDisplay} or {site.email}.
             </p>
           ) : null}
-          <div className="sm:col-span-2">
+          <div className="flex flex-wrap gap-3 sm:col-span-2">
             <button type="submit" className="btn-brass">
+              Open WhatsApp
+            </button>
+            <button
+              type="button"
+              className="inline-flex h-11 items-center justify-center border border-line px-[18px] text-[12px] font-medium uppercase tracking-[0.14em] text-ink"
+              onClick={() => send("email")}
+            >
               Open email
             </button>
           </div>

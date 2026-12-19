@@ -2,47 +2,47 @@
 URL: /experiences/macau/taipa-old-town/
 Schema: Article + TouristAttraction
 Title tag: Taipa Old Town, Macau: The Village Next to the Casinos | CantonButler
-Meta: An honest two-hour walking guide to Taipa Old Town: Rua do Cunha snack street, the mint-green Taipa Houses (built 1921) and Pak Tai Temple — free to explore, minutes from the Cotai casino strip.
-Keywords: Taipa old town, Rua do Cunha, Taipa Houses, Pak Tai Temple, Taipa Village, Cotai Strip
+Meta: Honest two-hour walking guide to Taipa Old Town: Rua do Cunha, the mint-green Taipa Houses (1921), Pak Tai Temple — minutes from the Cotai strip.
+Keywords: Taipa old town, Rua do Cunha, Taipa Houses, Pak Tai Temple, Cotai Strip
 Status: DRAFT v1 (2026-12-20)
-INTENT: inspiration — free two-hour village counterpoint to a Cotai resort stay; soft Day Butler close
-TODO(user): verify before publish. Photos: Rua do Cunha day and evening; pork chop bun; cookies pounded in-shop; five green Taipa Houses; Pak Tai Temple; village-vs-casino contrast shot. Check: Taipa Houses admission and hours; temple founding date; status of named shops (Tai Lei Loi Kei, Koi Kei, Choi Heong Yuen, Mok Yee Kei); nearest LRT stop and hours; resort shuttle routes; snack prices; weekend crowds.
+INTENT: inspiration — near-free two-hour village contrast to Cotai; Day Butler close
+TODO(user): verify before publish — photos: Rua do Cunha day/evening; pork chop bun; cookies pounded in-shop; five green Taipa Houses; Pak Tai Temple; village-vs-casino shot; Wynn lake show. Facts: Taipa Houses admission/hours; temple date/hours; shop lore (Koi Kei stall origin, Tai Lei Loi Kei original shop, Mok Yee Kei); Pai Kok station exit/minutes; DSAT bus routes near Rua do Cunha (unverified — not named); shuttle routes and nearest drop-off; Wynn lake times; snack prices; weekend crowds.
 -->
 
 # Taipa Old Town: The Village Next to Vegas
 
-> Taipa Old Town is the village quarter of Taipa island, just north of Macau's Cotai casino strip: Rua do Cunha snack street, five mint-green mansions from 1921 (the Taipa Houses) and Pak Tai Temple, on an easy, free two-hour walk. Taxis from the peninsula take 15–25 minutes; light rail and free resort shuttles also serve it — check current.
+> Taipa Old Town is the village quarter of Taipa island, north of Macau's Cotai casino strip: Rua do Cunha snack street, five mint-green mansions from 1921 (the Taipa Houses) and Pak Tai Temple on one easy two-hour walk. Taxis from the peninsula take 15–25 minutes; light rail and free resort shuttles serve it — confirm timetables before setting out.
 
 ## A fishing village that refused to move
 
-Taipa was a fishing island before landfill stitched it to Coloane — and that stitched ground is Cotai, where the resort giants now stand. The casinos are literally built on the old distance between village and everything else. The village never rebuilt to match: two- and three-storey shophouses in faded pastels, tiled facades, incense smoke, scooters. From the southern lanes, the resort towers are a 10–20 minute walk away — close enough that the contrast is absurd, and the contrast is the point.
+Taipa was a fishing island before landfill stitched it to Coloane, and that stitched ground is Cotai — the strip that earned Macau its "Vegas of Asia" nickname and outgrew it. The casinos stand where open water used to separate the two islands; the village never rebuilt to match. The lanes hold on: two- and three-storey shophouses in faded pastels, incense, scooters. From the southern edge, the resort towers sit a 10–20 minute walk off — the contrast is absurd, and it's the point.
 
 ## Rua do Cunha: the snack spine
 
-Rua do Cunha is the main drag, a pedestrian street you could cross in five minutes if you didn't stop — you will stop. Almond cookies pounded flat on cast iron (Koi Kei famously began as a street stall here), the pork chop bun Tai Lei Loi Kei built its name on at its original Taipa shop, durian ice cream and serradura — the Macanese "sawdust" pudding — at Mok Yee Kei, egg tarts, peanut candy, jerky samples at every third doorway. Budget MOP 20–60 a snack (check current); graze rather than plan a meal. Two flags: half the street is souvenir-chain retail now, and weekends bring a slow-motion crush of day-trippers. Weekday late afternoon it's a different, gentler street.
+Rua do Cunha is the main drag — you could cross it in five minutes if you didn't stop, and you will stop. Koi Kei's own origin story starts at a street stall here; Tai Lei Loi Kei's pork chop bun comes from a Taipa shop billed as the original; Mok Yee Kei is the long-running stall for durian ice cream and serradura. Almond cookies get pounded flat in front of you; egg tarts, peanut candy and jerky appear at every third doorway. Snacks run MOP 20–60 — a guide only; counter prices are the truth. Two flags: half the street is souvenir-chain retail, and weekends bring a slow-motion crush — weekday late afternoon is a different, gentler street.
 
 ## The Taipa Houses: five shades of green
 
-On the village's old seafront, across a small wetland, stand the five villas of the Taipa Houses-Museum, built in 1921 for well-off Macanese families and painted that color between mint and seafoam. A couple hold period interiors of Macanese life; others rotate small exhibitions (check what's open). Entry has been free or a token fee in recent years; hours run roughly late morning to early evening — confirm both first. Honestly: come for the color and the photographs, not museum depth. On weekends you'll share the steps with wedding parties — charm or crowd, depending on you.
+On the village's old seafront, across a small wetland, stand the five 1921 villas of the Taipa Houses-Museum — homes for well-off Macanese families, painted mint green. A couple hold period interiors of Macanese life; others rotate small exhibitions. Entry has been free or a token fee, hours end early evening — confirm both on macaotourism.gov.mo first. Honestly: come for the color and the photographs, not museum depth. Facades and wetland boardwalk photograph well after the interiors close. Weekends, wedding parties share the steps.
 
 ## Pak Tai Temple
 
-North of the main street sits Pak Tai Temple, commonly dated to 1844 and credited as Taipa's oldest, raised by the fishing community to a sea deity. It's a small stop — carved stone, incense, a courtyard where locals still drop in — free to enter, donation box by the door. Five minutes that remind you whose village this was before anyone poured a foundation out of the sea.
+North of the main street, Pak Tai Temple — commonly dated to 1844, Taipa's oldest — was raised by the fishing community to a sea deity. It's a small stop: carved stone, incense, a courtyard locals still use, free to enter, donation box by the door. These five minutes remind you whose village this was before anyone poured a foundation out of the sea.
 
 ## The two-hour loop
 
-Do it in this order: temple first while it's quiet; drift down Rua do Cunha grazing; detour into the side lanes, where a newer café scene has crept in; finish at the Taipa Houses as the light goes gold. Then walk south and, in ten to twenty minutes, watch the village dissolve into Cotai — chandeliers, indoor canals, marble. Resort guests can reverse it: out for buns and cookies at dusk, back for the fountain show. Either way, the loop is free (snacks excluded) and needs no booking.
+Temple first; drift down Rua do Cunha grazing; detour into the side lanes' newer cafés; reach the Taipa Houses as the light goes gold — while they're open, for the interiors. After dark, walk south ten to twenty minutes and watch the village dissolve into Cotai — chandeliers, canals, marble — and, with luck, Wynn Palace's Performance Lake, whose free fountain shows run midday to late evening, roughly every 20–30 minutes; times shift, so check Wynn's site. The loop costs little beyond snacks: walking is free, museum entry free-or-token, nothing needs booking.
 
 ## Honest expectations
 
-Small, quick, unpretending — that's the pitch and the limit. Two hours is generous; three is padding. Chain bakeries outnumber family shops on the main street, and peak weekends feel more like a queue than a neighborhood. The Taipa Houses are photogenic more than curatorial. Chasing deep heritage? The peninsula's historic centre wins; Taipa is texture, not monuments. It suits resort guests needing air from the casinos, food-first travelers, photographers, and families (the lanes are stroller-friendly). Skip it if you want a half-day monument circuit, or weekend crowds would sour you. As an evening add-on with snacks in hand, though, it's the best-value ninety minutes in southern Macau.
+Small, quick, unpretending — that's the pitch and the limit. Two hours is generous; three is padding. Chain bakeries outnumber family shops on the main street, and peak weekends feel more like a queue than a neighborhood. The Taipa Houses are photogenic more than curatorial. Chasing deep heritage? The peninsula's historic centre wins; Taipa is texture, not monuments — skip it if that's what you came for, or if weekend crowds would sour you. It suits resort guests needing air, food-first travelers, photographers, and families (the lanes are stroller-friendly). As an evening add-on with snacks, it's an easy two hours before dinner.
 
 ## Getting there
 
-From the peninsula, taxis run roughly 15–25 minutes depending on traffic (check current); plenty of bus routes also cross the bridges. The Macau LRT loops around Taipa — ride to the stop nearest the old town and walk the last stretch (check current). Free resort shuttles link major arrival points and Cotai hotels, some near the village — check current. From the airport it's a short taxi hop. Carry small pataca notes: Hong Kong dollars are generally taken at par, changed in MOP, but snack stalls are often cash-first. Heading to Guangzhou or Shenzhen next? [Our payments guide](/guides/payments-in-china-for-foreigners/) sorts cash and QR first.
+By light rail, Pai Kok station is the closest stop to the old town, roughly a ten-minute walk; check the current map and service hours at mlm.com.mo. Taxis from the peninsula run 15–25 minutes; city buses also stop near the old town, but rather than quote shifting route numbers, we'll point you to DSAT (dsat.gov.mo) or the Bus Travel app. Free resort shuttles (no ticket needed) link the ferry terminal, the main border crossing, the airports and the resorts; none enters the village. Galaxy's drop-off is usually cited as closest, a 10–12 minute walk — confirm current routes at the resort desk. Carry small pataca notes: Hong Kong dollars are generally taken at par, but change comes back in MOP, and snack stalls are often cash-first.
 
 ## If you came to eat
 
-This village is one chapter of a bigger eating story. Our [Macau food guide](/experiences/macau/macau-food-guide/) picks up where the cookie crumbs end: old cafés on the peninsula, egg tarts in Coloane.
+Our [Macau food guide](/experiences/macau/macau-food-guide/) picks up where the cookie crumbs end: old cafés on the peninsula, egg tarts in Coloane. Heading to Guangzhou or Shenzhen next? [Our payments guide](/guides/payments-in-china-for-foreigners/) sorts cash and QR first.
 
-Want the whole thing handled — shuttle timing, queue strategy, which lane taxis can actually enter? Our Day Butler service covers Macau days like this for $300–500/day, everything handled. [Plan My Trip](WhatsApp)
+Want it handled — shuttle timing, queue strategy, which lane taxis can enter? Our Day Butler service covers Macau days like this for US$300–500/day, everything handled. [Plan My Trip](WhatsApp)

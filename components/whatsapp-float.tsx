@@ -1,20 +1,16 @@
 "use client";
 
-import { usePathname } from "next/navigation";
 import { whatsappUrl } from "@/data/site";
 
 export function WhatsAppFloat() {
-  const pathname = usePathname();
-  if (pathname.replace(/\/$/, "") === "/style-examples") return null;
-
   const href = whatsappUrl();
-  const external = Boolean(href);
 
   return (
     <a
-      href={external ? href : "/book/"}
+      href={href}
       className="whatsapp-float group fixed right-4 bottom-4 z-30 flex items-center gap-2 rounded-full bg-[#25D366] py-3 pr-3 pl-3 text-[#06210f] shadow-[0_10px_30px_rgba(0,0,0,0.35)] lg:right-6 lg:bottom-6"
-      {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
+      target="_blank"
+      rel="noreferrer"
     >
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
         <path

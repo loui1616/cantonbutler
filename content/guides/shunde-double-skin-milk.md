@@ -46,7 +46,7 @@ Go to Shunde when the meal is the reason. Stay in Chancheng when the morning is 
 
 A local saying puts the restaurants in Guangzhou and the cooks in Fengcheng. Fengcheng is the old name attached to Daliang. You do not need the saying to eat the bowl. You do need to know that Shunde is a separate ride from Zumiao.
 
-The wider food note is on [eating in Canton](/guides/guangzhou-food/). A host can put Shunde inside a Foshan day when the date and the shops are confirmed. That day is quoted from the [day butler](/services/day-butler/) rate. The bowls are paid by you, to the shop. This page is a guide. It is not a hosted day.
+The wider food note is on [eating in Shunde](/guides/shunde-food/) and [eating in Canton](/guides/guangzhou-food/). The garden in the same district is [Qinghui](/guides/qinghui-garden/). A host can put Shunde inside a Foshan day when the date and the shops are confirmed. That day is quoted from the [day butler](/services/day-butler/) rate. The bowls are paid by you, to the shop. This page is a guide. It is not a hosted day.
 
 ## Getting there
 

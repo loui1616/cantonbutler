@@ -17,11 +17,11 @@ Shangxiajiu is the long pedestrian street in Liwan, west of the old center. The 
 
 The street is a straight walk. Side lanes off it are where the ordinary shops are, and where the noise drops. If you only stay on the pedestrian spine, you have seen the signage and missed the block.
 
-[Shamian](/experiences/guangzhou/shamian/) is a short walk south. The island is a different century and a different kind of quiet. Doing both on the same morning is the sensible Liwan day. The photograph of Shangxiajiu on this site is the pedestrian street itself.
+[Shamian](/guides/shamian-island/) is a short walk south. The island is a different century and a different kind of quiet. Doing both on the same morning is the sensible Liwan day. The photograph of Shangxiajiu on this site is the pedestrian street itself.
 
 ## Enning Road
 
-Enning Road, also in Liwan, is the other lesson. The arcades here are older and more broken up. Some bays are still houses. Some were rebuilt as Yongqing Fang, a restored block of cafes and shops set into the old street. The restoration is obvious. The unrenovated bays next to it are the comparison, and they are why the street is worth the walk.
+Enning Road, also in Liwan, is the other lesson. The arcades here are older and more broken up. Some bays are still houses. Some were rebuilt as [Yongqing Fang](/guides/yongqing-fang/), a restored block of cafes and shops set into the old street. The restoration is obvious. The unrenovated bays next to it are the comparison, and they are why the street is worth the walk.
 
 Go on foot from Shangxiajiu rather than starting a new taxi ride. The distance is the point. You see how a commercial arcade and a residential one sit in the same district.
 

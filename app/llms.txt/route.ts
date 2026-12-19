@@ -52,6 +52,8 @@ export function GET() {
     "",
     "## Contact",
     `Email: ${site.email}`,
+    site.whatsappE164 ? `WhatsApp: ${site.whatsappDisplay} (https://wa.me/${site.whatsappE164})` : "",
+    site.wechatUrl ? `WeChat: ${site.wechatName} (${site.wechatUrl})` : "",
     "",
   ].join("\n");
 

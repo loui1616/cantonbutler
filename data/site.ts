@@ -7,8 +7,11 @@ export const site = {
   youtube: "",
   tiktok: "",
   xiaohongshu: "",
-  wechatId: "cantonbutler",
-  whatsappE164: "",
+  wechatName: "Amber",
+  wechatUrl: "https://u.wechat.com/EIMSnhhwkmRO-2Zg0WxtNKA?s=2",
+  wechatQr: "/wechat-qr.png",
+  whatsappE164: "8613288208130",
+  whatsappDisplay: "+86 132 8820 8130",
   whatsappPrefill:
     "Hello Canton Butler. I am planning a trip to Canton and would like to talk about a butler.",
   entitySentence:
@@ -200,18 +203,23 @@ export const guideCategories = [
     items: [
       { label: "Eating in Canton", href: "/guides/guangzhou-food/" },
       { label: "Double-skin milk in Shunde", href: "/guides/shunde-double-skin-milk/" },
+      { label: "Eating in Shunde", href: "/guides/shunde-food/" },
+      { label: "Eating in Macau", href: "/guides/macau-food/" },
       { label: "Morning tea", href: "/experiences/guangzhou/yum-cha/" },
     ],
   },
   {
     id: "culture",
     name: "Culture",
-    blurb: "Lion dance, ceramics, arcade streets, ancestral halls, Zumiao, and the diaspora towns.",
+    blurb: "Lion dance, ceramics, arcade streets, Yongqing Fang, Huaqiangbei, Dafen, and the diaspora towns.",
     items: [
       { label: "Lion dance", href: "/experiences/foshan/lion-dance/" },
       { label: "Ceramics studio", href: "/experiences/foshan/ceramics/" },
       { label: "Arcade streets", href: "/guides/guangzhou-arcade-streets/" },
+      { label: "Yongqing Fang", href: "/guides/yongqing-fang/" },
       { label: "Ancestral halls", href: "/guides/ancestral-halls/" },
+      { label: "Huaqiangbei", href: "/guides/huaqiangbei/" },
+      { label: "Dafen", href: "/guides/dafen-oil-painting-village/" },
       { label: "Kaiping watchtowers", href: "/guides/kaiping-diaolou/" },
       { label: "Sun Yat-sen's village", href: "/guides/zhongshan-cuiheng/" },
     ],
@@ -219,14 +227,21 @@ export const guideCategories = [
   {
     id: "historic-places",
     name: "Historic places",
-    blurb: "Zumiao, Liangyuan, the Nanfeng kiln, Fengjian, Shamian, and Macau's historic center.",
+    blurb: "Zumiao, Liangyuan, Shamian, the Chen Clan hall, Nantou, Dapeng, and Macau's historic center.",
     items: [
       { label: "Zumiao", href: "/guides/zumiao/" },
       { label: "Liangyuan", href: "/guides/liangyuan-garden/" },
       { label: "Nanfeng Ancient Kiln", href: "/guides/nanfeng-kiln/" },
       { label: "Fengjian", href: "/guides/fengjian-water-town/" },
-      { label: "Shamian on foot", href: "/experiences/guangzhou/shamian/" },
-      { label: "Historic center", href: "/experiences/macau/historic-centre/" },
+      { label: "Qinghui Garden", href: "/guides/qinghui-garden/" },
+      { label: "Shamian Island", href: "/guides/shamian-island/" },
+      { label: "Chen Clan Ancestral Hall", href: "/guides/chen-clan-academy/" },
+      { label: "Beijing Road", href: "/guides/beijing-road/" },
+      { label: "Temple of the Six Banyan Trees", href: "/guides/six-banyan-temple/" },
+      { label: "Nantou Ancient City", href: "/guides/nantou-ancient-city/" },
+      { label: "Dapeng Fortress", href: "/guides/dapeng-fortress/" },
+      { label: "Macau historic center", href: "/guides/macau-historic-centre/" },
+      { label: "Taipa Old Town", href: "/guides/taipa-old-town/" },
     ],
   },
   {
@@ -255,6 +270,10 @@ export const guideCategories = [
       { label: "The Greater Bay", href: "/guides/greater-bay/" },
       { label: "Zhuhai", href: "/guides/zhuhai/" },
       { label: "Dongguan", href: "/guides/dongguan/" },
+      { label: "Jiangmen", href: "/guides/jiangmen/" },
+      { label: "Huizhou", href: "/guides/huizhou/" },
+      { label: "Zhaoqing", href: "/guides/zhaoqing/" },
+      { label: "Shenzhen Bay", href: "/guides/shenzhen-bay/" },
     ],
   },
   {
@@ -344,10 +363,9 @@ export function usd(amount: number) {
   return `$${amount.toLocaleString("en-US")}`;
 }
 
-export function whatsappUrl() {
+export function whatsappUrl(text = site.whatsappPrefill) {
   if (!site.whatsappE164) return "";
-  const text = encodeURIComponent(site.whatsappPrefill);
-  return `https://wa.me/${site.whatsappE164}?text=${text}`;
+  return `https://wa.me/${site.whatsappE164}?text=${encodeURIComponent(text)}`;
 }
 
 export function citiesForHome() {

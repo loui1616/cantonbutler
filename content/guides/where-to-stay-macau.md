@@ -13,7 +13,7 @@ Macau is a separate border from the mainland. A hotel in Macau does not need a m
 
 ## The peninsula
 
-Stay on the peninsula when the reason you crossed is the historic center: Senado Square, the Ruins of St. Paul's, the old streets, and dinner within a walk. The [historic-center day](/experiences/macau/historic-centre/) is built for this base. You leave the hotel and you are already there.
+Stay on the peninsula when the reason you crossed is the historic center: Senado Square, the Ruins of St. Paul's, the old streets, and dinner within a walk. The walking guide is [Macau's historic center on foot](/guides/macau-historic-centre/). The [historic-center day](/experiences/macau/historic-centre/) is built for this base. You leave the hotel and you are already there.
 
 Hotel Central is a restored hotel on Avenida de Almeida Ribeiro, by Senado Square. Sofitel Macau at Ponte 16 is on the Inner Harbour. Mandarin Oriental Macau is on the peninsula waterfront. Pousada de São Tiago is the small hotel in the old fort at Barra, at the southern end of the peninsula. These are different prices and different kinds of building. What they share is the peninsula. Confirm the room, because peninsula rooms in older buildings are often smaller than a Cotai room at the same headline rate.
 
@@ -27,7 +27,7 @@ Cotai is the wrong base if the ruins and the old streets are the reason you came
 
 ## Taipa
 
-Taipa is the practical middle. Taipa Village has the food streets. The airport and the Taipa ferry terminal are on this side. Cotai is a short ride. The peninsula is a longer one.
+Taipa is the practical middle. [Taipa Old Town](/guides/taipa-old-town/) has the food streets. The airport and the Taipa ferry terminal are on this side. Cotai is a short ride. The peninsula is a longer one.
 
 Grand Dragon Hotel and Grandview Hotel are in central Taipa, near the old village and the light rail. Choose Taipa when you want the village in the evening and you are willing to ride to the ruins in the morning. Do not choose it because a listing said "Macau" and the photograph was a Cotai pool.
 

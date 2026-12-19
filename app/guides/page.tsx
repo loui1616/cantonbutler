@@ -39,22 +39,37 @@ export default function GuidesPage() {
               <h2 className="text-[32px] leading-none">{category.name}</h2>
               <p className="mt-3 text-sm text-stone">{category.blurb}</p>
               <ul className="mt-6 border-t border-line">
-                {category.items.map((item) => {
-                  const guide = guides.find((entry) => item.href === `/guides/${entry.slug}/`);
-                  const experience = experiences.find((entry) => item.href === `/experiences/${entry.city}/${entry.slug}/`);
-                  const title = guide?.title ?? experience?.title ?? item.label;
-                  const description = guide?.description ?? experience?.description ?? "";
-                  const meta = guide ? `Updated ${formatDate(guide.updated)}` : experience ? `${experience.duration} · with a host` : "";
-                  return (
-                    <li key={item.href} className="border-b border-line py-6">
-                      <Link href={item.href} className="font-serif text-2xl text-ink">
-                        {title}
-                      </Link>
-                      {description ? <p className="mt-3 max-w-[68ch] text-ink-soft">{description}</p> : null}
-                      {meta ? <p className="mt-3 text-sm text-stone">{meta}</p> : null}
-                    </li>
-                  );
-                })}
+                {[
+                  ...category.items
+                    .filter((item) => item.href.startsWith("/experiences/"))
+                    .map((item) => {
+                      const experience = experiences.find(
+                        (entry) => item.href === `/experiences/${entry.city}/${entry.slug}/`,
+                      );
+                      return {
+                        href: item.href,
+                        title: experience?.title ?? item.label,
+                        description: experience?.description ?? "",
+                        meta: experience ? `${experience.duration} · with a host` : "",
+                      };
+                    }),
+                  ...guides
+                    .filter((guide) => guide.category === category.name)
+                    .map((guide) => ({
+                      href: `/guides/${guide.slug}/`,
+                      title: guide.title,
+                      description: guide.description,
+                      meta: `Updated ${formatDate(guide.updated)}`,
+                    })),
+                ].map((item) => (
+                  <li key={item.href} className="border-b border-line py-6">
+                    <Link href={item.href} className="font-serif text-2xl text-ink">
+                      {item.title}
+                    </Link>
+                    {item.description ? <p className="mt-3 max-w-[68ch] text-ink-soft">{item.description}</p> : null}
+                    {item.meta ? <p className="mt-3 text-sm text-stone">{item.meta}</p> : null}
+                  </li>
+                ))}
               </ul>
             </section>
           ))}

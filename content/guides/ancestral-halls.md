@@ -17,7 +17,7 @@ The Chen Clan Ancestral Hall is in Liwan, on Zhongshan Seventh Road. It was buil
 
 The roof is the famous part: pottery figures crowded along the ridges. Inside, the halls show the same crafts at eye level, wood and brick and stone. Give it a proper hour. It is a poor stop if you are trying to tick it off between two taxi rides.
 
-There is an admission charge. It changes, so check it the week you go. The hall sits in the same district as [Shangxiajiu and Enning Road](/guides/guangzhou-arcade-streets/) and a walk from [Shamian](/experiences/guangzhou/shamian/). That is the Liwan cluster.
+There is an admission charge. It changes, so check it the week you go. The longer note on the Guangzhou building is on [Chen Clan Ancestral Hall](/guides/chen-clan-academy/). The hall sits in the same district as [Shangxiajiu and Enning Road](/guides/guangzhou-arcade-streets/), [Yongqing Fang](/guides/yongqing-fang/), and a walk from [Shamian](/guides/shamian-island/). That is the Liwan cluster.
 
 ## The Foshan Ancestral Temple
 

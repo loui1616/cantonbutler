@@ -7,7 +7,7 @@ updated: "2026-12-19"
 
 ## The mountain
 
-Luofu Mountain stands in Boluo County, Huizhou, on the east side of the Greater Bay. Feiyun Peak, the high point, is about 1,300 meters. That is a different scale from [Baiyun](/guides/baiyun-mountain/) in Guangzhou or [Xiqiao](/guides/xiqiao-mountain/) in Foshan. Those are city hills you can fold into a morning. Luofu is a mountain.
+Luofu Mountain stands in Boluo County, [Huizhou](/guides/huizhou/), on the east side of the Greater Bay. Feiyun Peak, the high point, is about 1,300 meters. That is a different scale from [Baiyun](/guides/baiyun-mountain/) in Guangzhou or [Xiqiao](/guides/xiqiao-mountain/) in Foshan. Those are city hills you can fold into a morning. Luofu is a mountain.
 
 It is also a religious site with a long Taoist history. Ge Hong, the Jin-dynasty writer and alchemist, is the name attached to it. Chongxu Temple, 冲虚观, is the hall to see if you see one hall. The ridge is the hike. The mountain is large enough that "a ticket to Luofu" can mean a zone, not a single path. For a first visit, choose the temple and the summit side and leave the other scenic spots for a second day you probably do not have.
 

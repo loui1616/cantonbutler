@@ -13,7 +13,7 @@ Zili Village is the cluster most visitors can actually walk: several towers in o
 
 ## Jiangmen, and the difference from a clan hall
 
-Kaiping is a city under Jiangmen, southwest of Guangzhou, toward the coast. Jiangmen is one of the nine mainland cities of the [Greater Bay](/guides/greater-bay/). The ride from Guangzhou is a few hours by car. It is a day, with the village as the reason.
+Kaiping is a city under Jiangmen, southwest of Guangzhou, toward the coast. The city introduction is [Jiangmen](/guides/jiangmen/). Jiangmen is one of the nine mainland cities of the [Greater Bay](/guides/greater-bay/). The ride from Guangzhou is a few hours by car. It is a day, with the village as the reason.
 
 These towers are not the [ancestral halls](/guides/ancestral-halls/) of Liwan and Foshan. A hall is a clan's ceremonial house. A diaolou is a fortified house that also shows off the decade it was built. Both are Cantonese. They answer different centuries.
 

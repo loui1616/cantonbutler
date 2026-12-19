@@ -7,7 +7,7 @@ hosted: "yes"
 updated: "2026-12-19"
 ---
 
-A hosted day stays on the Macau side of the border. It does not continue into Zhuhai. Hong Kong is outside the service area.
+A hosted day stays on the Macau side of the border. It does not continue into Zhuhai. Hong Kong is outside the service area. A guide is not a hosted day.
 
 ## Districts
 
@@ -19,14 +19,17 @@ The historic center is on the peninsula. Taipa sits between it and Cotai. Cotai 
 
 ## Historic places
 
-Senado Square, the Ruins of St. Paul's, and the old streets are a walked morning from a peninsula hotel.
+Senado Square, the Ruins of St. Paul's, and the old streets are a walked morning from a peninsula hotel. Taipa is the village walk beside Cotai.
 
-- [Historic center](/experiences/macau/historic-centre/)
+- [Macau historic center](/guides/macau-historic-centre/)
+- [Taipa Old Town](/guides/taipa-old-town/)
+- [Historic center with a host](/experiences/macau/historic-centre/)
 
 ## Food
 
 Cantonese food and the Macanese table are different menus. Eat the Macanese meal on the peninsula if you are already walking there.
 
+- [Eating in Macau](/guides/macau-food/)
 - [Eating in Canton](/guides/guangzhou-food/)
 - [Paying in China](/guides/alipay-for-foreigners/)
 

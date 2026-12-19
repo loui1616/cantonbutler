@@ -32,8 +32,6 @@ export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  if (pathname.replace(/\/$/, "") === "/style-examples") return null;
-
   const clearClose = () => {
     if (closeTimer.current !== null) window.clearTimeout(closeTimer.current);
   };

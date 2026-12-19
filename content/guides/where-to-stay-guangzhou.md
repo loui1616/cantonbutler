@@ -13,13 +13,13 @@ Four districts cover almost every trip that is actually about the city. The ques
 
 ## Liwan
 
-Stay in Liwan if the trip is [Shamian](/experiences/guangzhou/shamian/), the [arcade streets](/guides/guangzhou-arcade-streets/), and the [Chen Clan Ancestral Hall](/guides/ancestral-halls/). Shamian itself is quiet at night and a short walk from Huangsha station. The streets just north of the island are livelier, better fed, and noisier. Either works.
+Stay in Liwan if the trip is [Shamian](/guides/shamian-island/), the [arcade streets](/guides/guangzhou-arcade-streets/), [Yongqing Fang](/guides/yongqing-fang/), and the [Chen Clan Ancestral Hall](/guides/chen-clan-academy/). Shamian itself is quiet at night and a short walk from Huangsha station. The streets just north of the island are livelier, better fed, and noisier. Either works.
 
 A hotel on Shamian is the right call for a first night when you want to walk out and be on the trip immediately. It is the wrong call if every morning is a meeting in Tianhe. You will spend those mornings in a car.
 
 ## Yuexiu
 
-Yuexiu is the older middle of the city: Beijing Road, several metro lines, and a lot of Guangzhou within one or two stops. It is the practical base when the days point in different directions, including a morning on [Baiyun Mountain](/guides/baiyun-mountain/) and an evening that is not back in Liwan.
+Yuexiu is the older middle of the city: [Beijing Road](/guides/beijing-road/), the [Temple of the Six Banyan Trees](/guides/six-banyan-temple/), several metro lines, and a lot of Guangzhou within one or two stops. It is the practical base when the days point in different directions, including a morning on [Baiyun Mountain](/guides/baiyun-mountain/) and an evening that is not back in Liwan.
 
 It is louder. A room facing an arterial road will teach you that on the first night. Ask for a room off the main road, and on an upper floor if the hotel looks over a bus stop. High floor does not mean quiet if the window is a sheet of glass over an elevated expressway.
 

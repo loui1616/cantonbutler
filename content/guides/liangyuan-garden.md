@@ -27,7 +27,7 @@ Opening days and the ticket change. Check them the week you go. A closed day is 
 
 [Zumiao](/guides/zumiao/) is about a kilometre away, in the same part of Chancheng. A walk is realistic if the heat is not the day's problem. A short ride is the other choice. The useful order is the quiet garden and then the temple, or the temple first if the [lion dance](/experiences/foshan/lion-dance/) is the reason you came. Lingnan Tiandi sits between the old streets and is a lunch, not a third sight.
 
-Do not add [Xiqiao](/guides/xiqiao-mountain/) to the same day. The mountain is a whole day in Nanhai. Do not add Shunde either, unless the meal is the reason for a separate trip. [Fengjian](/guides/fengjian-water-town/) and [double-skin milk](/guides/shunde-double-skin-milk/) are Shunde, not a stop after the garden.
+Do not add [Xiqiao](/guides/xiqiao-mountain/) to the same day. The mountain is a whole day in Nanhai. Do not add Shunde either, unless the meal or [Qinghui Garden](/guides/qinghui-garden/) is the reason for a separate trip. [Fengjian](/guides/fengjian-water-town/) and [double-skin milk](/guides/shunde-double-skin-milk/) are Shunde, not a stop after Liangyuan.
 
 ## Getting there
 

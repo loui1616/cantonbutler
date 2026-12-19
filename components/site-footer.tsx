@@ -1,7 +1,6 @@
 import Link from "next/link";
-import QRCode from "qrcode";
 import type { ReactNode } from "react";
-import { cities, services, site } from "@/data/site";
+import { cities, services, site, whatsappUrl } from "@/data/site";
 
 const year = new Date().getFullYear();
 
@@ -15,13 +14,7 @@ const useful = [
   { href: "/guides/climate/", label: "Climate" },
 ] as const;
 
-export async function SiteFooter() {
-  const wechatSvg = await QRCode.toString(site.wechatId, {
-    type: "svg",
-    margin: 1,
-    color: { dark: "#0C1214", light: "#F3EEE6" },
-  });
-
+export function SiteFooter() {
   return (
     <footer className="border-t border-line bg-abyss text-ink">
       <div className="mx-auto max-w-[1280px] px-6 pb-10 pt-16 lg:pt-20">
@@ -38,7 +31,19 @@ export async function SiteFooter() {
               </RowLink>
             ))}
             <RowLink href="/pricing/">Pricing</RowLink>
-            <RowLink href="/book/">WhatsApp</RowLink>
+            {whatsappUrl() ? (
+              <a
+                className="group flex items-center gap-3 border-b border-line py-3 text-[15px] text-ink"
+                href={whatsappUrl()}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Mark />
+                <span className="transition-colors group-hover:text-brass-deep">WhatsApp</span>
+              </a>
+            ) : (
+              <RowLink href="/book/">WhatsApp</RowLink>
+            )}
           </Column>
 
           <Column title="Useful info">
@@ -61,6 +66,17 @@ export async function SiteFooter() {
               <Mark />
               {site.email}
             </a>
+            {whatsappUrl() ? (
+              <a
+                className="group flex items-center gap-3 border-b border-line py-3 text-[15px] text-ink"
+                href={whatsappUrl()}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Mark />
+                WhatsApp · {site.whatsappDisplay}
+              </a>
+            ) : null}
           </Column>
 
           <div>
@@ -90,12 +106,16 @@ export async function SiteFooter() {
               ))}
             </ul>
             <p className="mt-8 text-[13px] font-medium uppercase tracking-[0.16em] text-ink">Follow us on WeChat</p>
-            <div
-              className="mt-4 w-36 bg-[#F3EEE6] p-2 [&_svg]:h-auto [&_svg]:w-full"
-              aria-label={`WeChat QR code for ${site.wechatId}`}
-              dangerouslySetInnerHTML={{ __html: wechatSvg.replace(/<\?xml.*?\?>/, "") }}
-            />
-            <p className="mt-3 text-sm text-stone">ID · {site.wechatId}</p>
+            <a
+              className="mt-4 block w-40 bg-white p-2"
+              href={site.wechatUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Scan to add ${site.wechatName} on WeChat`}
+            >
+              <img src={site.wechatQr} alt={`WeChat QR code for ${site.wechatName}`} className="h-auto w-full" />
+            </a>
+            <p className="mt-3 text-sm text-stone">Scan to add {site.wechatName} on WeChat</p>
           </div>
         </div>
 

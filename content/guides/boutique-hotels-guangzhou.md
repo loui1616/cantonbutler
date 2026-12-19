@@ -17,7 +17,7 @@ Shamian is the island of old trading houses, shade, and the river. It is quiet a
 
 White Swan Hotel is the landmark hotel on the island, opened in 1983, on the river. It is a large hotel, not a small inn. People book it for the address and the river. Victory Hotel is the smaller historic hotel on Shamian, in an older building, the choice when you want the island and not the landmark tower. Both are used to foreign guests. Confirm the room. An older building can mean a smaller room, a view of a lane rather than the river, and less soundproofing than a new tower.
 
-Shamian works when the mornings are the island, the [arcades](/guides/guangzhou-arcade-streets/), and the [Chen Clan Ancestral Hall](/guides/ancestral-halls/). It does not work when every morning is a meeting in Tianhe.
+Shamian works when the mornings are the island, the [arcades](/guides/guangzhou-arcade-streets/), and the [Chen Clan Ancestral Hall](/guides/chen-clan-academy/). It does not work when every morning is a meeting in Tianhe.
 
 ## Liwan, off the island
 

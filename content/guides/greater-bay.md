@@ -24,9 +24,9 @@ The other seven are published here so the bay is visible in English. A guide is 
 - [Zhuhai](/guides/zhuhai/) is the city at the Macau crossing. The waterfront is an hour. The islands are another day.
 - [Dongguan](/guides/dongguan/) is the city between Guangzhou and Shenzhen. Keyuan and the fort at Humen are the reasons to stop.
 - [Zhongshan](/guides/zhongshan-cuiheng/) is Sun Yat-sen's city. Cuiheng Village is the house.
-- Jiangmen is the west side of the delta. The page for it is the [Kaiping watchtowers](/guides/kaiping-diaolou/), the World Heritage villages built with overseas money.
-- Huizhou is the east side. [Luofu Mountain](/guides/luofu-mountain/) is the Taoist range. West Lake, in Huizhou city, is a separate hour.
-- Zhaoqing is the west end. [Dinghu Mountain](/guides/dinghu-mountain/) is the forest reserve. Seven Star Crags are the lake in the city, and they are a different day.
+- [Jiangmen](/guides/jiangmen/) is the west side of the delta. Changdi is the arcade street. The [Kaiping watchtowers](/guides/kaiping-diaolou/) are a separate day.
+- [Huizhou](/guides/huizhou/) is the east side. West Lake is the hour in town. [Luofu Mountain](/guides/luofu-mountain/) is the Taoist range, and a different day.
+- [Zhaoqing](/guides/zhaoqing/) is the west end. Seven Star Crags are the lake in the city. [Dinghu Mountain](/guides/dinghu-mountain/) is the forest reserve, and a different day.
 
 ## North of the bay, still Guangdong
 

@@ -19,11 +19,12 @@ Pick the district from the first morning. A hotel called central Foshan can stil
 
 ## Historic places
 
-Zumiao is the temple morning. Liangyuan is the garden nearby. Nanfeng is the kiln in Shiwan. Fengjian is a Shunde village. Xiqiao is a separate day in Nanhai.
+Zumiao is the temple morning. Liangyuan is the garden nearby. Nanfeng is the kiln in Shiwan. Qinghui is the garden in Daliang. Fengjian is a Shunde village. Xiqiao is a separate day in Nanhai.
 
 - [Zumiao](/guides/zumiao/)
 - [Liangyuan](/guides/liangyuan-garden/)
 - [Nanfeng Ancient Kiln](/guides/nanfeng-kiln/)
+- [Qinghui Garden](/guides/qinghui-garden/)
 - [Fengjian](/guides/fengjian-water-town/)
 - [Ancestral halls](/guides/ancestral-halls/)
 - [Lion dance](/experiences/foshan/lion-dance/)
@@ -33,6 +34,7 @@ Zumiao is the temple morning. Liangyuan is the garden nearby. Nanfeng is the kil
 
 Eat in the district you are already in. Shunde is the trip when the meal is the reason. Double-skin milk is the Shunde dessert people ask for by name. Fengjian is the canal village in Xingtan, not a stop after the temple.
 
+- [Eating in Shunde](/guides/shunde-food/)
 - [Double-skin milk in Shunde](/guides/shunde-double-skin-milk/)
 - [Fengjian](/guides/fengjian-water-town/)
 - [Eating in Canton](/guides/guangzhou-food/)

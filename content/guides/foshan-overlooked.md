@@ -11,7 +11,7 @@ The ride is easy, and the English internet still talks about Guangzhou. A mornin
 
 ## What the day can hold
 
-A workshop that is actually making things, a meal that is not a performance, and enough time to watch a [lion dance](/experiences/foshan/lion-dance/) if the troupe is in. It is one day, not a checklist of every ancestral hall. The temple itself is on [Zumiao](/guides/zumiao/). The kiln is on [Nanfeng](/guides/nanfeng-kiln/). The order depends on who is open. That is a reason to have a host, not a reason to pack three districts into five hours. Shunde, including [double-skin milk](/guides/shunde-double-skin-milk/) and [Fengjian](/guides/fengjian-water-town/), is a separate trip when the meal or the village is the reason. The city directory is the [Foshan city guide](/places/foshan/).
+A workshop that is actually making things, a meal that is not a performance, and enough time to watch a [lion dance](/experiences/foshan/lion-dance/) if the troupe is in. It is one day, not a checklist of every ancestral hall. The temple itself is on [Zumiao](/guides/zumiao/). The kiln is on [Nanfeng](/guides/nanfeng-kiln/). The order depends on who is open. That is a reason to have a host, not a reason to pack three districts into five hours. Shunde, including [eating in Shunde](/guides/shunde-food/), [double-skin milk](/guides/shunde-double-skin-milk/), [Qinghui Garden](/guides/qinghui-garden/), and [Fengjian](/guides/fengjian-water-town/), is a separate trip when the meal, the garden, or the village is the reason. The city directory is the [Foshan city guide](/places/foshan/).
 
 ## How it is priced
 
