@@ -363,7 +363,7 @@ export function usd(amount: number) {
   return `$${amount.toLocaleString("en-US")}`;
 }
 
-export function whatsappUrl(text = site.whatsappPrefill) {
+export function whatsappUrl(text: string = site.whatsappPrefill) {
   if (!site.whatsappE164) return "";
   return `https://wa.me/${site.whatsappE164}?text=${encodeURIComponent(text)}`;
 }
