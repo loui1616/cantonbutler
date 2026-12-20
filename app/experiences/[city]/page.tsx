@@ -43,7 +43,7 @@ export default async function CityPage({ params }: Props) {
           { name: city.name, path: `/experiences/${city.slug}/` },
         ])}
       />
-      <header className="relative -mt-16 min-h-[78vh] lg:-mt-[72px]">
+      <header className="under-header relative min-h-[78vh]">
         <img src={cityPhoto(city.slug).src} alt={cityPhoto(city.slug).alt} className="absolute inset-0 h-full w-full object-cover" />
         <div className="scrim-hero absolute inset-0" />
         <div className="relative mx-auto flex min-h-[78vh] max-w-[1120px] flex-col justify-end px-6 py-14">

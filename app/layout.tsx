@@ -48,6 +48,7 @@ export const viewport: Viewport = {
   themeColor: "#0C1214",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -70,7 +71,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </a>
         <JsonLd data={organizationJson()} />
         <SiteHeader />
-        <main id="content" className="pt-16 text-[18px] leading-[1.65] lg:pt-[72px]">
+        <main id="content" className="below-header text-[18px] leading-[1.65]">
           {children}
         </main>
         <SiteFooter />

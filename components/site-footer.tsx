@@ -17,7 +17,7 @@ const useful = [
 export function SiteFooter() {
   return (
     <footer className="border-t border-line bg-abyss text-ink">
-      <div className="mx-auto max-w-[1280px] px-6 pb-10 pt-16 lg:pt-20">
+      <div className="mx-auto max-w-[1280px] px-6 pt-16 pb-[calc(2.5rem+var(--float-bottom))] lg:pt-20 lg:pb-10">
         <p className="max-w-[14em] font-serif text-[clamp(36px,4.5vw,56px)] font-medium leading-[0.96] tracking-[-0.02em]">
           {site.tagline}
         </p>

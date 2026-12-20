@@ -34,7 +34,7 @@ export function HeroPosters() {
 
   return (
     <section
-      className="relative -mt-16 min-h-[100svh] lg:-mt-[72px]"
+      className="under-header relative min-h-[100svh]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -59,7 +59,7 @@ export function HeroPosters() {
       <img
         src="/brand/mark.png"
         alt="Canton Butler"
-        className="pointer-events-none absolute top-[4.5rem] right-4 z-10 h-16 w-auto sm:right-6 sm:h-20 lg:top-24 lg:right-[max(1.5rem,calc((100vw-1280px)/2))] lg:h-28"
+        className="pointer-events-none absolute top-[calc(var(--header-offset)+0.5rem)] right-[max(1rem,var(--safe-right))] z-10 h-16 w-auto sm:right-6 sm:h-20 lg:top-24 lg:right-[max(1.5rem,calc((100vw-1280px)/2))] lg:h-28"
       />
       <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1280px] flex-col justify-end px-6 pb-14 pt-28 lg:pb-20">
         <p className="text-[12px] uppercase tracking-[0.24em] text-ink/80">{site.eyebrow}</p>

@@ -26,7 +26,7 @@ export default function AboutPage() {
           mainEntity: { "@id": `${site.url}/#organization` },
         }}
       />
-      <header className="relative -mt-16 min-h-[74vh] lg:-mt-[72px]">
+      <header className="under-header relative min-h-[74vh]">
         <img src={photos.shamian.src} alt={photos.shamian.alt} className="absolute inset-0 h-full w-full object-cover" />
         <div className="scrim-hero absolute inset-0" />
         <div className="relative mx-auto flex min-h-[74vh] max-w-[1120px] flex-col justify-end px-6 py-14">

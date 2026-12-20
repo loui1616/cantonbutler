@@ -60,7 +60,7 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
   const hostedHere = listed.some((city) => isHosted(city));
 
   return (
-    <div className="flex h-[min(34rem,calc(100dvh-11rem))] w-full min-w-0 overflow-hidden border border-line bg-paper text-ink shadow-[0_16px_40px_rgba(0,0,0,0.35)] lg:flex-1">
+    <div className="cities-panel flex w-full min-w-0 overflow-hidden border border-line bg-paper text-ink shadow-[0_16px_40px_rgba(0,0,0,0.35)] lg:flex-1">
       <div className="flex w-full min-w-0 flex-col lg:w-[min(16rem,42%)] lg:shrink-0 lg:border-r lg:border-line">
         <div className="border-b border-line px-4 py-3">
           <p className="text-[12px] uppercase tracking-[0.16em] text-stone">Cities</p>

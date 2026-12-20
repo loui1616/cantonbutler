@@ -58,7 +58,7 @@ export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
           onClick={close}
         />
       ) : null}
-      <div className="city-dock pointer-events-none fixed inset-x-3 bottom-24 z-[35] flex justify-end lg:inset-x-6">
+      <div className="city-dock pointer-events-none fixed z-[35] flex justify-end">
         <div
           className={`pointer-events-auto flex min-w-0 items-end justify-end gap-3 ${open ? "w-full max-w-[52rem] max-lg:flex-col max-lg:items-stretch" : ""}`}
           onMouseEnter={() => {

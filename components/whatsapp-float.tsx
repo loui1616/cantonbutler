@@ -8,7 +8,7 @@ export function WhatsAppFloat() {
   return (
     <a
       href={href}
-      className="whatsapp-float group fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-[36] flex items-center gap-2 rounded-full bg-[#25D366] py-3 pr-3 pl-3 text-[#06210f] shadow-[0_10px_30px_rgba(0,0,0,0.35)] touch-manipulation lg:right-6 lg:bottom-6"
+      className="whatsapp-float group fixed z-[36] flex items-center gap-2 rounded-full bg-[#25D366] py-3 pr-3 pl-3 text-[#06210f] shadow-[0_10px_30px_rgba(0,0,0,0.35)] touch-manipulation"
       target="_blank"
       rel="noreferrer"
     >

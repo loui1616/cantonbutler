@@ -163,7 +163,7 @@ export function InquiryDialog() {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-black/70 p-3 sm:items-center sm:p-6"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/70 p-[max(0.75rem,var(--safe-left))] pb-[max(0.75rem,var(--float-bottom))] sm:items-center sm:p-6"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) close();
       }}
@@ -173,7 +173,7 @@ export function InquiryDialog() {
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        className="max-h-[min(100%,42rem)] w-full max-w-xl overflow-y-auto border border-line bg-paper p-6 text-ink shadow-[0_24px_80px_rgba(0,0,0,0.45)] [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden sm:p-8"
+        className="max-h-[min(100%,42rem,calc(100dvh-var(--header-offset)-var(--float-bottom)))] w-full max-w-xl overflow-y-auto border border-line bg-paper p-6 text-ink shadow-[0_24px_80px_rgba(0,0,0,0.45)] [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden sm:p-8"
       >
         <div className="flex items-start justify-between gap-4">
           <div>

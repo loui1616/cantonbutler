@@ -91,7 +91,7 @@ export default async function PlacePage({ params }: Props) {
           publisher: { "@id": `${site.url}/#organization` },
         }}
       />
-      <header className="relative -mt-16 min-h-[52vh] lg:-mt-[72px]">
+      <header className="under-header relative min-h-[52vh]">
         {photo ? <img src={photo.src} alt={photo.alt} className="absolute inset-0 h-full w-full object-cover" /> : null}
         <div className="scrim-hero absolute inset-0" />
         <div className="relative mx-auto flex min-h-[52vh] max-w-[1120px] flex-col justify-end px-6 py-12">

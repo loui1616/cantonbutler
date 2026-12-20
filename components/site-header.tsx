@@ -81,14 +81,14 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`nav-shell fixed inset-x-0 top-0 z-40 ${barSolid ? "border-b border-line bg-ivory/88" : "border-b border-transparent bg-transparent"} ${barSolid && !open ? "backdrop-blur-md" : ""}`}
+      className={`nav-shell fixed inset-x-0 top-0 z-40 pt-[var(--safe-top)] ${barSolid ? "border-b border-line bg-ivory/88" : "border-b border-transparent bg-transparent"} ${barSolid && !open ? "backdrop-blur-md" : ""}`}
       onMouseEnter={() => {
         if (closeTimer.current) window.clearTimeout(closeTimer.current);
       }}
       onMouseLeave={hideDrop}
     >
-      <div className="mx-auto flex h-16 max-w-[1280px] items-center px-6 lg:h-[72px]">
-        <Link href="/" className="font-serif text-[15px] font-semibold uppercase leading-none tracking-[0.22em] text-ink">
+      <div className="mx-auto flex h-16 max-w-[1280px] items-center pr-[max(1.5rem,var(--safe-right))] pl-[max(1.5rem,var(--safe-left))] lg:h-[72px]">
+        <Link href="/" className="min-w-0 truncate font-serif text-[15px] font-semibold uppercase leading-none tracking-[0.22em] text-ink">
           Canton Butler
         </Link>
         <nav className="ml-auto hidden items-center gap-7 lg:flex" aria-label="Primary">
@@ -131,8 +131,8 @@ export function SiteHeader() {
         </div>
       ) : null}
       {open ? (
-        <div className="mobile-menu fixed inset-x-0 top-16 bottom-0 z-30 overflow-y-auto bg-ivory px-6 pt-8 lg:hidden">
-          <div className="flex flex-col gap-5 pb-28">
+        <div className="mobile-menu fixed inset-x-0 top-[var(--header-offset)] bottom-0 z-30 overflow-y-auto bg-ivory pt-8 pr-[max(1.5rem,var(--safe-right))] pl-[max(1.5rem,var(--safe-left))] lg:hidden">
+          <div className="flex flex-col gap-5 pb-[calc(var(--float-bottom)+4.5rem)]">
             <details>
               <summary className="flex cursor-pointer items-center justify-between font-serif text-[32px] leading-none tracking-[-0.02em] text-ink">
                 Services
@@ -212,7 +212,7 @@ export function SiteHeader() {
               About
             </Link>
           </div>
-          <div className="fixed inset-x-0 bottom-0 bg-ivory px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3">
+          <div className="fixed inset-x-0 bottom-0 bg-ivory px-[max(1rem,var(--safe-left))] pb-[var(--float-bottom)] pt-3">
             <CtaButton wide onOpen={() => setOpen(false)} />
           </div>
         </div>
