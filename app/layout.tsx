@@ -53,6 +53,14 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`}>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'if(location.protocol==="http:"&&/(^|\\.)cantonbutler\\.com$/.test(location.hostname)){location.replace("https://"+location.host+location.pathname+location.search+location.hash)}',
+          }}
+        />
+      </head>
       <body className="bg-ivory font-sans text-ink-soft antialiased">
         <a
           href="#content"

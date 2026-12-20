@@ -121,6 +121,14 @@ h3 {
   animation: menu-in 160ms cubic-bezier(0.2, 0, 0, 1);
 }
 
+body[data-menu-open="1"] .whatsapp-float,
+body[data-menu-open="1"] .city-dock,
+body[data-menu-open="1"] .city-dock-backdrop,
+body[data-cities-open="1"] .whatsapp-float {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 @keyframes menu-in {
   from {
     opacity: 0;

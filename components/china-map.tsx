@@ -60,8 +60,8 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
   const hostedHere = listed.some((city) => isHosted(city));
 
   return (
-    <div className="flex h-[min(34rem,calc(100vh-11rem))] min-w-0 flex-1 overflow-hidden border border-line bg-paper text-ink shadow-[0_16px_40px_rgba(0,0,0,0.35)]">
-      <div className="flex w-[min(16rem,42%)] shrink-0 flex-col border-r border-line">
+    <div className="flex h-[min(34rem,calc(100dvh-11rem))] w-full min-w-0 overflow-hidden border border-line bg-paper text-ink shadow-[0_16px_40px_rgba(0,0,0,0.35)] lg:flex-1">
+      <div className="flex w-full min-w-0 flex-col lg:w-[min(16rem,42%)] lg:shrink-0 lg:border-r lg:border-line">
         <div className="border-b border-line px-4 py-3">
           <p className="text-[12px] uppercase tracking-[0.16em] text-stone">Cities</p>
           <p className="mt-1 text-[13px] leading-snug text-stone">A host works in Guangzhou, Foshan, Shenzhen, and Macau.</p>
@@ -80,6 +80,28 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
             aria-label="Search cities"
             className="mt-3 w-full border border-line bg-transparent px-3 py-2 text-sm text-ink outline-none placeholder:text-stone focus:border-brass"
           />
+          <div className="mt-3 flex gap-2 overflow-x-auto pb-1 lg:hidden">
+            {chinaMap.provinces.map((province) => {
+              const on = province.id === selected;
+              const hosted = hostedProvince.has(province.id);
+              return (
+                <button
+                  key={province.id}
+                  type="button"
+                  className={`shrink-0 border px-3 py-2 text-[12px] tracking-[0.04em] touch-manipulation ${
+                    on ? "border-brass text-brass" : hosted ? "border-line text-ink" : "border-line text-stone"
+                  }`}
+                  aria-pressed={on}
+                  onClick={() => {
+                    setSelected(province.id);
+                    setQuery("");
+                  }}
+                >
+                  {province.name}
+                </button>
+              );
+            })}
+          </div>
         </div>
         <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3">
           <p className="font-serif text-[28px] leading-none">{needle ? "Matches" : active.name}</p>
@@ -110,7 +132,7 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
           </ul>
         </div>
       </div>
-      <div className="relative min-w-0 flex-1 bg-ivory">
+      <div className="relative hidden min-w-0 flex-1 bg-ivory lg:block">
         <svg viewBox={`0 0 ${chinaMap.width} ${chinaMap.height}`} className="h-full w-full" role="group" aria-label="China">
           {chinaMap.provinces.map((province) => {
             const on = province.id === activeId;

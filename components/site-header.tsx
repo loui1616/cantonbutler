@@ -70,8 +70,10 @@ export function SiteHeader() {
 
   useEffect(() => {
     document.body.style.overflow = open || drop !== null ? "hidden" : "";
+    document.body.dataset.menuOpen = open ? "1" : "0";
     return () => {
       document.body.style.overflow = "";
+      document.body.dataset.menuOpen = "0";
     };
   }, [open, drop]);
 
@@ -104,7 +106,7 @@ export function SiteHeader() {
         </nav>
         <button
           type="button"
-          className="ml-auto grid h-11 w-11 place-items-center lg:hidden"
+          className="ml-auto grid h-11 w-11 place-items-center touch-manipulation lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() =>

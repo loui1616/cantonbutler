@@ -9,7 +9,7 @@ export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
   const [open, setOpen] = useState(false);
   const [pinned, setPinned] = useState(false);
   const closeTimer = useRef<number | null>(null);
-  const canHover = useRef(true);
+  const canHover = useRef(false);
 
   useEffect(() => {
     canHover.current = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -19,6 +19,13 @@ export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
     setOpen(false);
     setPinned(false);
   }, [pathname]);
+
+  useEffect(() => {
+    document.body.dataset.citiesOpen = open ? "1" : "0";
+    return () => {
+      document.body.dataset.citiesOpen = "0";
+    };
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -36,45 +43,60 @@ export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
     if (closeTimer.current !== null) window.clearTimeout(closeTimer.current);
   };
 
+  const close = () => {
+    setOpen(false);
+    setPinned(false);
+  };
+
   return (
-    <div className="pointer-events-none fixed inset-x-3 bottom-24 z-[35] flex justify-end lg:inset-x-6">
-      <div
-        className={`pointer-events-auto flex min-w-0 items-end justify-end gap-3 ${open ? "w-full max-w-[52rem]" : ""}`}
-        onMouseEnter={() => {
-          if (!canHover.current) return;
-          clearClose();
-          setOpen(true);
-        }}
-        onMouseLeave={() => {
-          if (!canHover.current || pinned) return;
-          clearClose();
-          closeTimer.current = window.setTimeout(() => setOpen(false), 180);
-        }}
-      >
-        {open ? <ChinaMap publishedSlugs={publishedSlugs} /> : null}
+    <>
+      {open ? (
         <button
           type="button"
-          className="group flex shrink-0 flex-row-reverse items-center rounded-full border border-line bg-paper p-3 text-ink shadow-[0_10px_30px_rgba(0,0,0,0.35)]"
-          aria-expanded={open}
-          onClick={() => {
-            if (open && pinned) {
-              setOpen(false);
-              setPinned(false);
-              return;
-            }
+          className="city-dock-backdrop fixed inset-0 z-[34] bg-black/50 lg:hidden"
+          aria-label="Close cities"
+          onClick={close}
+        />
+      ) : null}
+      <div className="city-dock pointer-events-none fixed inset-x-3 bottom-24 z-[35] flex justify-end lg:inset-x-6">
+        <div
+          className={`pointer-events-auto flex min-w-0 items-end justify-end gap-3 ${open ? "w-full max-w-[52rem] max-lg:flex-col max-lg:items-stretch" : ""}`}
+          onMouseEnter={() => {
+            if (!canHover.current) return;
+            clearClose();
             setOpen(true);
-            setPinned(true);
+          }}
+          onMouseLeave={() => {
+            if (!canHover.current || pinned) return;
+            clearClose();
+            closeTimer.current = window.setTimeout(() => setOpen(false), 180);
           }}
         >
-          <GridMark />
-          <span
-            className={`overflow-hidden text-sm whitespace-nowrap transition-[max-width,padding] duration-200 ${open ? "max-w-24 pr-2" : "max-w-0 group-hover:max-w-24 group-hover:pr-2 group-focus-within:max-w-24 group-focus-within:pr-2"}`}
+          {open ? <ChinaMap publishedSlugs={publishedSlugs} /> : null}
+          <button
+            type="button"
+            className="group flex shrink-0 flex-row-reverse items-center rounded-full border border-line bg-paper p-3 text-ink shadow-[0_10px_30px_rgba(0,0,0,0.35)] touch-manipulation"
+            aria-expanded={open}
+            aria-label={open ? "Close cities" : "Open cities"}
+            onClick={() => {
+              if (open && pinned) {
+                close();
+                return;
+              }
+              setOpen(true);
+              setPinned(true);
+            }}
           >
-            Cities
-          </span>
-        </button>
+            <GridMark />
+            <span
+              className={`overflow-hidden text-sm whitespace-nowrap transition-[max-width,padding] duration-200 ${open ? "max-w-24 pr-2" : "max-w-0 group-hover:max-w-24 group-hover:pr-2 group-focus-within:max-w-24 group-focus-within:pr-2"}`}
+            >
+              Cities
+            </span>
+          </button>
+        </div>
       </div>
-    </div>
+    </>
   );
 }
 
