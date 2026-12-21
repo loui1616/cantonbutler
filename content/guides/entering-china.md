@@ -2,12 +2,12 @@
 title: "Entering China, and coming back out"
 description: "What to hold in your hand at Baiyun, Bao'an, West Kowloon, and the Macau borders, how the stamp works, and what the hotel does with your passport after that."
 category: "Practical"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## Before you reach the desk
 
-The permission you are using is decided on the [visa page](/guides/china-visa/): 30 days, 240-hour transit, or a visa sticker. This page is the hour the permission is checked.
+The permission you are using is decided on the [visa page](/guides/china-visa/): 30 days, 240-hour transit, or a visa sticker. A crossing that starts in Hong Kong is on [China visa from Hong Kong](/guides/china-visa-from-hong-kong/). This page is the hour the permission is checked.
 
 Have these where you can touch them without unpacking the suitcase.
 

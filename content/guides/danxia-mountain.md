@@ -2,7 +2,7 @@
 title: "Danxia Mountain, in Shaoguan"
 description: "Mount Danxia is the red sandstone range in Renhua, Shaoguan, and part of the China Danxia World Heritage listing. Sleep in Shaoguan. A same-day return from Guangzhou is a rushed visit, and it is not a hosted day."
 category: "Hiking"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## The rock
@@ -29,6 +29,6 @@ Book the hotel in Shaoguan for the station side of the city only if the train is
 
 ## Guangdong, and not the bay
 
-Shaoguan is Guangdong. It is not one of the eleven Greater Bay cities. The bay is the delta, mapped on the [Greater Bay page](/guides/greater-bay/). Danxia is the range north of that life. A host works in Guangzhou, Foshan, Shenzhen, and Macau, and does not run a Danxia day. [Trip design](/services/trip-design/) can leave a gap in a longer journey if you want to go up on your own. It cannot turn the gap into a hosted summit.
+Shaoguan is Guangdong. It is not one of the eleven Greater Bay cities. The bay is the delta, mapped on the [Greater Bay page](/guides/greater-bay/). Danxia is the range north of that life. The city introduction is [Shaoguan](/guides/shaoguan/). [Nanhua Temple](/guides/nanhua-temple/) and [Zhuji Lane](/guides/zhuji-lane/) are the other Shaoguan days, not add-ons after Elder Peak. A host works in Guangzhou, Foshan, Shenzhen, and Macau, and does not run a Danxia day. [Trip design](/services/trip-design/) can leave a gap in a longer journey if you want to go up on your own. It cannot turn the gap into a hosted summit.
 
 Skip the trip if the group cannot do stairs in the sun, or if you only have one free day and it is also your arrival day. [Baiyun](/guides/baiyun-mountain/) is the hill that fits that day. Danxia does not.

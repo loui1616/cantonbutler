@@ -84,6 +84,13 @@ export const photos = {
     credit: "钉钉, CC BY-SA 4.0",
     href: "https://commons.wikimedia.org/wiki/File:Double_skin_milk_2.jpg",
   },
+  shundeFood: {
+    src: "/photos/shunde-food.jpg",
+    alt: "A Cantonese meal of pork, vegetables, and soup laid out at the Museum of Shunde",
+    place: "Museum of Shunde",
+    credit: "Pauloleong2002, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Cuisine_of_Guangdong_(Museum_of_Shunde).jpg",
+  },
   zumiao: {
     src: "/photos/zumiao.jpg",
     alt: "Wanfutai, the opera stage in the Foshan Ancestral Temple",
@@ -245,6 +252,265 @@ export const photos = {
     credit: "星星, CC BY-SA 4.0",
     href: "https://commons.wikimedia.org/wiki/File:%E8%82%87%E5%BA%86%E9%BC%8E%E6%B9%96%E5%B1%B1%E9%A3%9E%E6%B0%B4%E6%BD%AD-2020%E5%B9%B41%E6%9C%88.jpg",
   },
+  chaozhou: {
+    src: "/photos/chaozhou.jpg",
+    alt: "Guangji Bridge across the river in Chaozhou, with pavilion towers on the stone piers",
+    place: "Guangji Bridge, Chaozhou",
+    credit: "Windmemories, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20230206_Guangji_Bridge_01.jpg",
+  },
+  chaozhouOldTown: {
+    src: "/photos/chaozhou-old-town.jpg",
+    alt: "Paifang Street in Chaozhou, with memorial arches and shop signs",
+    place: "Paifang Street, Chaozhou",
+    credit: "Windmemories, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20230206_Taiping_Road,_Chaozhou.jpg",
+  },
+  chaozhouTea: {
+    src: "/photos/chaozhou-tea.jpg",
+    alt: "A Teochew gongfu tea tray with a clay pot and small cups",
+    place: "Teochew gongfu tea",
+    credit: "Kandukuru Nagarjun, CC BY 2.0",
+    href: "https://commons.wikimedia.org/wiki/File:Teochew_Kanghu_tea.jpg",
+  },
+  shantou: {
+    src: "/photos/shantou.jpg",
+    alt: "The arcade street at Xiaogongyuan in Shantou",
+    place: "Xiaogongyuan, Shantou",
+    credit: "Yumeto, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20250930_Xiao_Gongyuan.jpg",
+  },
+  qiaopi: {
+    src: "/photos/qiaopi.jpg",
+    alt: "The entrance of the Shantou Qiaopi Museum, with the museum name on the facade",
+    place: "Shantou Qiaopi Museum",
+    credit: "Lhzss8, CC BY 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Shantou_Qiaopi_Museum.jpg",
+  },
+  shantouHotpot: {
+    src: "/photos/shantou-hotpot.jpg",
+    alt: "Chaoshan beef hotpot cuts laid out around the pot",
+    place: "Chaoshan beef hotpot",
+    credit: "Clarayyt, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Chaoshan_Cuisine3.jpg",
+  },
+  nanAo: {
+    src: "/photos/nan-ao.jpg",
+    alt: "Qing'ao Beach on Nan'ao Island, with the hillside buildings behind the sand",
+    place: "Qing'ao Beach, Nan'ao",
+    credit: "Windmemories, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20230204_Qing%27ao_Beach,_Nan%27ao_County.jpg",
+  },
+  qingyuan: {
+    src: "/photos/qingyuan.jpg",
+    alt: "Dusk on the riverside park in Qingyuan, with the city and the river",
+    place: "Riverside Park, Qingyuan",
+    credit: "Alex Liu, copyrighted free use",
+    href: "https://commons.wikimedia.org/wiki/File:Qingyuan_Riverside_Park_2.JPG",
+  },
+  yingxi: {
+    src: "/photos/yingxi.jpg",
+    alt: "Karst peaks rising behind fields in the Yingxi peak forest",
+    place: "Yingxi Peak Forest, Qingyuan",
+    credit: "Jayden Chao, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:%E8%8B%B1%E8%A5%BF%E5%B3%B0%E6%9E%97%E6%9B%89%E9%8E%AE.jpg",
+  },
+  gulong: {
+    src: "/photos/gulong.jpg",
+    alt: "The glass bridge across Gulong Gorge in Qingyuan",
+    place: "Gulong Gorge, Qingyuan",
+    credit: "Silar, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:020241120_2107_Gulongxia_Glass_Bridge.jpg",
+  },
+  shaoguan: {
+    src: "/photos/shaoguan.jpg",
+    alt: "The gate of Zhongshan Park in Shaoguan",
+    place: "Zhongshan Park, Shaoguan",
+    credit: "汀海岸上, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Zhongshan_Park_in_Shaoguan.jpg",
+  },
+  danxia: {
+    src: "/photos/danxia.jpg",
+    alt: "Red Danxia cliffs above the forest in Shaoguan",
+    place: "Danxia Mountain, Shaoguan",
+    credit: "xiquinhosilva, CC BY 2.0",
+    href: "https://commons.wikimedia.org/wiki/File:39002-Danxiashan_(48989060302).jpg",
+  },
+  nanhua: {
+    src: "/photos/nanhua.jpg",
+    alt: "The entrance gate of Nanhua Temple in Shaoguan",
+    place: "Nanhua Temple, Shaoguan",
+    credit: "Emitchan, public domain",
+    href: "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%8D%8E%E5%AF%BA%E8%BF%9B%E5%8F%A3.JPG",
+  },
+  zhuji: {
+    src: "/photos/zhuji.jpg",
+    alt: "The gate and market lane at Zhuji Lane in Nanxiong",
+    place: "Zhuji Lane, Nanxiong",
+    credit: "Zhangzhugang, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Nanxiong_Zhuji_2014.01.12_10-28-38.jpg",
+  },
+  xinhui: {
+    src: "/photos/xinhui.jpg",
+    alt: "Banyan roots over the water at Bird Paradise in Xinhui",
+    place: "Bird Paradise, Xinhui",
+    credit: "Memes, CC BY-SA 3.0",
+    href: "https://commons.wikimedia.org/wiki/File:Banyan_in_Birdie_Heaven.JPG",
+  },
+  liGarden: {
+    src: "/photos/li-garden.jpg",
+    alt: "The arched gate of Li Garden in Kaiping",
+    place: "Li Garden, Kaiping",
+    credit: "xiquinhosilva, CC BY 2.0",
+    href: "https://commons.wikimedia.org/wiki/File:Liyuan_Garden_18087-Kaiping_(31175035538).jpg",
+  },
+  chikan: {
+    src: "/photos/chikan.jpg",
+    alt: "The old street and corner building in Chikan, Kaiping",
+    place: "Chikan old town, Kaiping",
+    credit: "Windmemories, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20121006_Chikan_01.jpg",
+  },
+  coloane: {
+    src: "/photos/coloane.jpg",
+    alt: "A village lane in Coloane, Macau",
+    place: "Coloane Village, Macau",
+    credit: "LN9267, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Coloane_Village_27-10-2023(1).jpg",
+  },
+  humen: {
+    src: "/photos/humen.jpg",
+    alt: "A brick fort wall and gate in Humen, Dongguan",
+    place: "Fort wall, Humen",
+    credit: "xiquinhosilva, CC BY 2.0",
+    href: "https://commons.wikimedia.org/wiki/File:11578-Humen_(49068131081).jpg",
+  },
+  wanshan: {
+    src: "/photos/wanshan.jpg",
+    alt: "The rocky shore path on Dong'ao Island in the Wanshan group",
+    place: "Dong'ao Island, Wanshan",
+    credit: "Yumeto, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20260131_Dong%E2%80%99ao_(111845).jpg",
+  },
+  octLoft: {
+    src: "/photos/oct-loft.jpg",
+    alt: "A cafe front at night in OCT-LOFT, Shenzhen",
+    place: "OCT-LOFT, Shenzhen",
+    credit: "Dinkun Chen, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:OCT_LOFT,_SHENZHEN_(32).jpg",
+  },
+  wingChun: {
+    src: "/photos/wing-chun.jpg",
+    alt: "The Ip Man Memorial Hall in Luo Village, Foshan",
+    place: "Ip Man Memorial Hall, Foshan",
+    credit: "Underwaterbuffalo, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Ip_Man_Memorial_Hall_@_Luo_Village_01.jpg",
+  },
+  baiyun: {
+    src: "/photos/baiyun.jpg",
+    alt: "The Guangzhou skyline seen from Baiyun Mountain",
+    place: "Baiyun Mountain, Guangzhou",
+    credit: "HMGiovanniV, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:View_of_Guangzhou_from_Mt_Baiyun,_Aug_2022.jpg",
+  },
+  xiqiao: {
+    src: "/photos/xiqiao.jpg",
+    alt: "A lake and wooded hills on Xiqiao Mountain, Foshan",
+    place: "Xiqiao Mountain, Foshan",
+    credit: "David Chen, CC BY 3.0",
+    href: "https://commons.wikimedia.org/wiki/File:Xiqiaoshan.jpg",
+  },
+  maclehose: {
+    src: "/photos/maclehose.jpg",
+    alt: "The coastal path and bay on the MacLehose Trail in Hong Kong",
+    place: "MacLehose Trail, Hong Kong",
+    credit: "WFan, CC BY-SA 3.0",
+    href: "https://commons.wikimedia.org/wiki/File:20190604_Maclehose_trail_sai_wan1.jpg",
+  },
+  guangzhouFood: {
+    src: "/photos/guangzhou-food.jpg",
+    alt: "A yum cha table with bamboo steamers and rice-noodle rolls in Guangzhou",
+    place: "Yum cha, Guangzhou",
+    credit: "MeiOLA 2290 WMENSZ, CC0",
+    href: "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8D%94%E7%81%A3%E5%8D%80_Liwan_%E9%BE%8D%E6%B4%A5%E8%A5%BF%E8%B7%AF_Longjin_West_Road_shop_%E6%B3%AE%E6%BA%AA%E9%85%92%E5%AE%B6_Pan_Xi_Restaurant_%E9%BB%9E%E5%BF%83_dim_sum_June_2025_R12S_30.jpg",
+  },
+  cantonFair: {
+    src: "/photos/canton-fair.jpg",
+    alt: "Area A of the Canton Fair complex in Guangzhou",
+    place: "Canton Fair Complex, Guangzhou",
+    credit: "H2NCH2COOH, CC BY-SA 3.0",
+    href: "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E4%BA%A4%E6%9C%83%E5%B1%95%E9%A4%A8A%E5%8D%80.JPG",
+  },
+  baiyunAirport: {
+    src: "/photos/baiyun-airport.jpg",
+    alt: "The moving walkways in Terminal 2 at Guangzhou Baiyun International Airport",
+    place: "Baiyun Airport, Guangzhou",
+    credit: "Suikotei, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Guangzhou_Baiyun_International_Airport_Terminal_2_201807.jpg",
+  },
+  westKowloon: {
+    src: "/photos/west-kowloon.jpg",
+    alt: "The south facade of Hong Kong West Kowloon Station",
+    place: "West Kowloon Station, Hong Kong",
+    credit: "Baycrest, CC BY-SA 2.5",
+    href: "https://commons.wikimedia.org/wiki/File:Hong_Kong_West_Kowloon_Station_south_facade.jpg",
+  },
+  hkAirport: {
+    src: "/photos/hk-airport.jpg",
+    alt: "The interior of Terminal 1 at Hong Kong International Airport",
+    place: "Hong Kong International Airport",
+    credit: "Windmemories, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20250222_Interior_of_Terminal_1,_HKG.jpg",
+  },
+  guangzhouSouth: {
+    src: "/photos/guangzhou-south.jpg",
+    alt: "Platforms and high-speed trains at Guangzhou South railway station",
+    place: "Guangzhou South railway station",
+    credit: "David290, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Platform_of_Guangzhou_South_Railway_Station_2019-02-13.jpg",
+  },
+  futian: {
+    src: "/photos/futian.jpg",
+    alt: "The entrance of Futian railway station in Shenzhen",
+    place: "Futian railway station, Shenzhen",
+    credit: "Windmemories, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:20251023_Futian_Railway_Station.jpg",
+  },
+  foshanWest: {
+    src: "/photos/foshan-west.jpg",
+    alt: "The south facade of Foshan West railway station",
+    place: "Foshan West railway station",
+    credit: "Tim Wu, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Exterior_(S),_Foshanxi_Railway_Station_20240825-A.jpg",
+  },
+  hzmbMacau: {
+    src: "/photos/hzmb-macau.jpg",
+    alt: "The Macau port hall of the Hong Kong-Zhuhai-Macau Bridge",
+    place: "HZMB Macau Port",
+    credit: "LN9267, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Hong_Kong-Zhuhai-Macau_Bridge_Macau_Port_04-09-2023(1).jpg",
+  },
+  paying: {
+    src: "/photos/paying.jpg",
+    alt: "A cashier sign accepting WeChat Pay, Alipay, Visa, and UnionPay",
+    place: "Cashier sign, Suzhou",
+    credit: "Shwangtianyuan, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Signs_of_Wechat_Pay_and_Alipay_in_the_store_in_Suzhou.jpg",
+  },
+  esim: {
+    src: "/photos/esim.jpg",
+    alt: "eSIM chips taken from a phone and packed with SIM-card adapters",
+    place: "eSIM chips",
+    credit: "Perillamint, CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:4FF_eUICC_(eSIM)_cards_2024.jpg",
+  },
+  climate: {
+    src: "/photos/climate.jpg",
+    alt: "A rainy day on the wet plaza in Tianhe, Guangzhou",
+    place: "Tianhe, Guangzhou",
+    credit: "Beryl Chan, CC0",
+    href: "https://commons.wikimedia.org/wiki/File:A_rainy_day_in_Tianhe_District,_Guangzhou,_China.jpg",
+  },
 } as const satisfies Record<string, Photo>;
 
 export const photoCredits = Object.values(photos);
@@ -257,47 +523,112 @@ export function cityPhoto(slug: string): Photo {
   return photos.hero;
 }
 
+const guidePhotos: Record<string, Photo> = {
+  "shunde-double-skin-milk": photos.doubleSkinMilk,
+  "shunde-food": photos.shundeFood,
+  "ancestral-halls": photos.chen,
+  "chen-clan-academy": photos.chen,
+  "foshan-overlooked": photos.foshan,
+  "guangzhou-arcade-streets": photos.street,
+  zumiao: photos.zumiao,
+  "liangyuan-garden": photos.liangyuan,
+  "nanfeng-kiln": photos.kiln,
+  "fengjian-water-town": photos.fengjian,
+  "shamian-island": photos.shamian,
+  "yongqing-fang": photos.yongqing,
+  "beijing-road": photos.beijingRoad,
+  "six-banyan-temple": photos.sixBanyans,
+  "qinghui-garden": photos.qinghui,
+  "nantou-ancient-city": photos.nantou,
+  huaqiangbei: photos.huaqiangbei,
+  "dafen-oil-painting-village": photos.dafen,
+  "dapeng-fortress": photos.dapeng,
+  "shenzhen-bay": photos.shenzhenBay,
+  "macau-historic-centre": photos.senado,
+  "taipa-old-town": photos.taipa,
+  "macau-food": photos.macauTart,
+  jiangmen: photos.jiangmen,
+  huizhou: photos.huizhou,
+  zhaoqing: photos.zhaoqing,
+  zhuhai: photos.zhuhai,
+  dongguan: photos.dongguan,
+  "zhongshan-cuiheng": photos.cuiheng,
+  "kaiping-diaolou": photos.kaiping,
+  "luofu-mountain": photos.luofu,
+  "dinghu-mountain": photos.dinghu,
+  "zhuhai-lovers-road": photos.zhuhai,
+  "dongguan-keyuan": photos.dongguan,
+  "zhaoqing-seven-star-crags": photos.zhaoqing,
+  "jiangmen-xinhui": photos.xinhui,
+  "huizhou-west-lake": photos.huizhou,
+  "kaiping-li-garden": photos.liGarden,
+  "kaiping-chikan": photos.chikan,
+  "wing-chun-foshan": photos.wingChun,
+  "macau-coloane": photos.coloane,
+  chaozhou: photos.chaozhou,
+  "chaozhou-guangji-bridge": photos.chaozhou,
+  "chaozhou-old-town": photos.chaozhouOldTown,
+  "chaozhou-tea-food": photos.chaozhouTea,
+  shantou: photos.shantou,
+  "shantou-old-town": photos.qiaopi,
+  "shantou-beef-hotpot": photos.shantouHotpot,
+  "nan-ao-island": photos.nanAo,
+  qingyuan: photos.qingyuan,
+  "yingxi-peak-forest": photos.yingxi,
+  "qingyuan-gulong-gorge": photos.gulong,
+  shaoguan: photos.shaoguan,
+  "danxia-mountain": photos.danxia,
+  "nanhua-temple": photos.nanhua,
+  "zhuji-lane": photos.zhuji,
+  "dongguan-humen": photos.humen,
+  "zhuhai-wanshan": photos.wanshan,
+  "oct-loft": photos.octLoft,
+  "baiyun-mountain": photos.baiyun,
+  "xiqiao-mountain": photos.xiqiao,
+  "maclehose-trail": photos.maclehose,
+  "guangzhou-food": photos.guangzhouFood,
+  "canton-fair": photos.cantonFair,
+  "where-to-stay-canton-fair": photos.cantonFair,
+  "china-visa": photos.baiyunAirport,
+  "entering-china": photos.baiyunAirport,
+  "china-visa-from-hong-kong": photos.westKowloon,
+  "hong-kong-high-speed-rail": photos.westKowloon,
+  "weekends-from-hong-kong": photos.westKowloon,
+  "hong-kong-airport-to-guangdong": photos.hkAirport,
+  "hong-kong-to-guangzhou": photos.guangzhouSouth,
+  "hong-kong-to-shenzhen": photos.futian,
+  "hong-kong-to-foshan": photos.foshanWest,
+  "hong-kong-to-macau": photos.hzmbMacau,
+  "greater-bay": photos.hero,
+  "ten-days-guangzhou-foshan-shenzhen": photos.hero,
+  "where-to-sleep": photos.hero,
+  "where-to-stay-guangzhou": photos.shamian,
+  "boutique-hotels-guangzhou": photos.shamian,
+  "where-to-stay-foshan": photos.foshan,
+  "where-to-stay-shenzhen": photos.skyline,
+  "where-to-stay-macau": photos.macau,
+  "family-hotels": photos.shamian,
+  "hotels-foreign-passport": photos.shamian,
+  "do-you-need-a-butler": photos.street,
+  "alipay-for-foreigners": photos.paying,
+  climate: photos.climate,
+  "china-esim": photos.esim,
+  "is-china-safe": photos.street,
+  "mini-program-reservations": photos.paying,
+};
+
 export function guidePhoto(slug: string): Photo | null {
-  if (slug === "shunde-double-skin-milk" || slug === "shunde-food") return photos.doubleSkinMilk;
-  if (slug === "ancestral-halls" || slug === "chen-clan-academy") return photos.chen;
-  if (slug === "foshan-overlooked") return photos.foshan;
-  if (slug === "guangzhou-arcade-streets") return photos.street;
-  if (slug === "zumiao") return photos.zumiao;
-  if (slug === "liangyuan-garden") return photos.liangyuan;
-  if (slug === "nanfeng-kiln") return photos.kiln;
-  if (slug === "fengjian-water-town") return photos.fengjian;
-  if (slug === "shamian-island") return photos.shamian;
-  if (slug === "yongqing-fang") return photos.yongqing;
-  if (slug === "beijing-road") return photos.beijingRoad;
-  if (slug === "six-banyan-temple") return photos.sixBanyans;
-  if (slug === "qinghui-garden") return photos.qinghui;
-  if (slug === "nantou-ancient-city") return photos.nantou;
-  if (slug === "huaqiangbei") return photos.huaqiangbei;
-  if (slug === "dafen-oil-painting-village") return photos.dafen;
-  if (slug === "dapeng-fortress") return photos.dapeng;
-  if (slug === "shenzhen-bay") return photos.shenzhenBay;
-  if (slug === "macau-historic-centre") return photos.senado;
-  if (slug === "taipa-old-town") return photos.taipa;
-  if (slug === "macau-food") return photos.macauTart;
-  if (slug === "jiangmen") return photos.jiangmen;
-  if (slug === "huizhou") return photos.huizhou;
-  if (slug === "zhaoqing") return photos.zhaoqing;
-  if (slug === "zhuhai") return photos.zhuhai;
-  if (slug === "dongguan") return photos.dongguan;
-  if (slug === "zhongshan-cuiheng") return photos.cuiheng;
-  if (slug === "kaiping-diaolou") return photos.kaiping;
-  if (slug === "luofu-mountain") return photos.luofu;
-  if (slug === "dinghu-mountain") return photos.dinghu;
-  return null;
+  return guidePhotos[slug] ?? null;
 }
 
 export function experiencePhoto(city: string, slug: string): Photo {
   if (slug === "shamian") return photos.shamian;
-  if (slug === "pearl-river" || slug === "yum-cha") return slug === "yum-cha" ? photos.street : photos.hero;
+  if (slug === "pearl-river") return photos.hero;
+  if (slug === "yum-cha") return photos.guangzhouFood;
   if (slug === "ceramics") return photos.kiln;
   if (slug === "lion-dance") return photos.lionDance;
   if (slug === "huaqiangbei") return photos.huaqiangbei;
-  if (slug === "design-district") return photos.skyline;
+  if (slug === "design-district") return photos.octLoft;
   if (slug === "historic-centre") return photos.senado;
   return cityPhoto(city);
 }

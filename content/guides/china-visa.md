@@ -2,7 +2,7 @@
 title: "Visas for a trip to Canton"
 description: "Most visitors need one of three permissions: 30-day visa-free entry, 240-hour visa-free transit, or a visa issued before the flight. The lists are different. Work, study, and journalism need a visa even when a passport is on a list."
 category: "Practical"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## Which permission you are using
@@ -95,7 +95,7 @@ A visa is a permission to seek entry. It is not a guarantee the officer will sta
 
 ## Macau and Hong Kong are not this visa
 
-A Chinese visa, a 30-day entry, and a 240-hour transit are permissions for the mainland. Hong Kong and Macau decide their own entry. Many passports enter both visa-free for a stated number of days. Some do not. Check the Hong Kong Immigration Department and the Macao Public Security Police Force for the passport you hold. The [train from West Kowloon](/guides/hong-kong-high-speed-rail/) is where a Hong Kong arrival becomes a mainland entry, and that is a second border.
+A Chinese visa, a 30-day entry, and a 240-hour transit are permissions for the mainland. Hong Kong and Macau decide their own entry. Many passports enter both visa-free for a stated number of days. Some do not. Check the Hong Kong Immigration Department and the Macao Public Security Police Force for the passport you hold. The [train from West Kowloon](/guides/hong-kong-high-speed-rail/) is where a Hong Kong arrival becomes a mainland entry, and that is a second border. The crossing-by-crossing note is on [China visa from Hong Kong](/guides/china-visa-from-hong-kong/).
 
 ## What to do with the answer
 

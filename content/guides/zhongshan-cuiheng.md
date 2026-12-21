@@ -2,7 +2,7 @@
 title: "Sun Yat-sen's village in Zhongshan"
 description: "Cuiheng, in Zhongshan, is the village where Sun Yat-sen grew up. The former residence is a museum. Zhongshan lies between Guangzhou and Zhuhai and is not a hosted city."
 category: "Culture"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## The house

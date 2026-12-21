@@ -2,7 +2,7 @@
 title: "Eating in Macau"
 description: "Macau eats Cantonese food and a Macanese table. Portuguese egg tarts, pork-chop buns, and the peninsula dinner are different meals. A guide is not a hosted day."
 category: "Food"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## Two menus, not one
@@ -27,7 +27,7 @@ The Macanese dinner is the meal you cannot order properly in Liwan. Minchi is mi
 
 ## How a food day sits
 
-Coloane is the village tart stop. Taipa is the bun and the snack street. The peninsula is congee and the Macanese dinner, near the streets of the [historic center](/guides/macau-historic-centre/). Do not cross back from Cotai for a tart you could have bought next to the ruins.
+[Coloane](/guides/macau-coloane/) is the village tart stop. [Taipa](/guides/taipa-old-town/) is the bun and the snack street. The peninsula is congee and the Macanese dinner, near the streets of the [historic center](/guides/macau-historic-centre/). Do not cross back from Cotai for a tart you could have bought next to the ruins. The crossing from Hong Kong is on [Hong Kong to Macau](/guides/hong-kong-to-macau/).
 
 Macau is not a cheap version of Guangzhou. Weekend queues are ordinary. The classic list is built on pork, beef, crab, and salt cod. Say a dietary limit in a short sentence, and check the dish anyway.
 

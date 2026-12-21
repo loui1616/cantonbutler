@@ -2,7 +2,7 @@
 title: "Yingxi Peak Forest, in Qingyuan"
 description: "The limestone peaks west of Yingde are a driving day among villages, not a marked summit trail. Gulong Gorge and the Lianzhou cave are other days in Qingyuan. None of them is hosted."
 category: "Hiking"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## The peaks
@@ -23,9 +23,9 @@ Wear ordinary walking shoes. You will get out of the car often, and you will not
 
 ## The other days people mean by Qingyuan
 
-Gulong Gorge, in Qingxin, is a managed gorge: a bridge over the cut, and a boat through it. It is ticketed, it is busy, and it is the day people book when they want a managed outing. Go there for that. Do not go there expecting the peak forest, and do not do it after the corridor and call both a success.
+[Gulong Gorge](/guides/qingyuan-gulong-gorge/), in Qingxin, is a managed gorge: a bridge over the cut, and a boat through it. It is ticketed, it is busy, and it is the day people book when they want a managed outing. Go there for that. Do not go there expecting the peak forest, and do not do it after the corridor and call both a success.
 
-Lianzhou, further north in Qingyuan, has a show cave, the underground river. That is a third day, with its own ride, and it is long enough from Guangzhou that an overnight in Lianzhou or Qingyuan is the honest shape. A page that sends you to the peaks, the gorge, and the cave between breakfast and dinner is a route on a map, not a day you will enjoy.
+Lianzhou, further north in Qingyuan, has a show cave, the [underground river](/guides/lianzhou-underground-river/). That is a third day, with its own ride, and it is long enough from Guangzhou that an overnight in Lianzhou or Qingyuan is the honest shape. A page that sends you to the peaks, the gorge, and the cave between breakfast and dinner is a route on a map, not a day you will enjoy. The city introduction is [Qingyuan](/guides/qingyuan/).
 
 Pick one before you book the train.
 

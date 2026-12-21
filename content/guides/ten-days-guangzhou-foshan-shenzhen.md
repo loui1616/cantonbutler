@@ -2,7 +2,7 @@
 title: "Ten days in Guangzhou, Foshan, and Shenzhen"
 description: "A calm ten days puts Guangzhou in the middle, Foshan as a full day rather than a slogan, and Shenzhen as one longer day by train. Macau is a second long day if the border is worth it to you. The point is depth, not a new city every morning."
 category: "Itineraries"
-updated: "2026-12-18"
+updated: "2026-12-20"
 ---
 
 ## A shape that works
@@ -13,7 +13,7 @@ Day 6 is Shenzhen, leaving early enough that Huaqiangbei or a design district is
 
 ## What this assumes
 
-Two adults, a hotel in Guangzhou, and no requirement to see every famous restaurant. High-speed rail is the transport between cities. Hong Kong can be your arrival airport, and it is not a day we host. The train north is covered in the [rail guide](/guides/hong-kong-high-speed-rail/).
+Two adults, a hotel in Guangzhou, and no requirement to see every famous restaurant. High-speed rail is the transport between cities. Hong Kong can be your arrival airport, and it is not a day we host. The train north is covered in the [rail guide](/guides/hong-kong-high-speed-rail/). The airport connection is on [from Hong Kong airport into Guangdong](/guides/hong-kong-airport-to-guangdong/). A shorter stay that starts in Hong Kong is on [weekends from Hong Kong](/guides/weekends-from-hong-kong/). The wider map is the [Greater Bay](/guides/greater-bay/).
 
 ## Where a butler fits
 

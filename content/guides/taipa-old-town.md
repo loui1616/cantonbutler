@@ -2,14 +2,14 @@
 title: "Taipa Old Town, Macau"
 description: "Taipa Old Town is the village quarter on Taipa, beside Cotai. Rua do Cunha, the Taipa Houses, and Pak Tai Temple make a short walk. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## What Taipa is
 
 Taipa was a fishing island before landfill joined it to Coloane. That reclaimed ground is Cotai, the resort strip. The village did not rebuild to match. Two- and three-storey shophouses, incense, and scooters still sit a short walk from the casino towers. The contrast is the point.
 
-The [historic center](/guides/macau-historic-centre/) on the peninsula is the monument walk. Taipa is the village walk. Two hours is enough. Three is padding.
+The [historic center](/guides/macau-historic-centre/) on the peninsula is the monument walk. Taipa is the village walk. [Coloane](/guides/macau-coloane/) is the southern village. Two hours is enough. Three is padding.
 
 ## The three stops
 

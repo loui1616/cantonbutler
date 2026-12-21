@@ -2,7 +2,7 @@
 title: "Paying in China"
 description: "Street payments run on Alipay, WeChat Pay, cards, and cash. The butler fee is a separate payment, agreed before the day. Set the wallet up before you fly, and test it with a small charge."
 category: "Practical"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## Two different bills
@@ -15,7 +15,7 @@ Everything else is between you and the business: hotels, trains, meals, tickets,
 
 ## What actually works on the street
 
-In Guangzhou, Foshan, and Shenzhen, a normal day is a QR code. The two wallets that matter are Alipay and WeChat Pay (Weixin Pay). Cash is legal and useful as a reserve. A foreign Visa or Mastercard works in many hotels, at airports, and in some larger restaurants, and it fails in a lot of small rooms. Macau is more used to cards and to Hong Kong dollars as well as patacas and renminbi. Do not assume a Macau cafe is a preview of a Guangzhou cafe.
+In Guangzhou, Foshan, and Shenzhen, a normal day is a QR code. The two wallets that matter are Alipay and WeChat Pay (Weixin Pay). Cash is legal and useful as a reserve. A foreign Visa or Mastercard works in many hotels, at airports, and in some larger restaurants, and it fails in a lot of small rooms. Macau is more used to cards and to Hong Kong dollars as well as patacas and renminbi. Do not assume a Macau cafe is a preview of a Guangzhou cafe. The Macau meals themselves are on [eating in Macau](/guides/macau-food/).
 
 A wallet with a linked foreign card is for paying merchants. It is not a Chinese bank account. Person-to-person transfers, red packets, and many "send money to this personal code" flows are outside what that foreign card is allowed to do. If you scan a code and the app refuses the card, ask for a merchant code or pay cash. Do not hand the phone to someone who offers to fix it.
 

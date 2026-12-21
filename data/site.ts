@@ -189,6 +189,11 @@ export const entryLinks = [
     note: "Thirty days, 240-hour transit, or a visa issued before the flight. Read against the immigration administration in December 2026.",
   },
   {
+    label: "China visa from Hong Kong",
+    href: "/guides/china-visa-from-hong-kong/",
+    note: "The same mainland permissions, asked from a Hong Kong crossing. Hong Kong entry is a separate rule.",
+  },
+  {
     label: "Entering and leaving",
     href: "/guides/entering-china/",
     note: "The stamp, Baiyun, Bao'an, the train from Hong Kong, and the Macau border.",
@@ -199,26 +204,30 @@ export const guideCategories = [
   {
     id: "food",
     name: "Food",
-    blurb: "What the four cities eat, meal by meal, including Shunde desserts.",
+    blurb: "What the four cities eat, meal by meal, including Shunde desserts and the Chaoshan table.",
     items: [
       { label: "Eating in Canton", href: "/guides/guangzhou-food/" },
       { label: "Double-skin milk in Shunde", href: "/guides/shunde-double-skin-milk/" },
       { label: "Eating in Shunde", href: "/guides/shunde-food/" },
       { label: "Eating in Macau", href: "/guides/macau-food/" },
+      { label: "Chaozhou tea and food", href: "/guides/chaozhou-tea-food/" },
+      { label: "Shantou beef hotpot", href: "/guides/shantou-beef-hotpot/" },
       { label: "Morning tea", href: "/experiences/guangzhou/yum-cha/" },
     ],
   },
   {
     id: "culture",
     name: "Culture",
-    blurb: "Lion dance, ceramics, arcade streets, Yongqing Fang, Huaqiangbei, Dafen, and the diaspora towns.",
+    blurb: "Lion dance, ceramics, Wing Chun, arcade streets, Huaqiangbei, OCT-LOFT, Dafen, and the diaspora towns.",
     items: [
       { label: "Lion dance", href: "/experiences/foshan/lion-dance/" },
       { label: "Ceramics studio", href: "/experiences/foshan/ceramics/" },
+      { label: "Wing Chun in Foshan", href: "/guides/wing-chun-foshan/" },
       { label: "Arcade streets", href: "/guides/guangzhou-arcade-streets/" },
       { label: "Yongqing Fang", href: "/guides/yongqing-fang/" },
       { label: "Ancestral halls", href: "/guides/ancestral-halls/" },
       { label: "Huaqiangbei", href: "/guides/huaqiangbei/" },
+      { label: "OCT-LOFT", href: "/guides/oct-loft/" },
       { label: "Dafen", href: "/guides/dafen-oil-painting-village/" },
       { label: "Kaiping watchtowers", href: "/guides/kaiping-diaolou/" },
       { label: "Sun Yat-sen's village", href: "/guides/zhongshan-cuiheng/" },
@@ -227,7 +236,7 @@ export const guideCategories = [
   {
     id: "historic-places",
     name: "Historic places",
-    blurb: "Zumiao, Liangyuan, Shamian, the Chen Clan hall, Nantou, Dapeng, and Macau's historic center.",
+    blurb: "Zumiao, Shamian, Nantou, Macau, and the gardens, forts, and old towns beyond the four hosted cities.",
     items: [
       { label: "Zumiao", href: "/guides/zumiao/" },
       { label: "Liangyuan", href: "/guides/liangyuan-garden/" },
@@ -242,12 +251,19 @@ export const guideCategories = [
       { label: "Dapeng Fortress", href: "/guides/dapeng-fortress/" },
       { label: "Macau historic center", href: "/guides/macau-historic-centre/" },
       { label: "Taipa Old Town", href: "/guides/taipa-old-town/" },
+      { label: "Coloane", href: "/guides/macau-coloane/" },
+      { label: "Keyuan Garden", href: "/guides/dongguan-keyuan/" },
+      { label: "Humen", href: "/guides/dongguan-humen/" },
+      { label: "Huizhou West Lake", href: "/guides/huizhou-west-lake/" },
+      { label: "Seven Star Crags", href: "/guides/zhaoqing-seven-star-crags/" },
+      { label: "Guangji Bridge", href: "/guides/chaozhou-guangji-bridge/" },
+      { label: "Nanhua Temple", href: "/guides/nanhua-temple/" },
     ],
   },
   {
     id: "hiking",
     name: "Hiking",
-    blurb: "City hills, mountains in the bay, a Hong Kong trail, and the ranges north of Guangzhou.",
+    blurb: "City hills, mountains in the bay, a Hong Kong trail, and the ranges and gorges north of Guangzhou.",
     items: [
       { label: "Baiyun Mountain", href: "/guides/baiyun-mountain/" },
       { label: "Xiqiao Mountain", href: "/guides/xiqiao-mountain/" },
@@ -256,12 +272,14 @@ export const guideCategories = [
       { label: "MacLehose Trail", href: "/guides/maclehose-trail/" },
       { label: "Danxia Mountain", href: "/guides/danxia-mountain/" },
       { label: "Yingxi Peak Forest", href: "/guides/yingxi-peak-forest/" },
+      { label: "Gulong Gorge", href: "/guides/qingyuan-gulong-gorge/" },
+      { label: "Lianzhou underground river", href: "/guides/lianzhou-underground-river/" },
     ],
   },
   {
     id: "places",
     name: "Places",
-    blurb: "City guides, the Greater Bay, and cities a host does not work in.",
+    blurb: "City guides, the Greater Bay, and Guangdong cities a host does not work in.",
     items: [
       { label: "Guangzhou", href: "/places/guangzhou/" },
       { label: "Foshan", href: "/places/foshan/" },
@@ -273,6 +291,10 @@ export const guideCategories = [
       { label: "Jiangmen", href: "/guides/jiangmen/" },
       { label: "Huizhou", href: "/guides/huizhou/" },
       { label: "Zhaoqing", href: "/guides/zhaoqing/" },
+      { label: "Chaozhou", href: "/guides/chaozhou/" },
+      { label: "Shantou", href: "/guides/shantou/" },
+      { label: "Qingyuan", href: "/guides/qingyuan/" },
+      { label: "Shaoguan", href: "/guides/shaoguan/" },
       { label: "Shenzhen Bay", href: "/guides/shenzhen-bay/" },
     ],
   },
@@ -295,17 +317,25 @@ export const guideCategories = [
   {
     id: "itineraries",
     name: "Itineraries",
-    blurb: "How the days fit together.",
+    blurb: "How the days fit together, including a weekend that starts in Hong Kong.",
     items: [
       { label: "Ten days in Canton", href: "/guides/ten-days-guangzhou-foshan-shenzhen/" },
       { label: "Foshan, often skipped", href: "/guides/foshan-overlooked/" },
+      { label: "Weekends from Hong Kong", href: "/guides/weekends-from-hong-kong/" },
     ],
   },
   {
     id: "getting-around",
     name: "Getting around",
-    blurb: "The train in from Hong Kong.",
-    items: [{ label: "Hong Kong by high-speed rail", href: "/guides/hong-kong-high-speed-rail/" }],
+    blurb: "The train, the airport, and the crossings from Hong Kong into the hosted cities.",
+    items: [
+      { label: "Hong Kong by high-speed rail", href: "/guides/hong-kong-high-speed-rail/" },
+      { label: "Hong Kong airport to Guangdong", href: "/guides/hong-kong-airport-to-guangdong/" },
+      { label: "Hong Kong to Guangzhou", href: "/guides/hong-kong-to-guangzhou/" },
+      { label: "Hong Kong to Shenzhen", href: "/guides/hong-kong-to-shenzhen/" },
+      { label: "Hong Kong to Foshan", href: "/guides/hong-kong-to-foshan/" },
+      { label: "Hong Kong to Macau", href: "/guides/hong-kong-to-macau/" },
+    ],
   },
   {
     id: "practical",
@@ -313,6 +343,7 @@ export const guideCategories = [
     blurb: "The border rules, paying, weather, and a working phone.",
     items: [
       { label: "Current entry rules", href: "/guides/china-visa/" },
+      { label: "China visa from Hong Kong", href: "/guides/china-visa-from-hong-kong/" },
       { label: "Entering and leaving", href: "/guides/entering-china/" },
       { label: "Paying in China", href: "/guides/alipay-for-foreigners/" },
       { label: "Climate", href: "/guides/climate/" },
@@ -326,7 +357,11 @@ export const guideCategories = [
 ] as const;
 
 export function guideCategoryHref(category: (typeof guideCategories)[number]) {
-  return category.items.length === 1 ? category.items[0].href : `/guides/#${category.id}`;
+  const items: readonly { href: string }[] = category.items;
+  if (items.length === 1) {
+    return items[0].href;
+  }
+  return `/guides/#${category.id}`;
 }
 
 export type GuideCategory = (typeof guideCategories)[number]["name"];

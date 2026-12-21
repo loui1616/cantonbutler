@@ -2,7 +2,7 @@
 title: "Dongguan: the garden and the fort"
 description: "Dongguan is the city the train crosses between Guangzhou and Shenzhen. Keyuan is a Qing garden. Humen is the fort at the river mouth from the Opium War. Neither is a hosted day."
 category: "Places"
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 ## The city people pass through
@@ -13,13 +13,13 @@ A host does not work in Dongguan. This page is an introduction. It is not a host
 
 ## Keyuan
 
-Keyuan, 可园, is a Qing-dynasty garden in Guancheng, the old city. Zhang Jingxiu, a Qing officer and collector, finished it in the 1860s. It is one of the four famous Lingnan gardens, with Yuyin in Panyu, [Liangyuan](/guides/liangyuan-garden/) in Foshan, and [Qinghui](/guides/qinghui-garden/) in Shunde. The garden is compact. Lattice windows, corridors, and a slender viewing pavilion are the visit. An hour is enough. It rewards a slow hour and punishes a checklist.
+[Keyuan](/guides/dongguan-keyuan/), 可园, is a Qing-dynasty garden in Guancheng, the old city. Zhang Jingxiu, a Qing officer and collector, began it in 1850 and lived there until 1864. It is one of the four famous Lingnan gardens, with Yuyin in Panyu, [Liangyuan](/guides/liangyuan-garden/) in Foshan, and [Qinghui](/guides/qinghui-garden/) in Shunde. The garden is compact. Lattice windows, corridors, and a slender viewing pavilion are the visit. An hour is enough. It rewards a slow hour and punishes a checklist.
 
 Admission and reservation rules change. Confirm them the week you go.
 
 ## Humen
 
-Humen is the fort at the mouth of the Pearl River. In 1839 Lin Zexu destroyed confiscated opium here. The Opium War fighting at the Bocca Tigris followed. The museum at the destruction pits, the sea-battle museum, and Weiyuan Fort are the half day. English labels vary. Museums often close one weekday. Confirm hours the week you go.
+[Humen](/guides/dongguan-humen/) is the fort at the mouth of the Pearl River. In 1839 Lin Zexu destroyed confiscated opium here. The Opium War fighting at the Bocca Tigris followed. The museum at the destruction pits, the sea-battle museum, and Weiyuan Fort are the half day. English labels vary. Museums often close one weekday. Confirm hours the week you go.
 
 Humen is a different trip from the garden: another side of the city, and another mood.
 
