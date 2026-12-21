@@ -8,7 +8,7 @@ import { InquiryDialog } from "@/components/inquiry-dialog";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { photos } from "@/data/photos";
 import { site } from "@/data/site";
-import { getPlaces } from "@/lib/places";
+import { cityDirectoryLinks } from "@/lib/places";
 import { organizationJson } from "@/lib/schema";
 import "./globals.css";
 
@@ -75,7 +75,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
         </main>
         <SiteFooter />
-        <CityDock publishedSlugs={getPlaces().map((place) => place.slug)} />
+        <CityDock {...cityDirectoryLinks()} />
         <WhatsAppFloat />
         <InquiryDialog />
       </body>

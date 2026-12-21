@@ -4,6 +4,7 @@ import { chinaCities } from "@/data/china-cities";
 import { placeSections, type PlaceSectionTitle } from "@/data/place-sections";
 import { cityByPlaceSlug, placeSlug } from "@/data/place-slugs";
 import { areaServed } from "@/data/site";
+import { getGuides } from "@/lib/content";
 
 export type Place = {
   slug: string;
@@ -86,6 +87,40 @@ export function getPlaces(): Place[] {
 
 export function getPlace(slug: string) {
   return getPlaces().find((place) => place.slug === slug);
+}
+
+function guideSlugSet() {
+  return new Set(getGuides().map((guide) => guide.slug));
+}
+
+export function cityGuideSlug(slug: string, guides = guideSlugSet()) {
+  if (guides.has(slug)) return slug;
+  if (slug === "zhongshan" && guides.has("zhongshan-cuiheng")) {
+    return "zhongshan-cuiheng";
+  }
+  return null;
+}
+
+export function cityDirectoryLinks() {
+  const places = new Set(getPlaces().map((place) => place.slug));
+  const guides = guideSlugSet();
+  const ready: string[] = [];
+  const hrefs: Record<string, string> = {};
+
+  for (const city of chinaCities) {
+    const slug = placeSlug(city);
+    if (places.has(slug)) {
+      ready.push(slug);
+      hrefs[slug] = `/places/${slug}/`;
+      continue;
+    }
+    const guideSlug = cityGuideSlug(slug, guides);
+    if (!guideSlug) continue;
+    ready.push(slug);
+    hrefs[slug] = `/guides/${guideSlug}/`;
+  }
+
+  return { ready, hrefs };
 }
 
 export function placeCity(slug: string) {

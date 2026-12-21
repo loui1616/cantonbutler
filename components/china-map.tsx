@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { chinaCities, type ChinaCity } from "@/data/china-cities";
 import { chinaMap, type ChinaProvince } from "@/data/china-map";
-import { placeHref, placeSlug } from "@/data/place-slugs";
+import { placeSlug } from "@/data/place-slugs";
 import { areaServed } from "@/data/site";
 
 const hostedProvince = new Set(["Guangdong", "Macau"]);
@@ -42,7 +42,13 @@ function provinceFor(city: ChinaCity) {
   return chinaMap.provinces.find((province) => province.region === city.region);
 }
 
-export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
+export function ChinaMap({
+  publishedSlugs,
+  cityHrefs,
+}: {
+  publishedSlugs: string[];
+  cityHrefs: Record<string, string>;
+}) {
   const published = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
   const [selected, setSelected] = useState("Guangdong");
   const [hovered, setHovered] = useState<string | null>(null);
@@ -64,7 +70,6 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
       <div className="flex w-full min-w-0 flex-col lg:w-[min(16rem,42%)] lg:shrink-0 lg:border-r lg:border-line">
         <div className="border-b border-line px-4 py-3">
           <p className="text-[12px] uppercase tracking-[0.16em] text-stone">Cities</p>
-          <p className="mt-1 text-[13px] leading-snug text-stone">A host works in Guangzhou, Foshan, Shenzhen, and Macau.</p>
           <input
             value={query}
             onChange={(event) => {
@@ -106,9 +111,9 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
         <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3">
           <p className="font-serif text-[28px] leading-none">{needle ? "Matches" : active.name}</p>
           <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">
-            {hostedHere
-              ? "Open a city for its guide. A host can take the day in the cities marked hosted."
-              : `Open a city for its guide. Unpublished cities say coming soon. A host works in Guangzhou, Foshan, Shenzhen, and Macau. ${active.name} is not a hosted day.`}
+            {needle || hostedHere
+              ? "Open a city for its guide."
+              : `Open a city for its guide. ${active.name} is not a hosted day.`}
           </p>
           {active.id === "Hong Kong" && !needle ? (
             <Link href="/guides/hong-kong-high-speed-rail/" className="link-quiet mt-2 inline-block text-[13px] text-ink">
@@ -120,11 +125,14 @@ export function ChinaMap({ publishedSlugs }: { publishedSlugs: string[] }) {
               const ready = published.has(placeSlug(city));
               return (
                 <li key={`${city.name}-${city.region}`}>
-                  <Link href={placeHref(city)} className="flex items-baseline justify-between gap-3 py-1.5 text-sm text-ink">
+                  <Link
+                    href={cityHrefs[placeSlug(city)] ?? `/places/${placeSlug(city)}/`}
+                    className="flex items-baseline justify-between gap-3 py-1.5 text-sm text-ink"
+                  >
                     <span>{city.name}</span>
-                    <span className={`text-[11px] tracking-[0.08em] uppercase ${isHosted(city) ? "text-brass" : "text-stone"}`}>
-                      {isHosted(city) ? "Hosted" : ready ? "Guide" : "Soon"}
-                    </span>
+                    {isHosted(city) ? null : (
+                      <span className="text-[11px] tracking-[0.08em] text-stone uppercase">{ready ? "Guide" : "Soon"}</span>
+                    )}
                   </Link>
                 </li>
               );

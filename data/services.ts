@@ -25,18 +25,19 @@ export const servicePages: ServicePage[] = [
     slug: "trip-design",
     href: "/services/trip-design/",
     title: "Trip design",
-    lede: "Trip design is a single fee for the plan and the setup. We start with a call, write a day-by-day itinerary, place the reservations, and prepare the payments you will need on the ground. The host's company during the days themselves is booked separately, as a day butler.",
+    lede: "Trip design is a single fee for the plan and the setup. We start with a call, write a day-by-day itinerary, place the reservations, and prepare the payments you will need on the ground. A 7-seat car, a business vehicle, a transfer, or airport pickup can be placed with the plan. The host's company during the days themselves is booked separately, as a day butler.",
     price: `From ${tripFrom}`,
     priceNote: `${tripFrom}–${tripTo}, once. The fee moves with the length of the trip and the number of reservations we place.`,
     included: [
       "A call to hear how you actually travel",
       "A day-by-day itinerary for Guangzhou, Foshan, Shenzhen, and Macau",
       "Reservations placed in your name",
+      "A 7-seat car, a business vehicle, transfers, or airport pickup, when the plan needs them",
       "Payment setup so the first day is not spent on apps",
     ],
     excluded: [
       "The host walking with you (that is the day butler)",
-      "Hotels, trains, meals, and tickets, which you pay directly",
+      "Hotels, trains, meals, tickets, and the car, which you pay directly",
       "A second round of replanning after the trip has started",
     ],
     steps: [
@@ -78,13 +79,15 @@ export const servicePages: ServicePage[] = [
       "Translation as the day moves",
       "Reservations made with you, including mini-programs",
       "Help in shops, with the bill paid by you at the venue",
-      "City transport arranged, then paid by you",
+      "A 7-seat car or a business vehicle for the day, paid by you",
+      "Transfers, including airport pickup at Baiyun, Bao'an, or Macau airport, paid by you",
     ],
     excluded: [
       "Meals, tickets, shopping, and hotels",
+      "The car, which is paid by you",
       "Intercity flights",
       "A second host",
-      "Hong Kong, which is outside the service area",
+      "Hong Kong, including a meeting in the Hong Kong arrivals hall",
     ],
     steps: [
       {

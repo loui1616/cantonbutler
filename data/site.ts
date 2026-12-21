@@ -177,7 +177,7 @@ export const frictions = [
     id: "getting-around",
     index: "04",
     title: "Getting around",
-    body: "Metro, taxis, high-speed rail, and the border at Hong Kong or Macau. Hong Kong itself is outside the service area. The ride into Canton is part of the plan.",
+    body: "Metro, taxis, a 7-seat car or a business vehicle, and the high-speed train. Transfers and airport pickup at Baiyun, Bao'an, or Macau airport can be arranged. The car is paid by you. Hong Kong itself is outside the service area.",
     href: "/guides/hong-kong-high-speed-rail/",
   },
 ] as const;
@@ -381,6 +381,11 @@ export const faqs = [
     question: "Which cities do you cover?",
     answer:
       "Guangzhou, Foshan, Shenzhen, and Macau. Shenzhen and Macau are longer days because of the train or the border. Hong Kong is outside the service area.",
+  },
+  {
+    question: "Can you arrange a car or an airport pickup?",
+    answer:
+      "Yes. We arrange a 7-seat car or a business vehicle for transfers in Guangzhou, Foshan, Shenzhen, and Macau, including pickup at Baiyun, Bao'an, or Macau airport. The car is paid by you, separately from the butler fee. A host does not meet you in the Hong Kong arrivals hall.",
   },
   {
     question: "What if I only need help before the flight?",

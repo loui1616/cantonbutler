@@ -6,6 +6,8 @@ import { useEffect, useRef, useState } from "react";
 import { CtaButton } from "@/components/cta-button";
 import { entryLinks, guideCategories, guideCategoryHref, navExperiences, servicePriceLabel, services } from "@/data/site";
 
+const GUIDE_MENU_PREVIEW = 10;
+
 function Chevron({ up = false }: { up?: boolean }) {
   return (
     <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" className={up ? "rotate-180" : ""}>
@@ -181,11 +183,16 @@ export function SiteHeader() {
                     </Link>
                     {category.items.length > 1 ? (
                       <div className="mt-2 flex flex-col gap-1 pl-3">
-                        {category.items.map((item) => (
+                        {category.items.slice(0, GUIDE_MENU_PREVIEW).map((item) => (
                           <Link key={item.href} href={item.href} className="text-sm text-stone">
                             {item.label}
                           </Link>
                         ))}
+                        {category.items.length > GUIDE_MENU_PREVIEW ? (
+                          <Link href={guideCategoryHref(category)} className="text-sm text-brass">
+                            View more
+                          </Link>
+                        ) : null}
                       </div>
                     ) : null}
                   </div>
@@ -316,11 +323,16 @@ function GuidesPanel() {
             {category.name}
           </Link>
           <div className="mt-3 flex flex-col gap-2">
-            {category.items.map((item) => (
+            {category.items.slice(0, GUIDE_MENU_PREVIEW).map((item) => (
               <Link key={item.href} href={item.href} className="text-[14px] leading-snug text-white/70 hover:text-ink">
                 {item.label}
               </Link>
             ))}
+            {category.items.length > GUIDE_MENU_PREVIEW ? (
+              <Link href={guideCategoryHref(category)} className="text-[14px] leading-snug text-brass hover:text-ink">
+                View more
+              </Link>
+            ) : null}
           </div>
         </div>
       ))}

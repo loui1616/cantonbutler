@@ -6,7 +6,7 @@ import { placeParams } from "@/data/place-slugs";
 import { cityPhoto } from "@/data/photos";
 import { areaServed, site } from "@/data/site";
 import { formatDate, getGuide } from "@/lib/content";
-import { getPlace, placeCity, placeHub } from "@/lib/places";
+import { cityGuideSlug, getPlace, placeCity, placeHub } from "@/lib/places";
 import { pageMeta } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -23,6 +23,16 @@ export async function generateMetadata({ params }: Props) {
   if (!city) return {};
   const place = getPlace(slug);
   if (!place) {
+    const guideSlug = cityGuideSlug(slug);
+    const guide = guideSlug ? getGuide(guideSlug) : undefined;
+    if (guide) {
+      return pageMeta({
+        title: city.name,
+        description: guide.description,
+        path: `/places/${slug}/`,
+        index: false,
+      });
+    }
     return pageMeta({
       title: `${city.name} · Coming soon`,
       description: `The ${city.name} city guide is still being written. A host works in Guangzhou, Foshan, Shenzhen, and Macau.`,
@@ -46,39 +56,45 @@ export default async function PlacePage({ params }: Props) {
   const regionLabel = city.region === "municipal" ? "Municipality" : city.region === "autonomous" ? "Special administrative region" : city.region;
 
   if (!place) {
-    const publishedGuide =
-      getGuide(slug) ?? (slug === "zhongshan" ? getGuide("zhongshan-cuiheng") : undefined);
+    const guideSlug = cityGuideSlug(slug);
+    const publishedGuide = guideSlug ? getGuide(guideSlug) : undefined;
     return (
       <>
         <article className="mx-auto max-w-[760px] px-6 pb-16 pt-16 lg:pt-24">
           <p className="text-[12px] uppercase tracking-[0.14em] text-stone">{regionLabel}</p>
           <h1 className="mt-4 text-[clamp(44px,6vw,72px)] leading-[0.96]">{city.name}</h1>
-          <p className="mt-6 text-[13px] uppercase tracking-[0.16em] text-brass">Coming soon</p>
-          <p className="mt-6 max-w-[36rem] border-l-2 border-brass pl-5 text-[18px] leading-relaxed">
-            The city directory for {city.name} is still being written.
-          </p>
-          {city.name === "Hong Kong" ? (
-            <p className="mt-6 max-w-[36rem]">
-              Hong Kong is outside the service area. The train into Canton is on{" "}
-              <Link href="/guides/hong-kong-high-speed-rail/" className="link-quiet text-ink">
-                Hong Kong by high-speed rail
-              </Link>
-              . The airport and the other crossings are on{" "}
-              <Link href="/guides/hong-kong-airport-to-guangdong/" className="link-quiet text-ink">
-                from Hong Kong airport into Guangdong
-              </Link>
-              .
-            </p>
-          ) : publishedGuide ? (
-            <p className="mt-6 max-w-[36rem]">
-              A published introduction is on{" "}
-              <Link href={`/guides/${publishedGuide.slug}/`} className="link-quiet text-ink">
-                {publishedGuide.title}
-              </Link>
-              . A guide is not a hosted day. A host works in Guangzhou, Foshan, Shenzhen, and Macau.
-            </p>
+          {publishedGuide ? (
+            <>
+              <p className="mt-6 max-w-[36rem] border-l-2 border-brass pl-5 text-[18px] leading-relaxed">
+                The introduction is on{" "}
+                <Link href={`/guides/${publishedGuide.slug}/`} className="link-quiet text-ink">
+                  {publishedGuide.title}
+                </Link>
+                . A guide is not a hosted day. A host works in Guangzhou, Foshan, Shenzhen, and Macau.
+              </p>
+            </>
           ) : (
-            <p className="mt-6 max-w-[36rem]">A host works in Guangzhou, Foshan, Shenzhen, and Macau.</p>
+            <>
+              <p className="mt-6 text-[13px] uppercase tracking-[0.16em] text-brass">Coming soon</p>
+              <p className="mt-6 max-w-[36rem] border-l-2 border-brass pl-5 text-[18px] leading-relaxed">
+                The city directory for {city.name} is still being written.
+              </p>
+              {city.name === "Hong Kong" ? (
+                <p className="mt-6 max-w-[36rem]">
+                  Hong Kong is outside the service area. The train into Canton is on{" "}
+                  <Link href="/guides/hong-kong-high-speed-rail/" className="link-quiet text-ink">
+                    Hong Kong by high-speed rail
+                  </Link>
+                  . The airport and the other crossings are on{" "}
+                  <Link href="/guides/hong-kong-airport-to-guangdong/" className="link-quiet text-ink">
+                    from Hong Kong airport into Guangdong
+                  </Link>
+                  .
+                </p>
+              ) : (
+                <p className="mt-6 max-w-[36rem]">A host works in Guangzhou, Foshan, Shenzhen, and Macau.</p>
+              )}
+            </>
           )}
         </article>
         <ClosingCta body="If the trip is Guangzhou, Foshan, Shenzhen, or Macau, write with the dates." />

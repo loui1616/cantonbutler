@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChinaMap } from "@/components/china-map";
 
-export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
+export function CityDock({ ready, hrefs }: { ready: string[]; hrefs: Record<string, string> }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [pinned, setPinned] = useState(false);
@@ -72,7 +72,7 @@ export function CityDock({ publishedSlugs }: { publishedSlugs: string[] }) {
             closeTimer.current = window.setTimeout(() => setOpen(false), 180);
           }}
         >
-          {open ? <ChinaMap publishedSlugs={publishedSlugs} /> : null}
+          {open ? <ChinaMap publishedSlugs={ready} cityHrefs={hrefs} /> : null}
           <button
             type="button"
             className="group flex shrink-0 flex-row-reverse items-center rounded-full border border-line bg-paper p-3 text-ink shadow-[0_10px_30px_rgba(0,0,0,0.35)] touch-manipulation"
