@@ -226,7 +226,7 @@ export const guideCategories = [
   {
     id: "culture",
     name: "Culture",
-    blurb: "Lion dance, ceramics, Wing Chun, arcade streets, Huaqiangbei, OCT-LOFT, Dafen, and the diaspora towns.",
+    blurb: "Lion dance, ceramics, Xiangyunsha, Wing Chun, arcade streets, Huaqiangbei, OCT-LOFT, Dafen, and the diaspora towns.",
     items: [
       { label: "Lion dance", href: "/experiences/foshan/lion-dance/" },
       { label: "Ceramics studio", href: "/experiences/foshan/ceramics/" },

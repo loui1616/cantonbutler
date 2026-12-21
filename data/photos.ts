@@ -511,6 +511,13 @@ export const photos = {
     credit: "Beryl Chan, CC0",
     href: "https://commons.wikimedia.org/wiki/File:A_rainy_day_in_Tianhe_District,_Guangzhou,_China.jpg",
   },
+  xiangyunshaPouches: {
+    src: "/photos/xiangyunsha-pouches.jpg",
+    alt: "Xiangyunsha phone pouches and a face mask in a display case",
+    place: "Display case",
+    credit: "Canton Butler",
+    href: "/photos/xiangyunsha-pouches.jpg",
+  },
 } as const satisfies Record<string, Photo>;
 
 export const photoCredits = Object.values(photos);
@@ -615,6 +622,7 @@ const guidePhotos: Record<string, Photo> = {
   "china-esim": photos.esim,
   "is-china-safe": photos.street,
   "mini-program-reservations": photos.paying,
+  xiangyunsha: photos.xiangyunshaPouches,
 };
 
 export function guidePhoto(slug: string): Photo | null {

@@ -10,6 +10,11 @@ function inline(text: string) {
 
 function renderBlock(block: string) {
   const lines = block.split("\n");
+  const image = lines.length === 1 ? lines[0].match(/^!\[([^\]]*)\]\((\/photos\/[a-z0-9.-]+\.jpg)\)$/) : null;
+  if (image) {
+    const alt = image[1].replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+    return `<figure><img src="${image[2]}" alt="${alt}" /></figure>`;
+  }
   if (lines.length > 0 && lines.every((line) => line.startsWith("## "))) {
     return lines.map((line) => `<h2>${inline(line.slice(3))}</h2>`).join("");
   }

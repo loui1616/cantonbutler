@@ -14,7 +14,7 @@ const staticUpdated = {
   "/services/remote-support/": "2026-12-19",
   "/pricing/": "2026-12-19",
   "/experiences/": "2026-12-19",
-  "/guides/": "2026-12-20",
+  "/guides/": "2026-12-21",
   "/places/": "2026-12-20",
   "/about/": "2026-12-19",
   "/privacy/": "2026-12-18",

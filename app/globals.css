@@ -286,8 +286,15 @@ summary {
 }
 
 .butler-prose p,
-.butler-prose ul {
+.butler-prose ul,
+.butler-prose figure {
   margin-top: 1.25rem;
+}
+
+.butler-prose figure img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .butler-prose ul {

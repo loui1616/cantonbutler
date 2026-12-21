@@ -73,7 +73,11 @@ export default async function GuidePage({ params }: Props) {
         </header>
         {photo ? (
           <figure className="mt-10">
-            <img src={photo.src} alt={photo.alt} className="aspect-[3/2] w-full object-cover" />
+            <img
+              src={photo.src}
+              alt={photo.alt}
+              className={guide.slug === "xiangyunsha" ? "h-auto w-full" : "aspect-[3/2] w-full object-cover"}
+            />
             <figcaption className="mt-3 text-[11px] text-stone">
               {photo.place} · {photo.credit}
             </figcaption>
