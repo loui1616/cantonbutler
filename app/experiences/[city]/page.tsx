@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props) {
   if (!city) return {};
   return pageMeta({
     title: city.h1,
-    description: city.lede,
+    description: city.meta,
     path: `/experiences/${city.slug}/`,
     image: cityPhoto(city.slug),
   });
@@ -79,7 +79,7 @@ export default async function CityPage({ params }: Props) {
           </Link>
         </p>
       </div>
-      <ClosingCta body={`Tell us if you want this city as a day with a host. ${city.name} is quoted from the day rate before you pay.`} />
+      <ClosingCta body={`Tell us if you want ${city.name} as a day with a host. We confirm the fee from the day rate before you pay.`} />
     </>
   );
 }

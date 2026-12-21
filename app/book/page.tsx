@@ -4,8 +4,8 @@ import { site, whatsappUrl } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Plan my trip",
-  description: "Open WhatsApp and plan a Canton Butler trip.",
+  title: "Chat on WhatsApp",
+  description: "Open WhatsApp and write to Canton Butler.",
   path: "/book/",
   index: false,
 });
@@ -24,9 +24,9 @@ export default async function BookPage() {
       {href ? <BookJump href={href} /> : null}
       <header className="mx-auto max-w-[1120px] px-6 pb-10 pt-12 lg:pt-16">
         <p className="text-[12px] uppercase tracking-[0.14em] text-stone">Book</p>
-        <h1 className="mt-4 max-w-[12em] text-[clamp(36px,4vw,56px)] leading-[1.1]">Plan my trip</h1>
+        <h1 className="mt-4 max-w-[12em] text-[clamp(36px,4vw,56px)] leading-[1.1]">Chat on WhatsApp</h1>
         <p className="mt-6 max-w-[68ch]">
-          This page opens WhatsApp with a note to Canton Butler. The number is {site.whatsappDisplay}. The code uses the same link, for a card or a printed note. You can also write to {site.email}.
+          This page opens WhatsApp with a note to Canton Butler. The number is {site.whatsappDisplay}. You can scan the code with your phone, or write to {site.email}. We reply within 24 hours.
         </p>
       </header>
       <section className="mx-auto grid max-w-[1120px] gap-10 px-6 pb-20 lg:grid-cols-[1fr_220px]">
@@ -37,11 +37,11 @@ export default async function BookPage() {
           <div className="mt-8">
             {href ? (
               <a className="btn-brass" href={href}>
-                Plan My Trip
+                Chat on WhatsApp
               </a>
             ) : (
               <a className="btn-brass" href="#message">
-                Plan My Trip
+                Chat on WhatsApp
               </a>
             )}
           </div>
@@ -59,7 +59,7 @@ export default async function BookPage() {
             aria-label="QR code for the booking link"
             dangerouslySetInnerHTML={{ __html: svg.replace(/<\?xml.*?\?>/, "") }}
           />
-          <p className="mt-3 text-sm text-stone">Same link as the button.</p>
+          <p className="mt-3 text-sm text-stone">Scan to open the same chat.</p>
         </div>
       </section>
     </>

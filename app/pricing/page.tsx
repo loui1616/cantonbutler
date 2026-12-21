@@ -7,9 +7,9 @@ import { faqs, priceMovers, site, usd } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Prices",
+  title: "Prices and fees",
   description:
-    "Published fees for Canton Butler: trip design from $150, a day butler from $300, and remote support at $79. Venues are paid by you.",
+    "Published fees in US dollars: a day butler from $300, trip design from $150, and remote support at $79. You pay restaurants, tickets, and hotels yourself.",
   path: "/pricing/",
 });
 
@@ -18,19 +18,19 @@ const rows = [
     name: "Trip design",
     fee: `${usd(site.prices.tripDesign.from)}–${usd(site.prices.tripDesign.to)}`,
     unit: "once",
-    note: "Moves with the length of the plan and the number of bookings.",
+    note: "Depends on how long the trip is and how many bookings we make.",
   },
   {
     name: "Day butler",
     fee: `${usd(site.prices.dayButler.from)}–${usd(site.prices.dayButler.to)}`,
     unit: "a day",
-    note: "Moves with the city, the length, and the size of the party.",
+    note: "Depends on the city, the length of the day, and the size of the party.",
   },
   {
     name: "Remote support",
     fee: usd(site.prices.remote.amount),
-    unit: "a case",
-    note: "A flat fee. A second problem is a second case.",
+    unit: "one problem",
+    note: "A flat fee. A second problem is another $79.",
   },
 ];
 
@@ -51,7 +51,7 @@ export default function PricingPage() {
       <PageHeader
         eyebrow="Pricing"
         title="Prices"
-        lede="The butler fee is published here. Shops, restaurants, tickets, and hotels keep their own prices, and you pay those directly."
+        lede="The butler fee is published here, in US dollars. Shops, restaurants, tickets, and hotels keep their own prices, and you pay those directly."
       />
       <section className="mx-auto max-w-[1120px] px-6">
         <div className="overflow-x-auto">
@@ -60,7 +60,7 @@ export default function PricingPage() {
               <tr className="text-[12px] uppercase tracking-[0.14em] text-stone">
                 <th className="border-b border-line py-3 font-medium">Service</th>
                 <th className="border-b border-line py-3 font-medium">Fee</th>
-                <th className="border-b border-line py-3 font-medium">What moves it</th>
+                <th className="border-b border-line py-3 font-medium">What changes the price</th>
               </tr>
             </thead>
             <tbody>
@@ -81,7 +81,7 @@ export default function PricingPage() {
         </div>
       </section>
       <section className="mx-auto max-w-[1120px] px-6 py-16">
-        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">What changes the fee</h2>
+        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">What changes the price</h2>
         <ul className="mt-8 max-w-[68ch] border-t border-line">
           {priceMovers.map((item) => (
             <li key={item} className="border-b border-line py-4">
@@ -91,13 +91,13 @@ export default function PricingPage() {
         </ul>
       </section>
       <section className="mx-auto max-w-[1120px] px-6 pb-8">
-        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">A day, written out</h2>
+        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">One day in Foshan</h2>
         <div className="mt-8">
           <SampleDay />
         </div>
       </section>
       <section className="mx-auto max-w-[1120px] px-6 py-16">
-        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">Questions</h2>
+        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">Common questions</h2>
         <div className="mt-8">
           <FaqList items={faqs} />
         </div>

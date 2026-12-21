@@ -6,11 +6,8 @@ import { CtaButton } from "@/components/cta-button";
 import { posters } from "@/data/posters";
 import { site } from "@/data/site";
 
-const intervalMs = 8000;
-
 export function HeroPosters() {
   const [index, setIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
   const [loaded, setLoaded] = useState(() => new Set([0]));
   const poster = posters[index];
 
@@ -23,25 +20,8 @@ export function HeroPosters() {
     });
   }, [index]);
 
-  useEffect(() => {
-    if (paused) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const id = window.setInterval(() => {
-      setIndex((current) => (current + 1) % posters.length);
-    }, intervalMs);
-    return () => window.clearInterval(id);
-  }, [paused, index]);
-
   return (
-    <section
-      className="under-header relative min-h-[100svh]"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false);
-      }}
-    >
+    <section className="under-header relative min-h-[100svh]">
       {posters.map((item, itemIndex) =>
         loaded.has(itemIndex) ? (
           <img

@@ -12,18 +12,18 @@ const boards: Record<
 > = {
   "day-butler": {
     photo: photos.street,
-    kicker: "Flagship",
-    body: "A named host beside you for the day. Translation, reservations, and the route through the city. You pay the venues yourself.",
+    kicker: "The main service",
+    body: "A named host beside you for up to 10 hours. Translation, reservations, and the route through the city. You pay the venues yourself.",
   },
   "trip-design": {
     photo: photos.chen,
-    kicker: "Before the dates",
+    kicker: "Before you travel",
     body: "One fee for the plan. A day-by-day route, the reservations, and the payments you will need on the ground.",
   },
   "remote-support": {
     photo: photos.hero,
     kicker: "From home",
-    body: "One case before you fly: a payment app, an eSIM, or the reservation that is blocking the trip. WhatsApp stays open on the dates you book.",
+    body: "One problem before you fly: a payment app, an eSIM, or the reservation that is blocking the trip. WhatsApp stays open on the dates you book.",
   },
 };
 
@@ -38,7 +38,7 @@ export function ServiceBoard() {
   return (
     <section className="mx-auto max-w-[1280px] px-6 py-20 lg:py-28">
       <p className="text-[12px] uppercase tracking-[0.22em] text-brass">Services</p>
-      <h2 className="mt-4 max-w-[12em] text-[clamp(40px,5vw,72px)] leading-[0.98]">Choose how the day is handled</h2>
+      <h2 className="mt-4 max-w-[12em] text-[clamp(40px,5vw,72px)] leading-[0.98]">Three ways to hire us</h2>
       <div className="mt-12 grid gap-3 lg:grid-cols-12">
         <div className="flex flex-col gap-2 lg:col-span-4" role="tablist" aria-label="Butler services">
           {ordered.map((service) => {
@@ -79,7 +79,7 @@ export function ServiceBoard() {
             <div className="mt-8 flex flex-wrap items-center gap-6">
               <CtaButton />
               <Link href={current.href} className="link-quiet text-sm text-ink">
-                Read {current.name.toLowerCase()}
+                How it works
               </Link>
             </div>
             <p className="mt-6 text-[10px] text-ink/50">

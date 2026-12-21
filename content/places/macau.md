@@ -1,5 +1,5 @@
 ---
-title: "Macau"
+title: "Macau city guide"
 description: "Things to do in Macau: the historic center, Taipa, Coloane, and the Macanese table. A longer day because of the border. The peninsula, Taipa, Cotai, and Coloane are different stays."
 city: "Macau"
 region: "autonomous"

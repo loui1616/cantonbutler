@@ -45,7 +45,7 @@ export function ServiceView({ service }: { service: ServicePage }) {
       ) : null}
       <section className="mx-auto grid max-w-[1120px] gap-12 px-6 py-8 lg:grid-cols-2">
         <div>
-          <h2 className="text-[28px] leading-[1.2]">Included</h2>
+          <h2 className="text-[28px] leading-[1.2]">What is included</h2>
           <ul className="mt-6 space-y-3 border-t border-line">
             {service.included.map((item) => (
               <li key={item} className="border-b border-line py-3">
@@ -55,7 +55,7 @@ export function ServiceView({ service }: { service: ServicePage }) {
           </ul>
         </div>
         <div>
-          <h2 className="text-[28px] leading-[1.2]">Not included</h2>
+          <h2 className="text-[28px] leading-[1.2]">What is not included</h2>
           <ul className="mt-6 space-y-3 border-t border-line">
             {service.excluded.map((item) => (
               <li key={item} className="border-b border-line py-3 text-stone">
@@ -66,7 +66,7 @@ export function ServiceView({ service }: { service: ServicePage }) {
         </div>
       </section>
       <section className="mx-auto max-w-[1120px] px-6 py-16">
-        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">How it runs</h2>
+        <h2 className="text-[28px] leading-[1.2] lg:text-[32px]">How it works</h2>
         <ol className="mt-8 border-t border-line">
           {service.steps.map((step, index) => (
             <li key={step.title} className="grid gap-3 border-b border-line py-6 sm:grid-cols-[4rem_1fr]">
@@ -80,7 +80,7 @@ export function ServiceView({ service }: { service: ServicePage }) {
         </ol>
       </section>
       <section className="mx-auto max-w-[1120px] px-6 pb-8">
-        <h2 className="text-[28px] leading-[1.2]">What moves the fee</h2>
+        <h2 className="text-[28px] leading-[1.2]">What changes the price</h2>
         <ul className="mt-6 max-w-[68ch] space-y-3">
           {service.movers.map((item) => (
             <li key={item} className="border-t border-line pt-3">

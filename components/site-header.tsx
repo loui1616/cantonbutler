@@ -97,7 +97,7 @@ export function SiteHeader() {
           <NavButton label="Services" open={drop === "services"} onOpen={() => showDrop("services")} />
           <NavButton label="Experiences" open={drop === "experiences"} onOpen={() => showDrop("experiences")} />
           <NavButton label="Guides" open={drop === "guides"} onOpen={() => showDrop("guides")} />
-          <NavButton label="Entry" open={drop === "entry"} onOpen={() => showDrop("entry")} />
+          <NavButton label="Visas" open={drop === "entry"} onOpen={() => showDrop("entry")} />
           <Link href="/pricing/" className="whitespace-nowrap text-sm font-medium text-ink" onMouseEnter={() => setDrop(null)}>
             Pricing
           </Link>
@@ -201,7 +201,7 @@ export function SiteHeader() {
             </details>
             <details>
               <summary className="flex cursor-pointer items-center justify-between font-serif text-[32px] leading-none tracking-[-0.02em] text-ink">
-                Entry
+                Visas
                 <Chevron />
               </summary>
               <div className="mt-4 flex flex-col gap-3">
@@ -262,7 +262,7 @@ function ServicesPanel() {
           </span>
           <span className="mt-3 block text-[14px] leading-relaxed text-white/70 group-hover:text-ink">
             {service.menu} {servicePriceLabel(service.slug)}.
-            {"flagship" in service ? <span className="text-brass"> Flagship.</span> : null}
+            {"flagship" in service ? <span className="text-brass"> The main service.</span> : null}
           </span>
         </Link>
       ))}

@@ -148,7 +148,7 @@ export default async function PlacePage({ params }: Props) {
               </Link>
             ) : (
               <p className="mt-6 text-sm leading-relaxed text-stone">
-                This is a guide. A host works in Guangzhou, Foshan, Shenzhen, and Macau.
+                This page is a guide. A host works in Guangzhou, Foshan, Shenzhen, and Macau.
               </p>
             )}
           </div>
@@ -179,8 +179,8 @@ export default async function PlacePage({ params }: Props) {
       <ClosingCta
         body={
           hosted
-            ? `Tell us if you want ${place.city} as a day with a host. The fee is quoted from the day rate before you pay.`
-            : "This guide is not a hosted day. A host works in Guangzhou, Foshan, Shenzhen, and Macau."
+            ? `Tell us if you want ${place.city} as a day with a host. We confirm the fee from the day rate before you pay.`
+            : "This page is a guide. A host works in Guangzhou, Foshan, Shenzhen, and Macau."
         }
       />
     </>

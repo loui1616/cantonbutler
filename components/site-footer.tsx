@@ -55,7 +55,7 @@ export function SiteFooter() {
           </Column>
 
           <Column title="Contact">
-            <p className="border-b border-line py-3 text-sm leading-relaxed text-stone">A host works in</p>
+            <p className="border-b border-line py-3 text-sm leading-relaxed text-stone">Where we work</p>
             {cities.map((city) => (
               <RowLink key={city.slug} href={`/experiences/${city.slug}/`}>
                 {city.name}
@@ -82,9 +82,10 @@ export function SiteFooter() {
           <div>
             <p className="text-[13px] font-medium uppercase tracking-[0.16em] text-ink">Social</p>
             <ul className="mt-5 flex flex-wrap gap-3">
-              {socialLinks().map((item) => (
-                <li key={item.label}>
-                  {item.href ? (
+              {socialLinks()
+                .filter((item) => item.href)
+                .map((item) => (
+                  <li key={item.label}>
                     <a
                       className="inline-flex h-10 w-10 items-center justify-center border border-line text-ink hover:border-brass hover:text-brass"
                       href={item.href}
@@ -94,18 +95,10 @@ export function SiteFooter() {
                     >
                       <item.Icon />
                     </a>
-                  ) : (
-                    <span
-                      className="inline-flex h-10 w-10 items-center justify-center border border-line text-ink"
-                      aria-label={item.label}
-                    >
-                      <item.Icon />
-                    </span>
-                  )}
-                </li>
-              ))}
+                  </li>
+                ))}
             </ul>
-            <p className="mt-8 text-[13px] font-medium uppercase tracking-[0.16em] text-ink">Follow us on WeChat</p>
+            <p className="mt-8 text-[13px] font-medium uppercase tracking-[0.16em] text-ink">WeChat</p>
             <a
               className="mt-4 block w-40 bg-white p-2"
               href={site.wechatUrl}

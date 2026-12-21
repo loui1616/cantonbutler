@@ -1,5 +1,5 @@
 ---
-title: "Foshan"
+title: "Foshan city guide"
 description: "Things to do in Foshan: Zumiao, lion dance, Liangyuan, the Nanfeng kiln, Wing Chun, and Shunde food. These sit in different districts. Pick the district before the hotel."
 city: "Foshan"
 region: "Guangdong"

@@ -1,5 +1,5 @@
 ---
-title: "Guangzhou"
+title: "Guangzhou city guide"
 description: "Things to do in Guangzhou: morning tea, the arcade streets, Shamian, the Chen Clan hall, Beijing Road, and the river. Pick the district before the hotel."
 city: "Guangzhou"
 region: "Guangdong"

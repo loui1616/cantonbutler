@@ -7,9 +7,9 @@ import { site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Butler services",
+  title: "Day butler, trip design, and remote support",
   description:
-    "Three ways to hire Canton Butler. The day with a host is the flagship. Trip design prepares the journey. Remote support handles one problem before you fly.",
+    "Three ways to hire Canton Butler: a host for the day from $300, a planned trip from $150, or remote help for $79.",
   path: "/services/",
 });
 
@@ -34,8 +34,8 @@ export default function ServicesPage() {
       />
       <PageHeader
         eyebrow="Services"
-        title="Butler services"
-        lede="Three ways to hire the butler. The day with a host is the flagship. Trip design prepares the journey. Remote support handles one problem before you fly, and stays on WhatsApp while you are here."
+        title="What we do"
+        lede="Three ways to hire us. A day butler stays with you for the day. Trip design plans and books the journey before you leave. Remote support handles one problem before you fly, and stays on WhatsApp while you are here."
       />
       <section className="grid gap-1.5 pb-16">
         {ordered.map((service) => {
@@ -54,7 +54,7 @@ export default function ServicesPage() {
               ) : null}
               <div className={`relative flex h-full flex-col justify-end px-6 py-10 ${photo ? "min-h-[58vh]" : "min-h-[280px]"} mx-auto max-w-[1120px]`}>
                 <p className="text-[12px] uppercase tracking-[0.22em] text-brass">
-                  {service.slug === "day-butler" ? "Flagship" : "Service"}
+                  {service.slug === "day-butler" ? "The main service" : "Service"}
                 </p>
                 <h2 className="mt-3 text-[clamp(36px,4vw,64px)] leading-none">{service.title}</h2>
                 <p className="mt-4 font-serif text-4xl text-ink">{service.price}</p>

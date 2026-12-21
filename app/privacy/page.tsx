@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <PageHeader
         eyebrow="Privacy"
         title="Privacy"
-        lede="We receive what you choose to send, and we use it to plan and deliver the butler service. We do not sell it, and the site does not ask you to create an account."
+        lede="We receive what you choose to send, and we use it to plan and deliver the service. We do not sell it, and the site does not ask you to create an account."
       />
       <div className="butler-prose mx-auto max-w-[1120px] px-6 pb-20">
         <h2>What you send</h2>
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
         <p>
           The site is a set of static pages on Cloudflare. It uses Cloudflare Web Analytics, which does not build an advertising profile and does not ask for a cookie banner. There is no visitor login and no enquiry form.
         </p>
-        <h2>How long it stays</h2>
+        <h2>How long we keep it</h2>
         <p>
           Trip notes stay in the chat and the mailbox for as long as we need them to deliver the service and keep a record of what was agreed. You can ask us to delete a thread that is finished.
         </p>

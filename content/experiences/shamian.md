@@ -4,7 +4,7 @@ description: "Shamian is a short walk of shade, old trading houses, and the rive
 city: "guangzhou"
 duration: "About ninety minutes"
 area: "Shamian Island"
-priceBand: "Walking is free. Cafes and museums, if you stop, are paid by you."
+priceBand: "Walking is free. If you stop, you pay the cafe or the museum."
 updated: "2026-12-18"
 ---
 

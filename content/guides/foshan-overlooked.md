@@ -15,4 +15,4 @@ A workshop that is actually making things, a meal that is not a performance, and
 
 ## How it is priced
 
-The day is the [day butler](/services/day-butler/) rate, from $300. The studio, the tickets, and lunch are paid by you to them. We do not add a percentage because we opened the door. If you only want Foshan placed inside a longer plan, that is [trip design](/services/trip-design/). The city page is [A butler in Foshan](/experiences/foshan/). If Foshan has earned its own nights, the districts are on [where to stay in Foshan](/guides/where-to-stay-foshan/).
+The day is the [day butler](/services/day-butler/) rate, from $300. The studio, the tickets, and lunch are paid by you to them. We do not add a percentage because we opened the door. If you only want Foshan placed inside a longer plan, that is [trip design](/services/trip-design/). The city page is [a day in Foshan with a host](/experiences/foshan/). If Foshan has earned its own nights, the districts are on [where to stay in Foshan](/guides/where-to-stay-foshan/).

@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const service = getService(slug);
   if (!service) return {};
-  return pageMeta({ title: service.title, description: service.lede, path: service.href });
+  return pageMeta({ title: service.title, description: service.meta, path: service.href });
 }
 
 export default async function ServicePage({ params }: Props) {

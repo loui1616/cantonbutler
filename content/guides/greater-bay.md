@@ -11,10 +11,10 @@ The Greater Bay Area is nine cities in Guangdong, plus Hong Kong and Macau.
 
 A host works in four of them.
 
-- [Guangzhou](/places/guangzhou/), the home city: tea, arcades, Shamian, the river. The hosted days are on [A butler in Guangzhou](/experiences/guangzhou/).
-- [Foshan](/places/foshan/), the day most itineraries skip: lion dance, ceramics, the Ancestral Temple. The hosted days are on [A butler in Foshan](/experiences/foshan/).
-- [Shenzhen](/places/shenzhen/), a longer day by train. The hosted days are on [A butler in Shenzhen](/experiences/shenzhen/).
-- [Macau](/places/macau/), a longer day across the border. The hosted days are on [A butler in Macau](/experiences/macau/).
+- [Guangzhou](/places/guangzhou/), the home city: tea, arcades, Shamian, the river. The hosted days are on [days with a host in Guangzhou](/experiences/guangzhou/).
+- [Foshan](/places/foshan/), the day most itineraries skip: lion dance, ceramics, the Ancestral Temple. The hosted days are on [a day in Foshan with a host](/experiences/foshan/).
+- [Shenzhen](/places/shenzhen/), a longer day by train. The hosted days are on [a day in Shenzhen with a host](/experiences/shenzhen/).
+- [Macau](/places/macau/), a longer day across the border. The hosted days are on [a day in Macau with a host](/experiences/macau/).
 
 The other seven are published here so the bay is visible in English. A guide is an introduction. It is not a day rate, and it is not a person waiting at a gate.
 

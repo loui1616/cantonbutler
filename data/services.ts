@@ -6,6 +6,7 @@ export type ServicePage = {
   title: string;
   emphasis?: string;
   lede: string;
+  meta: string;
   price: string;
   priceNote: string;
   included: string[];
@@ -25,19 +26,20 @@ export const servicePages: ServicePage[] = [
     slug: "trip-design",
     href: "/services/trip-design/",
     title: "Trip design",
-    lede: "Trip design is a single fee for the plan and the setup. We start with a call, write a day-by-day itinerary, place the reservations, and prepare the payments you will need on the ground. A 7-seat car, a business vehicle, a transfer, or airport pickup can be placed with the plan. The host's company during the days themselves is booked separately, as a day butler.",
+    lede: "Trip design is one fee for the plan and the setup. We start with a call, write a day-by-day itinerary, place the reservations, and prepare the payments you will need on the ground. A seven-seat car, an executive MPV, a transfer, or airport pickup can be placed with the plan. A host beside you on the days themselves is booked separately, as a day butler.",
+    meta: "We plan the trip day by day, place the reservations, and set up payments before you leave. One fee, from $150.",
     price: `From ${tripFrom}`,
     priceNote: `${tripFrom}–${tripTo}, once. The fee moves with the length of the trip and the number of reservations we place.`,
     included: [
       "A call to hear how you actually travel",
       "A day-by-day itinerary for Guangzhou, Foshan, Shenzhen, and Macau",
       "Reservations placed in your name",
-      "A 7-seat car, a business vehicle, transfers, or airport pickup, when the plan needs them",
+      "A seven-seat car, an executive MPV, transfers, or airport pickup, when the plan needs them",
       "Payment setup so the first day is not spent on apps",
     ],
     excluded: [
-      "The host walking with you (that is the day butler)",
-      "Hotels, trains, meals, tickets, and the car, which you pay directly",
+      "A host walking with you (that is the day butler)",
+      "Hotels, trains, meals, tickets, and the car. You pay these directly.",
       "A second round of replanning after the trip has started",
     ],
     steps: [
@@ -70,22 +72,23 @@ export const servicePages: ServicePage[] = [
     href: "/services/day-butler/",
     title: "Day butler",
     emphasis:
-      "A named host stays with the day. Meals, tickets, and hotels are paid by you, to those businesses.",
-    lede: `A day butler is a named host beside you in Guangzhou, Foshan, Shenzhen, or Macau. The day covers translation, reservations made in person, and the route through the city, for up to ${site.dayHours} hours. The published range is ${dayFrom} to ${dayTo}.`,
+      "A named host stays with the day. You pay meals, tickets, and hotels to those businesses.",
+    lede: `A day butler is a named host beside you in Guangzhou, Foshan, Shenzhen, or Macau. The day covers translation, reservations made in person, and the route through the city, for up to ${site.dayHours} hours. The published range is ${dayFrom} to ${dayTo} a day.`,
+    meta: "A named host beside you for up to 10 hours in Guangzhou, Foshan, Shenzhen, or Macau: translation, reservations, and the route, from $300.",
     price: `From ${dayFrom}`,
     priceNote: `${dayFrom}–${dayTo} a day. The rate is confirmed before you pay.`,
     included: [
       `A named host for up to ${site.dayHours} hours`,
       "Translation as the day moves",
       "Reservations made with you, including mini-programs",
-      "Help in shops, with the bill paid by you at the venue",
-      "A 7-seat car or a business vehicle for the day, paid by you",
-      "Transfers, including airport pickup at Baiyun, Bao'an, or Macau airport, paid by you",
+      "Help in shops. You pay the shop directly.",
+      "A route through the city, planned around the day",
     ],
     excluded: [
       "Meals, tickets, shopping, and hotels",
-      "The car, which is paid by you",
-      "Intercity flights",
+      "A seven-seat car or an executive MPV. We can arrange it. You pay the driver.",
+      "Airport pickup at Baiyun, Bao'an, or Macau airport. We can arrange it. You pay for the car.",
+      "Flights between cities",
       "A second host",
       "Hong Kong, including a meeting in the Hong Kong arrivals hall",
     ],
@@ -104,7 +107,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         title: "You pay the venues",
-        body: "Restaurants, tickets, and shops are paid by you, directly. The butler fee is a separate payment.",
+        body: "You pay restaurants, tickets, and shops directly. The butler fee is a separate payment.",
       },
     ],
     movers: [...priceMovers],
@@ -113,23 +116,24 @@ export const servicePages: ServicePage[] = [
     slug: "remote-support",
     href: "/services/remote-support/",
     title: "Remote support",
-    lede: `Remote support is ${remote} for one case. Before you fly, we set up a payment app, an eSIM, or the reservation that is blocking the trip. On the dates you book, WhatsApp stays open when something on the ground needs a Chinese speaker.`,
+    lede: `Remote support is ${remote} for one problem. Before you fly, we set up a payment app, an eSIM, or the reservation that is blocking the trip. On the dates you book, WhatsApp stays open when something on the ground needs a Chinese speaker.`,
+    meta: "Remote support is $79 for one problem: a payment app, an eSIM, or a reservation before you fly, then WhatsApp on the trip.",
     price: remote,
-    priceNote: `${remote} for one case. A separate problem is a separate case. A person beside you is the day butler.`,
+    priceNote: `${remote} for one problem. A separate problem is a separate fee. A person beside you is the day butler.`,
     included: [
       "One defined job: payments, an eSIM, or reservations",
       "The steps done with you, not a link dumped in a chat",
-      "WhatsApp cover on the trip dates you name",
+      "WhatsApp on the trip dates you name",
     ],
     excluded: [
       "A host on the ground",
       "Unlimited errands across a whole week",
-      "Payment of your hotel or shopping bills from our account",
+      "Paying your hotel or shopping bills from our account",
     ],
     steps: [
       {
-        title: "Name the case",
-        body: "Alipay, a phone line, a restaurant that only takes a mini-program. One problem per case.",
+        title: "Name the problem",
+        body: "Alipay, a phone line, a restaurant that only takes a mini-program. One problem at a time.",
       },
       {
         title: "We do it with you",
@@ -137,16 +141,16 @@ export const servicePages: ServicePage[] = [
       },
       {
         title: "The trip dates",
-        body: "During the dates you booked, WhatsApp is the fallback when a driver, a desk, or a menu gets stuck.",
+        body: "During the dates you booked, WhatsApp is there when a driver, a desk, or a menu gets stuck.",
       },
       {
         title: "A day, if you want one",
-        body: "If the case turns into a day on the ground, we quote the day rate instead of stretching this fee.",
+        body: "If the problem turns into a day on the ground, we quote the day rate instead of stretching this fee.",
       },
     ],
     movers: [
       `The fee stays at ${remote}`,
-      `A second case is another ${remote}`,
+      `A second problem is another ${remote}`,
       "A day on the ground is quoted from the day-butler range",
     ],
   },

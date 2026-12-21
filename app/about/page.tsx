@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "The person who shows up",
   description:
-    "Canton Butler is a named host in Guangdong. The standard can be practiced by another local host later. Today, the host is here.",
+    "Canton Butler is a named host in Guangzhou, Foshan, Shenzhen, and Macau. The name and a photograph are sent before you pay.",
   path: "/about/",
   image: photos.shamian,
 });
@@ -21,7 +21,7 @@ export default function AboutPage() {
           "@type": "AboutPage",
           name: "The person who shows up",
           description:
-            "Canton Butler is a named host in Guangdong. The standard can be practiced by another local host later. Today, the host is here.",
+            "Canton Butler is a named host in Guangzhou, Foshan, Shenzhen, and Macau. The name and a photograph are sent before you pay.",
           url: `${site.url}/about/`,
           mainEntity: { "@id": `${site.url}/#organization` },
         }}

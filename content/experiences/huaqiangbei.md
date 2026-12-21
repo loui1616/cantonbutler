@@ -4,7 +4,7 @@ description: "Huaqiangbei rewards a specific list and punishes a wander. Go with
 city: "shenzhen"
 duration: "About three hours"
 area: "Huaqiangbei"
-priceBand: "Goods are paid by you, at the counter. The host does not add a margin."
+priceBand: "You pay for goods at the counter. The host does not add a margin."
 updated: "2026-12-18"
 ---
 

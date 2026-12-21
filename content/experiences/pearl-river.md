@@ -4,7 +4,7 @@ description: "The river is the right end to a Guangzhou day when you want the sk
 city: "guangzhou"
 duration: "About two hours"
 area: "The Pearl River"
-priceBand: "Tickets, if you take a boat, are paid by you at the operator's price."
+priceBand: "If you take a boat, you pay the operator for the ticket."
 updated: "2026-12-18"
 ---
 

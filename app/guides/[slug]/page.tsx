@@ -83,7 +83,7 @@ export default async function GuidePage({ params }: Props) {
           <Markdown source={guide.content} />
         </div>
       </article>
-      <ClosingCta body="If this page is part of a trip you want planned, write with the dates and the city. A host works in Guangzhou, Foshan, Shenzhen, and Macau." />
+      <ClosingCta body="If you want this planned into a trip in Guangzhou, Foshan, Shenzhen, or Macau, write with the dates and the city." />
     </>
   );
 }

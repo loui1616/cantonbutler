@@ -1,5 +1,7 @@
 "use client";
 
+import { whatsappUrl } from "@/data/site";
+
 function ArrowIcon() {
   return (
     <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -8,22 +10,19 @@ function ArrowIcon() {
   );
 }
 
-export function openInquiry() {
-  window.dispatchEvent(new Event("cantonbutler:inquiry"));
-}
-
 export function CtaButton({ wide = false, onOpen }: { wide?: boolean; onOpen?: () => void }) {
+  const href = whatsappUrl();
+
   return (
-    <button
-      type="button"
+    <a
+      href={href || "/book/"}
       className={`btn-brass ${wide ? "btn-brass-wide" : ""}`}
-      onClick={() => {
-        onOpen?.();
-        openInquiry();
-      }}
+      target={href ? "_blank" : undefined}
+      rel={href ? "noreferrer" : undefined}
+      onClick={() => onOpen?.()}
     >
-      Plan My Trip
+      Chat on WhatsApp
       <ArrowIcon />
-    </button>
+    </a>
   );
 }

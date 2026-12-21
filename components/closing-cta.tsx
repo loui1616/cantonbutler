@@ -2,7 +2,7 @@ import { CtaButton } from "@/components/cta-button";
 
 export function ClosingCta({
   title = "Plan the trip on WhatsApp",
-  body = "Tell us the dates, the city, and whether you want a day, a designed trip, or help before you fly.",
+  body = "Tell us the dates, the city, and whether you want a day with a host, a planned trip, or help before you fly.",
 }: {
   title?: string;
   body?: string;

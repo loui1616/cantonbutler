@@ -1,5 +1,5 @@
 ---
-title: "Shenzhen"
+title: "Shenzhen city guide"
 description: "Things to do in Shenzhen: Huaqiangbei, Nantou, Dafen, Dapeng, OCT-LOFT, and Shenzhen Bay. A longer day from Guangzhou. Futian, Luohu, Nanshan, and Shekou are different mornings."
 city: "Shenzhen"
 region: "Guangdong"

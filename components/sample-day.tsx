@@ -9,7 +9,7 @@ export function SampleDay({ linked = false }: { linked?: boolean }) {
         <p className="mt-3 font-serif text-[56px] leading-none tracking-[-0.03em] text-ink">
           {usd(site.prices.dayButler.from)}
         </p>
-        <p className="mt-3 text-sm text-stone">From the day rate</p>
+        <p className="mt-3 text-sm text-stone">Starting day rate</p>
       </div>
       <div className="lg:col-span-7">
         <ul className="space-y-3 text-[18px] leading-snug">

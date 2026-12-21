@@ -6,9 +6,9 @@ import { formatDate, getExperiences, getGuides } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Guides",
+  title: "Travel guides",
   description:
-    "Full guides to food, hotels, hikes, visas, entry, paying, and climate, plus the Greater Bay. A host works in Guangzhou, Foshan, Shenzhen, and Macau.",
+    "Guides to food, hotels, hikes, visas, paying, and climate in Guangzhou, Foshan, Shenzhen, Macau, and nearby cities.",
   path: "/guides/",
 });
 
@@ -22,15 +22,15 @@ export default function GuidesPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Guides",
+          name: "Travel guides",
           url: `${site.url}/guides/`,
           isPartOf: { "@id": `${site.url}/#organization` },
         }}
       />
       <PageHeader
         eyebrow="Guides"
-        title="Choose what to read"
-        lede="Food, hotels, hikes, visas, the border, paying, and the weather are written as full guides. A host works in Guangzhou, Foshan, Shenzhen, and Macau. The other places are here so they can be found."
+        title="Travel guides"
+        lede="Food, hotels, hikes, visas, the border, paying, and the weather, written as full guides. A host works in Guangzhou, Foshan, Shenzhen, and Macau. The other places are here so you can find them."
       />
       <div className="mx-auto max-w-[1120px] px-6 pb-20">
         <div>

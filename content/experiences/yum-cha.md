@@ -4,7 +4,7 @@ description: "Morning tea is worth arranging when you want the dishes the room i
 city: "guangzhou"
 duration: "About two hours"
 area: "A working tea house"
-priceBand: "The meal is paid by you, to the restaurant. The host is the day rate."
+priceBand: "You pay the restaurant for the meal. The host is the day rate."
 updated: "2026-12-18"
 ---
 

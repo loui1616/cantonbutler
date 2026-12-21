@@ -12,8 +12,9 @@ import { citiesForHome, frictions, site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: posters[0].h1.replace(/\.$/, ""),
-  description: site.entitySentence,
+  title: "A private butler in Guangzhou",
+  description:
+    "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A named host handles payments, bookings, translation, and the route, from $300 a day.",
   path: "/",
 });
 
@@ -37,7 +38,8 @@ export default function HomePage() {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: posters[0].h1.replace(/\.$/, ""),
-          description: site.entitySentence,
+          description:
+            "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A named host handles payments, bookings, translation, and the route, from $300 a day.",
           url: `${site.url}/`,
           isPartOf: { "@id": `${site.url}/#organization` },
         }}
@@ -81,7 +83,7 @@ export default function HomePage() {
                 <h3 className="mt-4 text-[28px] leading-none">{item.title}</h3>
                 <p className="mt-4 text-[16px] leading-relaxed text-ink-soft">{item.body}</p>
                 <Link href={item.href} className="link-quiet mt-5 inline-block text-sm text-ink">
-                  Read the guides
+                  {item.linkLabel}
                 </Link>
               </article>
             ))}
@@ -101,7 +103,7 @@ export default function HomePage() {
         <div className="lg:col-span-6 lg:col-start-7">
           <h2 className="max-w-[10em] text-[clamp(36px,4vw,60px)] leading-[1.02]">What a day costs</h2>
           <p className="mt-5 max-w-[42rem] text-ink-soft">
-            The figure is the butler&apos;s day rate for two adults in Foshan. Venues are paid by you, on top of it, at their own prices.
+            The figure is the day rate for two adults in Foshan. Meals and tickets are paid at the venue, at the venue&apos;s own prices.
           </p>
           <div className="mt-8">
             <SampleDay linked />
@@ -115,7 +117,7 @@ export default function HomePage() {
         <div className="relative mx-auto flex min-h-[70vh] max-w-[1280px] flex-col justify-end px-6 py-16 lg:py-20">
           <h2 className="max-w-[12em] text-[clamp(40px,5vw,72px)] leading-[0.98]">You will know who shows up</h2>
           <p className="mt-5 max-w-[38rem] text-[18px] leading-[1.6] text-ink/88">
-            The name, and a photograph of the host, arrive before you pay. Today that person works in Guangzhou, Foshan, Shenzhen, and Macau. One WhatsApp thread. The way of working is written down so another local host can practice it later.
+            The name, and a photograph of the host, arrive before you pay. Today that person works in Guangzhou, Foshan, Shenzhen, and Macau. One WhatsApp thread.
           </p>
           <Link href="/about/" className="link-quiet mt-6 inline-block text-sm text-ink">
             About the host
@@ -136,7 +138,7 @@ export default function HomePage() {
         <div className="relative mx-auto flex min-h-[64vh] max-w-[1280px] flex-col items-start justify-end px-6 py-16 lg:py-20">
           <h2 className="max-w-[12em] text-[clamp(40px,5vw,76px)] leading-[0.98]">Plan the trip on WhatsApp</h2>
           <p className="mt-5 max-w-[36rem] text-[18px] leading-[1.6] text-ink/88">
-            Tell us the dates, the city, and whether you want a day, a designed trip, or help before you fly. We reply within 24 hours.
+            Tell us the dates, the city, and whether you want a day with a host, a planned trip, or help before you fly. We reply within 24 hours.
           </p>
           <div className="mt-8">
             <CtaButton />

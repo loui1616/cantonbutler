@@ -21,7 +21,7 @@ export function WhatsAppFloat() {
       <span className="max-w-0 overflow-hidden text-sm font-medium whitespace-nowrap transition-[max-width] duration-200 group-hover:max-w-40 group-focus-visible:max-w-40">
         WhatsApp
       </span>
-      <span className="sr-only">Plan my trip on WhatsApp</span>
+      <span className="sr-only">Chat on WhatsApp</span>
     </a>
   );
 }

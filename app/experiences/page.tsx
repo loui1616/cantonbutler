@@ -6,9 +6,9 @@ import { citiesForHome, site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Experiences in Canton",
+  title: "Days with a host",
   description:
-    "A curated collection of days in Guangzhou, Foshan, Shenzhen, and Macau, arranged with a Canton Butler host.",
+    "Days with a host in Guangzhou, Foshan, Shenzhen, and Macau: morning tea, lion dance, Huaqiangbei, and the Macau historic center.",
   path: "/experiences/",
 });
 
@@ -20,7 +20,7 @@ export default function ExperiencesPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Experiences in Canton",
+          name: "Days with a host",
           url: `${site.url}/experiences/`,
           description:
             "A curated collection of days in Guangzhou, Foshan, Shenzhen, and Macau, arranged with a host.",
@@ -29,8 +29,8 @@ export default function ExperiencesPage() {
       />
       <PageHeader
         eyebrow="Experiences"
-        title="Experiences in Canton"
-        lede="A curated collection of days in Guangzhou, Foshan, Shenzhen, and Macau. Each one is an outing we arrange with a host, with the venue paid by you and the butler fee published separately. Foshan is where a Canton trip becomes specific."
+        title="Days with a host"
+        lede="Days in Guangzhou, Foshan, Shenzhen, and Macau, each with a host beside you. You pay meals and tickets at the venue. The butler fee is published separately. Foshan is where the trip becomes specific."
       />
       <section className="grid gap-1.5 pb-1.5 lg:grid-cols-6">
         {cities.map((city) => (
