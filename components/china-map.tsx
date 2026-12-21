@@ -1,11 +1,45 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { chinaCities, type ChinaCity } from "@/data/china-cities";
 import { chinaMap, type ChinaProvince } from "@/data/china-map";
 import { placeSlug } from "@/data/place-slugs";
 import { areaServed } from "@/data/site";
+
+type SearchPage = {
+  title: string;
+  href: string;
+  kind: "Guide" | "City guide" | "Day";
+  text: string;
+};
+
+let searchPages: SearchPage[] | null = null;
+let searchPagesRequest: Promise<SearchPage[]> | null = null;
+
+function loadSearchPages() {
+  if (searchPages) return Promise.resolve(searchPages);
+  if (!searchPagesRequest) {
+    searchPagesRequest = fetch("/search-pages")
+      .then((response) => {
+        if (!response.ok) throw new Error("Search index unavailable");
+        return response.json() as Promise<SearchPage[]>;
+      })
+      .then((pages) => {
+        searchPages = pages;
+        return pages;
+      })
+      .catch((error) => {
+        searchPagesRequest = null;
+        throw error;
+      });
+  }
+  return searchPagesRequest;
+}
+
+function pageNeedleReady(needle: string) {
+  return needle.length >= 2 || /[\u3400-\u9fff]/.test(needle);
+}
 
 const hostedProvince = new Set(["Guangdong", "Macau"]);
 
@@ -53,17 +87,45 @@ export function ChinaMap({
   const [selected, setSelected] = useState("Guangdong");
   const [hovered, setHovered] = useState<string | null>(null);
   const [query, setQuery] = useState("");
+  const [pages, setPages] = useState<SearchPage[] | null>(searchPages);
   const activeId = hovered ?? selected;
   const active = chinaMap.provinces.find((province) => province.id === activeId) ?? chinaMap.provinces[0];
   const needle = query.trim().toLowerCase();
+
+  useEffect(() => {
+    let live = true;
+    loadSearchPages()
+      .then((next) => {
+        if (live) setPages(next);
+      })
+      .catch(() => {
+        if (live) setPages([]);
+      });
+    return () => {
+      live = false;
+    };
+  }, []);
 
   const matches = useMemo(() => {
     if (!needle) return [];
     return chinaCities.filter((city) => `${city.name} ${city.zh} ${city.region}`.toLowerCase().includes(needle));
   }, [needle]);
 
+  const pageMatches = useMemo(() => {
+    if (!needle || !pages || !pageNeedleReady(needle)) return [];
+    return pages
+      .filter((page) => page.text.includes(needle))
+      .sort((a, b) => {
+        const title = Number(b.title.toLowerCase().includes(needle)) - Number(a.title.toLowerCase().includes(needle));
+        if (title) return title;
+        return a.title.localeCompare(b.title);
+      })
+      .slice(0, 12);
+  }, [needle, pages]);
+
   const listed = sortCities(needle ? matches : citiesFor(active), published);
   const hostedHere = listed.some((city) => isHosted(city));
+  const noMatches = Boolean(needle) && pages !== null && matches.length === 0 && pageMatches.length === 0;
 
   return (
     <div className="cities-panel flex w-full min-w-0 overflow-hidden border border-line bg-paper text-ink shadow-[0_16px_40px_rgba(0,0,0,0.35)] lg:flex-1">
@@ -81,8 +143,8 @@ export function ChinaMap({
               const province = found ? provinceFor(found) : undefined;
               if (province) setSelected(province.id);
             }}
-            placeholder="Search a city"
-            aria-label="Search cities"
+            placeholder="Search a city or a page"
+            aria-label="Search cities and pages"
             className="mt-3 w-full border border-line bg-transparent px-3 py-2 text-sm text-ink outline-none placeholder:text-stone focus:border-brass"
           />
           <div className="mt-3 flex gap-2 overflow-x-auto pb-1 lg:hidden">
@@ -111,33 +173,55 @@ export function ChinaMap({
         <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3">
           <p className="font-serif text-[28px] leading-none">{needle ? "Matches" : active.name}</p>
           <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">
-            {needle || hostedHere
-              ? "Open a city for its guide."
-              : `Open a city for its guide. ${active.name} is not a hosted day.`}
+            {noMatches
+              ? "No matches."
+              : needle
+                ? "Open a city or a page."
+                : hostedHere
+                  ? "Open a city for its guide."
+                  : `Open a city for its guide. ${active.name} is not a hosted day.`}
           </p>
           {active.id === "Hong Kong" && !needle ? (
             <Link href="/guides/hong-kong-high-speed-rail/" className="link-quiet mt-2 inline-block text-[13px] text-ink">
               The train into Canton
             </Link>
           ) : null}
-          <ul className="mt-3">
-            {listed.map((city) => {
-              const ready = published.has(placeSlug(city));
-              return (
-                <li key={`${city.name}-${city.region}`}>
-                  <Link
-                    href={cityHrefs[placeSlug(city)] ?? `/places/${placeSlug(city)}/`}
-                    className="flex items-baseline justify-between gap-3 py-1.5 text-sm text-ink"
-                  >
-                    <span>{city.name}</span>
-                    {isHosted(city) ? null : (
-                      <span className="text-[11px] tracking-[0.08em] text-stone uppercase">{ready ? "Guide" : "Soon"}</span>
-                    )}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
+          {needle && listed.length > 0 ? <p className="mt-3 text-[12px] uppercase tracking-[0.16em] text-stone">Cities</p> : null}
+          {!needle || listed.length > 0 ? (
+            <ul className="mt-3">
+              {listed.map((city) => {
+                const ready = published.has(placeSlug(city));
+                return (
+                  <li key={`${city.name}-${city.region}`}>
+                    <Link
+                      href={cityHrefs[placeSlug(city)] ?? `/places/${placeSlug(city)}/`}
+                      className="flex items-baseline justify-between gap-3 py-1.5 text-sm text-ink"
+                    >
+                      <span>{city.name}</span>
+                      {isHosted(city) ? null : (
+                        <span className="text-[11px] tracking-[0.08em] text-stone uppercase">{ready ? "Guide" : "Soon"}</span>
+                      )}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          ) : null}
+          {needle && pageMatches.length > 0 ? (
+            <>
+              <p className="mt-4 text-[12px] uppercase tracking-[0.16em] text-stone">Pages</p>
+              <ul className="mt-2">
+                {pageMatches.map((page) => (
+                  <li key={page.href}>
+                    <Link href={page.href} className="flex items-baseline justify-between gap-3 py-1.5 text-sm text-ink">
+                      <span className="min-w-0">{page.title}</span>
+                      <span className="shrink-0 text-[11px] tracking-[0.08em] text-stone uppercase">{page.kind}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
         </div>
       </div>
       <div className="relative hidden min-w-0 flex-1 bg-ivory lg:block">
