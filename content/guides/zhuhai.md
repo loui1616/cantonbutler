@@ -2,7 +2,7 @@
 title: "Zhuhai, on the Macau border"
 description: "Zhuhai is the mainland city at the Macau crossing. A hosted Macau day stays in Macau. Zhuhai's own reasons to visit are Lovers' Road, Hengqin, and the Wanshan islands, which are separate trips."
 category: "Places"
-updated: "2026-12-20"
+updated: "2026-12-22"
 ---
 
 ## The border city
@@ -23,7 +23,7 @@ That is a pleasant hour. It is not a culture day.
 
 ## Hengqin and the islands
 
-Chimelong Ocean Kingdom is on Hengqin, next to Macau. It is a full theme-park day, loud on holidays, and a separate plan from the historic center. Tickets and real-name rules change. Confirm them before you go. This page does not print a fare.
+[Chimelong Ocean Kingdom](/guides/zhuhai-chimelong-ocean-kingdom/) is on Hengqin, next to Macau. It is a full theme-park day, loud on holidays, and a separate plan from the historic center. Tickets and real-name rules change. Confirm them before you go. This page does not print a fare.
 
 The [Wanshan islands](/guides/zhuhai-wanshan/), including Dong'ao and Outer Lingding, are Zhuhai's real landscape. They are a ferry, a schedule, and a day of their own. They do not fit beside the [Ruins of St. Paul's](/guides/macau-historic-centre/).
 

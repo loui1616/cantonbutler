@@ -2,7 +2,7 @@
 title: "Zhaoqing, the lake and the inkstone"
 description: "Zhaoqing is the west-end city of the Greater Bay. Seven Star Crags are the lake in town. Dinghu Mountain is a separate forest day. The Duan inkstone and the Song wall are the old-town half. Zhaoqing is not a hosted city."
 category: "Places"
-updated: "2026-12-20"
+updated: "2026-12-22"
 ---
 
 ## Where Zhaoqing sits
@@ -23,7 +23,7 @@ Tickets and boat times change. Confirm them the week you go. This page does not 
 
 ## The inkstone, and the Song wall
 
-Duan inkstones are carved from stone quarried in the hills along the river. Workshops and shops vary from machine-made souvenirs to studio pieces. If you do not know the stone, watch the carving, buy small, and treat unverifiable old-pit claims with suspicion.
+[Duan inkstones](/guides/zhaoqing-inkstone-song-wall/) are carved from stone quarried in the hills along the river. Workshops and shops vary from machine-made souvenirs to studio pieces. If you do not know the stone, watch the carving, buy small, and treat unverifiable old-pit claims with suspicion.
 
 The Song city wall is the old-town walk. It is a local circuit, not a Xi'an wall. Dusk is the easier hour. Access and any charge change. Confirm them on the day.
 

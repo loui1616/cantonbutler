@@ -2,7 +2,7 @@
 title: "The Greater Bay, city by city"
 description: "The Guangdong–Hong Kong–Macau Greater Bay Area is eleven cities. A host works in Guangzhou, Foshan, Shenzhen, and Macau. These pages introduce the rest of the bay, and the Guangdong places north and east of it."
 category: "Places"
-updated: "2026-12-20"
+updated: "2026-12-22"
 ---
 
 ## Eleven cities
@@ -21,12 +21,12 @@ The other seven are published here so the bay is visible in English. A guide is 
 ## The seven without a host
 
 - [Hong Kong](/guides/hong-kong-high-speed-rail/) is outside the service area. The train from West Kowloon is the connection. The airport, the other crossings, and a weekend that starts in Hong Kong are on [from Hong Kong into Guangdong](/guides/hong-kong-airport-to-guangdong/), [Hong Kong to Guangzhou](/guides/hong-kong-to-guangzhou/), [Hong Kong to Shenzhen](/guides/hong-kong-to-shenzhen/), [Hong Kong to Foshan](/guides/hong-kong-to-foshan/), and [Hong Kong to Macau](/guides/hong-kong-to-macau/). The [MacLehose Trail](/guides/maclehose-trail/) is the long walk in the country parks. Entry rules for the mainland are on [visas for a trip to Canton](/guides/china-visa/) and [crossing from Hong Kong](/guides/china-visa-from-hong-kong/).
-- [Zhuhai](/guides/zhuhai/) is the city at the Macau crossing. [Lovers' Road](/guides/zhuhai-lovers-road/) is the waterfront hour. The [Wanshan islands](/guides/zhuhai-wanshan/) are another day. Chimelong Ocean Kingdom is a theme-park day on Hengqin, not a Macau morning.
+- [Zhuhai](/guides/zhuhai/) is the city at the Macau crossing. [Lovers' Road](/guides/zhuhai-lovers-road/) is the waterfront hour. The [Wanshan islands](/guides/zhuhai-wanshan/) are another day. [Chimelong Ocean Kingdom](/guides/zhuhai-chimelong-ocean-kingdom/) is a theme-park day on Hengqin, not a Macau morning.
 - [Dongguan](/guides/dongguan/) is the city between Guangzhou and Shenzhen. [Keyuan](/guides/dongguan-keyuan/) is the Qing garden. [Humen](/guides/dongguan-humen/) is the fort at the river mouth.
-- [Zhongshan](/guides/zhongshan-cuiheng/) is Sun Yat-sen's city. Cuiheng Village is the house.
+- [Zhongshan](/guides/zhongshan/) is Sun Yat-sen's city. [Cuiheng Village](/guides/zhongshan-cuiheng/) is the house, and [Sunwen West Road](/guides/zhongshan-sunwen-west-road/) is the old town.
 - [Jiangmen](/guides/jiangmen/) is the west side of the delta. Changdi is the arcade street. [Xinhui](/guides/jiangmen-xinhui/) is the chenpi town and the bird islet. The [Kaiping watchtowers](/guides/kaiping-diaolou/) are a separate day, with [Li Garden](/guides/kaiping-li-garden/) and [Chikan](/guides/kaiping-chikan/) as the other Kaiping stops.
-- [Huizhou](/guides/huizhou/) is the east side. [West Lake](/guides/huizhou-west-lake/) is the hour in town. [Luofu Mountain](/guides/luofu-mountain/) is the Taoist range, and a different day. The coast at Xunliao is a third trip.
-- [Zhaoqing](/guides/zhaoqing/) is the west end. [Seven Star Crags](/guides/zhaoqing-seven-star-crags/) are the lake in the city. [Dinghu Mountain](/guides/dinghu-mountain/) is the forest reserve. The Duan inkstone and the Song wall are the old-town half.
+- [Huizhou](/guides/huizhou/) is the east side. [West Lake](/guides/huizhou-west-lake/) is the hour in town. [Luofu Mountain](/guides/luofu-mountain/) is the Taoist range, and a different day. The coast at [Xunliao Bay](/guides/huizhou-xunliao-bay/) is a third trip.
+- [Zhaoqing](/guides/zhaoqing/) is the west end. [Seven Star Crags](/guides/zhaoqing-seven-star-crags/) are the lake in the city. [Dinghu Mountain](/guides/dinghu-mountain/) is the forest reserve. The [Duan inkstone and the Song wall](/guides/zhaoqing-inkstone-song-wall/) are the old-town half.
 
 ## North and east of the bay, still Guangdong
 

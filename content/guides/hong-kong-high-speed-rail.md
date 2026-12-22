@@ -2,7 +2,7 @@
 title: "From Hong Kong into Canton by high-speed rail"
 description: "The high-speed train from Hong Kong West Kowloon to Guangzhou South, Futian, or Foshan West is the simplest way in. Hong Kong is outside the Canton Butler service area. We can plan the connection. We do not host the Hong Kong side of it."
 category: "Getting around"
-updated: "2026-12-20"
+updated: "2026-12-22"
 ---
 
 ## The connection
@@ -17,7 +17,7 @@ The longer notes for each arrival are on [Hong Kong to Guangzhou](/guides/hong-k
 
 ## Tickets and documents
 
-A foreign passport can buy the ticket. The payment step is the part that fails. Set up a wallet before you fly, on [paying in China](/guides/alipay-for-foreigners/). Holiday weeks sell out. The permission you are using is on [visas for a trip to Canton](/guides/china-visa/) and [crossing from Hong Kong](/guides/china-visa-from-hong-kong/). Read the stamp before you leave the counter. That hour is on [entering China](/guides/entering-china/).
+A foreign passport can buy the ticket. The payment step is the part that fails. Set up a wallet before you fly, on [paying in China](/guides/alipay-for-foreigners/). Holiday weeks sell out. The wider notes on mainland trains are on [trains around the bay](/guides/trains-in-the-bay/). The permission you are using is on [visas for a trip to Canton](/guides/china-visa/) and [crossing from Hong Kong](/guides/china-visa-from-hong-kong/). Read the stamp before you leave the counter. That hour is on [entering China](/guides/entering-china/).
 
 ## What is not included
 

@@ -2,7 +2,7 @@
 title: "Huizhou, the lake and the Hakka table"
 description: "Huizhou is the east-side city of the Greater Bay. West Lake is the hour in town. Luofu Mountain is a separate day. The coast is a third trip. Huizhou is not a hosted city."
 category: "Places"
-updated: "2026-12-20"
+updated: "2026-12-22"
 ---
 
 ## Where Huizhou sits
@@ -23,7 +23,7 @@ Go early if you want the quieter hour. Lychee season is early summer, and the he
 
 ## The coast
 
-Xunliao Bay, in Huidong, is the beach people mean when they say Huizhou coast. Double Moon Bay is the crescent beside it. The sea-turtle reserve on that coast dates from 1985. It is a resort strip, busy on summer weekends, and a separate trip from the lake. Typhoon season can close the water. Read the local notice that day.
+[Xunliao Bay](/guides/huizhou-xunliao-bay/), in Huidong, is the beach people mean when they say Huizhou coast. Double Moon Bay is the crescent beside it. The sea-turtle reserve on that coast dates from 1985. It is a resort strip, busy on summer weekends, and a separate trip from the lake. Typhoon season can close the water. Read the local notice that day.
 
 ## The table
 

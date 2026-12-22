@@ -2,7 +2,7 @@
 title: "Eating in Canton"
 description: "What to eat in Guangzhou, Foshan, Shenzhen, and Macau, meal by meal. Morning tea, the Cantonese table, dietary limits, and how a bill actually works. No ranked list of restaurants."
 category: "Food"
-updated: "2026-12-19"
+updated: "2026-12-22"
 ---
 
 ## How the day of meals works
@@ -85,7 +85,7 @@ Blind-man cakes, 盲公饼, are a Foshan biscuit, filled and not sweet in the wa
 
 Shenzhen is not a second Guangzhou. It is a city of people from the rest of China, and the food shows that. You can eat excellent Cantonese seafood, and you can eat Hunan, Sichuan, Chaoshan beef, and a dozen other cuisines at a higher standard than in a smaller city. Chaoshan beef, including a hotpot of many cuts and a beef ball that actually has texture, is the regional meal most worth seeking if you have already had morning tea in Guangzhou.
 
-Shekou and the older eating streets are more useful than a mall food court, unless the mall is where you already are. A hosted [Shenzhen day](/experiences/shenzhen/) can include the meal. The meal is not why the train is worth taking, unless you have said that it is.
+Shekou and the older eating streets are more useful than a mall food court, unless the mall is where you already are. A hosted [Shenzhen day](/experiences/shenzhen/) can include the meal. The meal is not why the train is worth taking, unless you have said that it is. The local dishes are on [eating in Shenzhen](/guides/shenzhen-food/).
 
 ## Macau
 
