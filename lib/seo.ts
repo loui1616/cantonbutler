@@ -8,15 +8,17 @@ export function pageMeta({
   path,
   index = true,
   image = photos.hero,
+  absoluteTitle = false,
 }: {
   title: string;
   description: string;
   path: string;
   index?: boolean;
   image?: Photo;
+  absoluteTitle?: boolean;
 }): Metadata {
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
     alternates: { canonical: path },
     robots: index ? { index: true, follow: true } : { index: false, follow: false },

@@ -12,10 +12,11 @@ import { citiesForHome, frictions, site } from "@/data/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "A private butler in Guangzhou",
+  title: "Private Butler in Guangzhou, Foshan, Shenzhen & Macau · Canton Butler",
   description:
     "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A host handles payments, bookings, translation, and the route, from $300 a day.",
   path: "/",
+  absoluteTitle: true,
 });
 
 const cityImages = {
