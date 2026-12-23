@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Prices and fees",
   description:
-    "Published fees in US dollars: a day butler from $300, trip design from $150, and remote support at $79. You pay restaurants, tickets, and hotels yourself.",
+    "Published fees in US dollars: a day butler from $300, trip design from $150, and remote support at $79. You pay your own restaurants, tickets, and hotels, and the host's accompanying costs.",
   path: "/pricing/",
 });
 
@@ -51,7 +51,7 @@ export default function PricingPage() {
       <PageHeader
         eyebrow="Pricing"
         title="Prices"
-        lede="The butler fee is published here, in US dollars. Shops, restaurants, tickets, and hotels keep their own prices, and you pay those directly."
+        lede="The butler fee is published here, in US dollars. You pay your own shops, restaurants, tickets, hotels, and transport. You also pay the host's accompanying ticket, train, or meal for that day. We tell you those amounts when the day is confirmed."
       />
       <section className="mx-auto max-w-[1120px] px-6">
         <div className="overflow-x-auto">

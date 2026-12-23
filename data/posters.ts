@@ -14,7 +14,7 @@ export const posters: Poster[] = [
     id: "guangzhou",
     label: "Guangzhou",
     h1: "A private butler in Guangzhou.",
-    lede: "A named host for the day you book. The host translates, places the reservations, and stays with the route in Guangzhou, Foshan, Shenzhen, and Macau.",
+    lede: "A host for the day you book. The host translates, places the reservations, and stays with the route in Guangzhou, Foshan, Shenzhen, and Macau.",
     photo: photos.hero,
     position: "center 62%",
   },

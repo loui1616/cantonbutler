@@ -31,10 +31,10 @@ export const areaServed = ["Guangzhou", "Foshan", "Shenzhen", "Macau"] as const;
 export const sampleDay = {
   title: "One day in Foshan, two adults",
   lines: [
-    "A named host beside you for up to 10 hours",
+    "A host beside you for up to 10 hours",
     "Lion dance, a ceramics studio, and lunch nearby",
-    "Tickets and lunch are paid at the venue, on top of the day rate",
-    "The fee is confirmed on WhatsApp before you pay",
+    "Your tickets and lunch are paid at the venue, on top of the day rate",
+    "The host's own ticket or meal for that day, if needed, is paid separately",
   ],
 } as const;
 
@@ -110,7 +110,7 @@ export const cities = [
     name: "Guangzhou",
     menu: "Morning tea, arcade streets, Shamian, and the river at dusk.",
     h1: "Days with a host in Guangzhou",
-    lede: "Guangzhou is the home base. Morning tea, the arcade streets, Shamian, and an evening on the river are days we arrange with a host beside you. You pay restaurants and tickets at the venue. The butler fee is the one on the price page.",
+    lede: "Guangzhou is the home base. Morning tea, the arcade streets, Shamian, and an evening on the river are days we arrange with a host beside you. You pay restaurants and tickets at the venue, and the host's accompanying meal or ticket if the day needs it. The butler fee is the one on the price page.",
     meta: "A host beside you in Guangzhou for morning tea, the arcade streets, Shamian, and an evening on the river. The day rate starts at $300.",
     homeNote: "Home base for tea, arcade streets, Shamian, and the river.",
     homeSpan: "lg:col-span-5",
@@ -146,7 +146,7 @@ export const cities = [
     name: "Macau",
     menu: "One day between Portugal and China.",
     h1: "A day in Macau with a host",
-    lede: "Macau is a longer day because of the border. The historic center, the Portuguese streets, and a meal are arranged with the crossing written into the schedule. The butler fee covers the host. You pay museums, tables, and taxis.",
+    lede: "Macau is a longer day because of the border. The historic center, the Portuguese streets, and a meal are arranged with the crossing written into the schedule. The butler fee covers the host's time. You pay museums, tables, taxis, and the host's accompanying tickets.",
     meta: "A longer day in Macau with a host, with the border written into the schedule. The day rate starts at $300.",
     homeNote: "A longer day, with the border in the plan.",
     homeSpan: "lg:col-span-6",
@@ -385,12 +385,12 @@ export const faqs = [
   {
     question: "What does the day rate include?",
     answer:
-      "The host, for up to 10 hours: translation, reservations made with you, and the plan for moving through the city. You pay admission, meals, shopping, and hotels to those businesses.",
+      "The host's time, for up to 10 hours: translation, reservations made with you, and the plan for moving through the city. You pay your own admission, meals, shopping, hotels, and transport. You also pay the host's accompanying costs for that day: a ticket, a train, or a border crossing needed to stay with you, and the host's meal if you eat together. We tell you those amounts when the day is confirmed. The host's own trip to the meeting point is not charged to you.",
   },
   {
     question: "How do I pay?",
     answer:
-      "We confirm the fee on WhatsApp before you pay it. It is separate from anything you buy during the day. You can pay the butler fee by Alipay, WeChat, PayPal, or Payoneer. You pay shops, restaurants, and tickets directly.",
+      "We confirm the fee on WhatsApp before you pay it. It is separate from anything you buy during the day. You can pay the butler fee by Alipay, WeChat, PayPal, or Payoneer. You pay shops, restaurants, tickets, and the host's accompanying costs directly.",
   },
   {
     question: "Which cities do you cover?",

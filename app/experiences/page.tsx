@@ -30,7 +30,7 @@ export default function ExperiencesPage() {
       <PageHeader
         eyebrow="Experiences"
         title="Days with a host"
-        lede="Days in Guangzhou, Foshan, Shenzhen, and Macau, each with a host beside you. You pay meals and tickets at the venue. The butler fee is published separately. Foshan is where the trip becomes specific."
+        lede="Days in Guangzhou, Foshan, Shenzhen, and Macau, each with a host beside you. You pay meals and tickets at the venue, and the host's accompanying costs for that day. The butler fee is published separately. Foshan is where the trip becomes specific."
       />
       <section className="grid gap-1.5 pb-1.5 lg:grid-cols-6">
         {cities.map((city) => (

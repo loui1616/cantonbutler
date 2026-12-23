@@ -4,7 +4,7 @@ description: "Shenzhen's design scene is a set of appointments, not a street you
 city: "shenzhen"
 duration: "A full day, with the train"
 area: "Shenzhen design studios"
-priceBand: "The day rate covers the host. Studio visits are arranged. You pay anything you commission."
+priceBand: "The day rate covers the host's time. Studio visits are arranged. You pay anything you commission, and the host's train if the day needs it."
 updated: "2026-12-18"
 ---
 

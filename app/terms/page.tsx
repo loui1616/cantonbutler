@@ -14,7 +14,7 @@ export default function TermsPage() {
       <PageHeader
         eyebrow="Terms"
         title="Terms"
-        lede="These terms are the working agreement for a trip booked with Canton Butler. The fee you confirm in the chat is the fee. You pay restaurants, tickets, hotels, and transport directly."
+        lede="These terms are the working agreement for a trip booked with Canton Butler. The fee you confirm in the chat is the fee. You pay your own restaurants, tickets, hotels, and transport. You also pay the host's accompanying costs for that day."
       />
       <div className="butler-prose mx-auto max-w-[1120px] px-6 pb-20">
         <h2>The service</h2>
@@ -23,7 +23,7 @@ export default function TermsPage() {
         </p>
         <h2>Fees</h2>
         <p>
-          The published fee is the butler fee. You pay shops, restaurants, tickets, and hotels directly, at their prices.
+          The published fee is the butler fee for the host's time. You pay your own shops, restaurants, tickets, hotels, and transport directly, at their prices. You also pay the host's accompanying costs for that day: a ticket, a train, or a border crossing needed to stay with you, and the host's meal if you eat together. Those amounts are stated when the day is confirmed. The host's own trip to the meeting point is not charged to you.
         </p>
         <h2>Confirming a booking</h2>
         <p>

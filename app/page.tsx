@@ -14,7 +14,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "A private butler in Guangzhou",
   description:
-    "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A named host handles payments, bookings, translation, and the route, from $300 a day.",
+    "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A host handles payments, bookings, translation, and the route, from $300 a day.",
   path: "/",
 });
 
@@ -39,7 +39,7 @@ export default function HomePage() {
           "@type": "WebPage",
           name: posters[0].h1.replace(/\.$/, ""),
           description:
-            "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A named host handles payments, bookings, translation, and the route, from $300 a day.",
+            "A private butler in Guangzhou, Foshan, Shenzhen, and Macau. A host handles payments, bookings, translation, and the route, from $300 a day.",
           url: `${site.url}/`,
           isPartOf: { "@id": `${site.url}/#organization` },
         }}
@@ -103,7 +103,7 @@ export default function HomePage() {
         <div className="lg:col-span-6 lg:col-start-7">
           <h2 className="max-w-[10em] text-[clamp(36px,4vw,60px)] leading-[1.02]">What a day costs</h2>
           <p className="mt-5 max-w-[42rem] text-ink-soft">
-            The figure is the day rate for two adults in Foshan. Meals and tickets are paid at the venue, at the venue&apos;s own prices.
+            The figure is the day rate for two adults in Foshan. Your meals and tickets are paid at the venue. The host&apos;s own ticket or meal for that day, if needed, is paid separately.
           </p>
           <div className="mt-8">
             <SampleDay linked />
@@ -115,12 +115,12 @@ export default function HomePage() {
         <img src={photos.chen.src} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="scrim-hero absolute inset-0" />
         <div className="relative mx-auto flex min-h-[70vh] max-w-[1280px] flex-col justify-end px-6 py-16 lg:py-20">
-          <h2 className="max-w-[12em] text-[clamp(40px,5vw,72px)] leading-[0.98]">You will know who shows up</h2>
+          <h2 className="max-w-[12em] text-[clamp(40px,5vw,72px)] leading-[0.98]">You will know who arrives</h2>
           <p className="mt-5 max-w-[38rem] text-[18px] leading-[1.6] text-ink/88">
-            The name, and a photograph of the host, arrive before you pay. Today that person works in Guangzhou, Foshan, Shenzhen, and Macau. One WhatsApp thread.
+            When the day is confirmed, we tell you who is coming and which languages they speak. Hosts change with the date. The work stays in Guangzhou, Foshan, Shenzhen, and Macau. One WhatsApp thread.
           </p>
           <Link href="/about/" className="link-quiet mt-6 inline-block text-sm text-ink">
-            About the host
+            About the day
           </Link>
           <p className="mt-8 text-[11px] text-ink/50">
             {photos.chen.place} · {photos.chen.credit}

@@ -18,4 +18,4 @@ A price that only exists because a guide is standing there. We ask for the count
 
 ## The train
 
-Shenzhen is a longer day from Guangzhou. The high-speed ride is part of the plan and part of why the quote can sit above the base of the range. You pay the train ticket yourself.
+Shenzhen is a longer day from Guangzhou. The high-speed ride is part of the plan and part of why the quote can sit above the base of the range. You pay your train ticket, and the host's train ticket for that day.

@@ -33,4 +33,4 @@ Shoes with grip, a hat, and a layer if you are going in winter. October and Nove
 
 ## A page, not a hosted day
 
-Huizhou is one of the nine mainland cities in the [Greater Bay](/guides/greater-bay/). A host does not work there. The page exists so the mountain can be planned properly in English: one zone, a whole day, an early start. The days with a named host stay in [Guangzhou](/experiences/guangzhou/), Foshan, Shenzhen, and Macau. If the group is unsure about the heat or the stairs, Baiyun is the hike that still leaves you a city. Luofu does not.
+Huizhou is one of the nine mainland cities in the [Greater Bay](/guides/greater-bay/). A host does not work there. The page exists so the mountain can be planned properly in English: one zone, a whole day, an early start. The days with a host stay in [Guangzhou](/experiences/guangzhou/), Foshan, Shenzhen, and Macau. If the group is unsure about the heat or the stairs, Baiyun is the hike that still leaves you a city. Luofu does not.

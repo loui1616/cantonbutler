@@ -13,7 +13,7 @@ const boards: Record<
   "day-butler": {
     photo: photos.street,
     kicker: "The main service",
-    body: "A named host beside you for up to 10 hours. Translation, reservations, and the route through the city. You pay the venues yourself.",
+    body: "A host beside you for up to 10 hours. Translation, reservations, and the route through the city. You pay the venues yourself, and the host's accompanying costs for that day.",
   },
   "trip-design": {
     photo: photos.chen,

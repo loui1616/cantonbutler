@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "The person who shows up",
   description:
-    "Canton Butler is a named host in Guangzhou, Foshan, Shenzhen, and Macau. The name and a photograph are sent before you pay.",
+    "Canton Butler sends a host for the day in Guangzhou, Foshan, Shenzhen, and Macau. Who arrives is confirmed when the day is confirmed.",
   path: "/about/",
   image: photos.shamian,
 });
@@ -21,7 +21,7 @@ export default function AboutPage() {
           "@type": "AboutPage",
           name: "The person who shows up",
           description:
-            "Canton Butler is a named host in Guangzhou, Foshan, Shenzhen, and Macau. The name and a photograph are sent before you pay.",
+            "Canton Butler sends a host for the day in Guangzhou, Foshan, Shenzhen, and Macau. Who arrives is confirmed when the day is confirmed.",
           url: `${site.url}/about/`,
           mainEntity: { "@id": `${site.url}/#organization` },
         }}
@@ -33,7 +33,7 @@ export default function AboutPage() {
           <p className="text-[12px] uppercase tracking-[0.22em] text-ink/75">About</p>
           <h1 className="mt-4 max-w-[12em] text-[clamp(44px,6vw,80px)] leading-[0.96]">The person who shows up</h1>
           <p className="mt-5 max-w-[42rem] text-[18px] leading-[1.6] text-ink/85">
-            You book a named host, and that host is the person who arrives. Today the host works in Guangdong, across Guangzhou, Foshan, Shenzhen, and Macau. The name and a photograph are sent before you pay.
+            You book a host for the day, and a host arrives. Who that person is depends on the date. We confirm who is coming, and which languages they speak, when the day is confirmed. The work is in Guangzhou, Foshan, Shenzhen, and Macau.
           </p>
           <p className="mt-6 text-[11px] text-ink/50">
             {photos.shamian.place} · {photos.shamian.credit}
@@ -54,12 +54,12 @@ export default function AboutPage() {
           </p>
           <h2 className="mt-12 text-[28px] leading-[1.2]">The standard</h2>
           <p className="mt-4">
-            Another hosted city opens when a named host can keep the same fee, the same kind of photograph, and the same WhatsApp thread. Canton Butler keeps the client. The host on the ground is introduced by name before you pay. Until that person exists, there is no experience page and no day rate for their city.
+            Another hosted city opens when a host can keep the same fee and the same WhatsApp thread. Who arrives is confirmed when the day is confirmed. Until a host exists for a city, there is no experience page and no day rate for that city.
           </p>
           <p className="mt-4">Hong Kong is outside the service area. The train in from Hong Kong is a guide, and a plan, not a promise that the host works there.</p>
         </div>
       </section>
-      <ClosingCta body="If you want the host for a day, or a plan before you fly, write on WhatsApp. You will know who is answering." />
+      <ClosingCta body="If you want a host for a day, or a plan before you fly, write on WhatsApp. We confirm who is coming when the day is confirmed." />
     </>
   );
 }

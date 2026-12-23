@@ -4,7 +4,7 @@ description: "The historic center is a full day once the border is included. Chu
 city: "macau"
 duration: "A full day, including the border"
 area: "The historic center"
-priceBand: "You pay museums, taxis, and lunch. The host is a longer-day rate."
+priceBand: "You pay museums, taxis, lunch, and the host's accompanying tickets. The host's time is a longer-day rate."
 updated: "2026-12-18"
 ---
 
@@ -18,4 +18,4 @@ A casino circuit, unless that is explicitly the day you want. The Portuguese str
 
 ## The fee
 
-Macau sits toward the top of the day range because of the hours and the border. The number is confirmed before you go. You pay tickets and the table in Macau, at the local price.
+Macau sits toward the top of the day range because of the hours and the border. The number is confirmed before you go. You pay tickets and the table in Macau, at the local price, and the host's accompanying tickets.

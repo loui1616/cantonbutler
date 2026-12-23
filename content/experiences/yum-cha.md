@@ -4,7 +4,7 @@ description: "Morning tea is worth arranging when you want the dishes the room i
 city: "guangzhou"
 duration: "About two hours"
 area: "A working tea house"
-priceBand: "You pay the restaurant for the meal. The host is the day rate."
+priceBand: "You pay the restaurant for your meal. If the host eats with you, that meal is paid separately. The host's time is the day rate."
 updated: "2026-12-18"
 ---
 
@@ -18,4 +18,4 @@ It is busy, even when it is done well. Tea is refilled. The table turns. This is
 
 ## What you pay
 
-The bill is the restaurant's. We do not add a booking charge. If the room requires a deposit through a mini-program, you see that number before anyone pays it.
+The bill is the restaurant's. We do not add a booking charge. If the host eats with you, that meal is paid separately. If the room requires a deposit through a mini-program, you see that number before anyone pays it.

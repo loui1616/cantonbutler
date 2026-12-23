@@ -4,7 +4,7 @@ description: "The southern lion dance belongs to Foshan. Watch it at the Ancestr
 city: "foshan"
 duration: "About two hours"
 area: "Zumiao, Foshan"
-priceBand: "You pay any ticket. The host is the day rate."
+priceBand: "You pay any ticket, including the host's if one is needed. The host's time is the day rate."
 updated: "2026-12-19"
 ---
 
@@ -48,4 +48,4 @@ The [Foshan city guide](/places/foshan/) is the map of the districts. Sleep in C
 
 This is one part of a Foshan day, usually with ceramics or a workshop. Classes in Wing Chun or lion dance, if you want them, are arranged ahead. They are not promised on this page, and this page does not name a school.
 
-The whole day is quoted from the [day butler](/services/day-butler/) rate. You pay tickets and any class fee. A [Foshan day](/experiences/foshan/) is the hosted version. This page is the reason the dance is on it.
+The whole day is quoted from the [day butler](/services/day-butler/) rate. You pay tickets and any class fee, and the host's ticket if one is needed. A [Foshan day](/experiences/foshan/) is the hosted version. This page is the reason the dance is on it.
