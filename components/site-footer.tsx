@@ -121,6 +121,12 @@ export function SiteFooter() {
             <Link href="/privacy/" className="hover:text-ink">
               Privacy
             </Link>
+            <p>
+              Powered by{" "}
+              <a className="hover:text-ink" href="https://fdefun.com" target="_blank" rel="noopener noreferrer">
+                FDE
+              </a>
+            </p>
           </div>
           <ul className="flex flex-wrap gap-3 lg:justify-end">
             <Pay name="Alipay">
@@ -137,12 +143,6 @@ export function SiteFooter() {
             </Pay>
           </ul>
         </div>
-        <p className="mt-6 text-sm text-stone">
-          Powered by{" "}
-          <a className="hover:text-ink" href="https://fdefun.com" target="_blank" rel="noopener noreferrer">
-            FDE
-          </a>
-        </p>
       </div>
     </footer>
   );
