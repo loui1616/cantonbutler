@@ -37,4 +37,4 @@ Eat on the peninsula if you are already there. The Macanese meal is on [eating i
 
 Stay on the peninsula when this walk is the reason you crossed. The district choice is on [where to stay in Macau](/guides/where-to-stay-macau/). The city directory is the [Macau city guide](/places/macau/).
 
-A [Macau day](/experiences/macau/) is the hosted version. This page is a guide. It is not a hosted day.
+The order of a whole day is on [Macau in one day](/guides/macau-in-one-day/). A [Macau day](/experiences/macau/) is the hosted version. This page is a guide. It is not a hosted day.

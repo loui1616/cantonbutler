@@ -26,6 +26,7 @@ Senado Square, the Ruins of St. Paul's, and the old streets are a walked morning
 - [Macau historic center](/guides/macau-historic-centre/)
 - [Taipa Old Town](/guides/taipa-old-town/)
 - [Coloane](/guides/macau-coloane/)
+- [Macau in one day](/guides/macau-in-one-day/)
 - [Historic center with a host](/experiences/macau/historic-centre/)
 
 ## Food

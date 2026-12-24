@@ -18,4 +18,4 @@ Evenings are warm for much of the year. The piers are busy after dusk. We leave 
 
 ## The fee
 
-The boat ticket is yours to pay. Choosing the right boat, and being there to translate the pier, is part of the hosted day.
+The boat ticket is yours to pay. Choosing the right boat, and being there to translate the pier, is part of the hosted day. The tower you see from the water is on [Canton Tower and the new town](/guides/canton-tower/).

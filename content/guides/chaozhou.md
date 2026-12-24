@@ -15,7 +15,7 @@ A host does not work in Chaozhou. This page is an introduction. It is not a host
 
 ## What to see
 
-[Guangji Bridge](/guides/chaozhou-guangji-bridge/) is the river start: a stone bridge with a pontoon middle that can be opened. [The old town](/guides/chaozhou-old-town/) is Paifang Street, Kaiyuan Temple, and the woodcarving halls. [Gongfu tea and the Chaozhou table](/guides/chaozhou-tea-food/) is the other half of the visit. Two unhurried days cover the old city. One rushed day sees a bridge and a street.
+[Guangji Bridge](/guides/chaozhou-guangji-bridge/) is the river start: a stone bridge with a pontoon middle that can be opened. [The old town](/guides/chaozhou-old-town/) is Paifang Street, Kaiyuan Temple, and the woodcarving halls. [Gongfu tea and the Chaozhou table](/guides/chaozhou-tea-food/) is the other half of the visit. The food route across both cities is [Chaozhou and Shantou for food](/guides/chaozhou-shantou-food-itinerary/). Two unhurried days cover the old city. One rushed day sees a bridge and a street.
 
 UNESCO named Chaozhou a City of Gastronomy. That title is about the cooking. The useful fact is that tea and food here are daily habits, not a show laid on for visitors.
 

@@ -21,7 +21,7 @@ This page does not print a price and does not name a shop. Busy rooms with a que
 
 ## Where it sits
 
-The city introduction is [Shantou](/guides/shantou/). [Chaozhou](/guides/chaozhou/) is the daytime city beside it. [Gongfu tea](/guides/chaozhou-tea-food/) is the Chaozhou table. Do not treat hotpot as a Shenzhen snack after Huaqiangbei unless you have already found a Chaoshan room you trust. Shenzhen eats many regional foods. The source cities are still a separate trip.
+The city introduction is [Shantou](/guides/shantou/). [Chaozhou](/guides/chaozhou/) is the daytime city beside it. [Gongfu tea](/guides/chaozhou-tea-food/) is the Chaozhou table. The three-day route is [Chaozhou and Shantou for food](/guides/chaozhou-shantou-food-itinerary/). The province map is [Guangdong food](/guides/guangdong-food/). Do not treat hotpot as a Shenzhen snack after Huaqiangbei unless you have already found a Chaoshan room you trust. Shenzhen eats many regional foods. The source cities are still a separate trip.
 
 Payment is QR-first. Set the wallet up on [paying in China](/guides/alipay-for-foreigners/).
 

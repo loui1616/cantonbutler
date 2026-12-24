@@ -20,23 +20,35 @@ A pin marked central can still be forty minutes from the morning you planned. Li
 
 ## Historic places
 
-Shamian, the arcade streets, Yongqing Fang, and the Chen Clan hall are one Liwan cluster. Beijing Road and the Six Banyan temple are Yuexiu. Baiyun Mountain is a separate walked day. The Pearl River is the evening, not a substitute for those mornings.
+Shamian, the arcade streets, Yongqing Fang, and the Chen Clan hall are one Liwan cluster. Beijing Road, the Six Banyan temple, Yuexiu Park, and the Nanyue King Museum are Yuexiu. Canton Tower is across the river. Baiyun Mountain is a separate walked day. The Pearl River is the evening, not a substitute for those mornings.
 
 - [Shamian Island](/guides/shamian-island/)
 - [Chen Clan Ancestral Hall](/guides/chen-clan-academy/)
 - [Arcade streets](/guides/guangzhou-arcade-streets/)
 - [Beijing Road](/guides/beijing-road/)
 - [Temple of the Six Banyan Trees](/guides/six-banyan-temple/)
+- [Yuexiu Park and the Five Rams](/guides/yuexiu-park-five-rams/)
+- [Nanyue King Museum](/guides/nanyue-king-museum/)
+- [Canton Tower and the new town](/guides/canton-tower/)
 - [Ancestral halls](/guides/ancestral-halls/)
 - [Baiyun Mountain](/guides/baiyun-mountain/)
 - [Shamian on foot](/experiences/guangzhou/shamian/)
 - [Pearl River evening](/experiences/guangzhou/pearl-river/)
+
+## Days and family
+
+Three days in the city, and the family day in Panyu.
+
+- [Guangzhou in three days](/guides/guangzhou-in-three-days/)
+- [Guangzhou Chimelong](/guides/guangzhou-chimelong/)
 
 ## Food
 
 Morning tea is the meal to plan. Lunch and dinner stay in the district you are already walking. Guangzhou is the city Chinese travelers still treat as the Cantonese table. The rooms that matter often live in a mini-program, not on an English booking page.
 
 - [Eating in Canton](/guides/guangzhou-food/)
+- [Yum cha for first-timers](/guides/yum-cha-guide/)
+- [A Cantonese dinner](/guides/cantonese-dinner/)
 - [Morning tea](/experiences/guangzhou/yum-cha/)
 - [Mini-program reservations](/guides/mini-program-reservations/)
 - [Paying in China](/guides/alipay-for-foreigners/)

@@ -10,7 +10,7 @@ updated: "2026-12-18"
 
 ## What we arrange
 
-A tea house that is open that morning, a table, and an order that covers the savory baskets, one sweet, and the dishes that are actually good that week. We skip the performance of ordering one of everything.
+A tea house that is open that morning, a table, and an order that covers the savory baskets, one sweet, and the dishes that are actually good that week. We skip the performance of ordering one of everything. How the room, the tea charge, and the bill work is on [yum cha for first-timers](/guides/yum-cha-guide/).
 
 ## What you should expect
 

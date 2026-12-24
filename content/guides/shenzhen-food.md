@@ -9,7 +9,7 @@ updated: "2026-12-22"
 
 [Shenzhen](/places/shenzhen/) was a county of about 300,000 people in 1979. It is now a city of more than 18 million, nearly all of them, or their parents, from somewhere else. The table shows it. You can eat Cantonese seafood here, and you can eat Hunan, Sichuan, Chaoshan, and a dozen other kitchens, often at a high standard, because the cooks came from those places.
 
-So the rule for a short visit is not to hunt a "Shenzhen restaurant". It is to eat the few things Shenzhen does itself, and then to pick one other Chinese kitchen for the evening. The wider Cantonese meals are on [eating in Canton](/guides/guangzhou-food/). This page stays with Shenzhen.
+So the rule for a short visit is not to hunt a "Shenzhen restaurant". It is to eat the few things Shenzhen does itself, and then to pick one other Chinese kitchen for the evening. The province map is [Guangdong food](/guides/guangdong-food/). The wider Cantonese meals are on [eating in Canton](/guides/guangzhou-food/). This page stays with Shenzhen.
 
 ## What Shenzhen does itself
 

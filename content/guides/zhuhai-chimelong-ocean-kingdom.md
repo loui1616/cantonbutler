@@ -13,7 +13,7 @@ The animals are the reason many families come: whale sharks and manta rays in th
 
 A newer indoor park, Chimelong Spaceship, 长隆宇宙飞船, began trial operation next door in September 2023. It is ticketed on its own terms. Check whether a combined ticket exists before you buy either.
 
-A host does not work in Zhuhai. This page is an introduction. It is not a hosted day. A [hosted Macau day](/experiences/macau/) stays on the Macau side.
+A host does not work in Zhuhai. This page is an introduction. It is not a hosted day. A [hosted Macau day](/experiences/macau/) stays on the Macau side. The sister park in Guangzhou is on [Guangzhou Chimelong](/guides/guangzhou-chimelong/).
 
 ## An order for the day
 

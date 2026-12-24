@@ -31,4 +31,4 @@ Metro Line 1 or Line 2 to Gongyuanqian for the northern end. Line 6 Beijing Road
 
 Beijing Road sits in Yuexiu, not in the Liwan cluster of [Shamian](/guides/shamian-island/) and the [Chen Clan hall](/guides/chen-clan-academy/). Pair it with the [Temple of the Six Banyan Trees](/guides/six-banyan-temple/) if the morning is the old Yuexiu temples. The city directory is the [Guangzhou city guide](/places/guangzhou/).
 
-A [Guangzhou day](/experiences/guangzhou/) is the hosted version. This page is a guide. It is not a hosted day.
+The palace of the Nanyue kings lies a few streets away: [the Nanyue King Museum](/guides/nanyue-king-museum/). A [Guangzhou day](/experiences/guangzhou/) is the hosted version. This page is a guide. It is not a hosted day.

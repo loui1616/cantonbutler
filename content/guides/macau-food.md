@@ -7,7 +7,7 @@ updated: "2026-12-20"
 
 ## Two menus, not one
 
-Macau eats Cantonese food and a local Macanese table that came out of Portuguese rule. They are different menus. The wider note is on [eating in Canton](/guides/guangzhou-food/). This page stays with Macau.
+Macau eats Cantonese food and a local Macanese table that came out of Portuguese rule. They are different menus. The province map is [Guangdong food](/guides/guangdong-food/). The wider Cantonese note is on [eating in Canton](/guides/guangzhou-food/). This page stays with Macau.
 
 UNESCO named Macau a Creative City of Gastronomy in 2017. That title is about the city's cooking. The useful fact for a traveler is geography: Coloane, Taipa, and the peninsula are three hops, not one continuous snack street.
 

@@ -47,4 +47,4 @@ If the trip is the old streets and the food, stay on the peninsula and accept sm
 
 Do not change hotels every night because each city has a "family" listing. Do not book a mainland hotel and a Macau hotel for the same night. Do not put the family at the airport to save a fare.
 
-You book the hotel and you pay the hotel. If you want the rooms and the districts placed against the days, including which mornings a host is with you, that is [trip design](/services/trip-design/). A host does not become the hotel, and the hotel does not become a hosted day.
+You book the hotel and you pay the hotel. If you want the rooms and the districts placed against the days, including which mornings a host is with you, that is [trip design](/services/trip-design/). A host does not become the hotel, and the hotel does not become a hosted day. The family day itself is on [Guangzhou Chimelong](/guides/guangzhou-chimelong/).

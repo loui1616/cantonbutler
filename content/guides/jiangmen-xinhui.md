@@ -18,6 +18,8 @@ How to buy, without a ranking:
 - Buy small at more than one stall.
 - Dried peel is a plant product. Some countries confiscate it. Check your own rules before you spend.
 
+The wider packing notes are on [Guangdong food souvenirs](/guides/guangdong-food-souvenirs/).
+
 Hours change. Confirm them the week you go.
 
 ## Bird Paradise

@@ -25,4 +25,4 @@ There is an admission charge at each temple. It changes, so check it the week yo
 
 Both temples sit in old Yuexiu, walkable from each other. Metro stations nearby change with the exit you use, so follow the current map. Pair the morning with [Beijing Road](/guides/beijing-road/) if you want the shopping street and the glass road after the temples. The Liwan cluster of [Shamian](/guides/shamian-island/) and the [Chen Clan hall](/guides/chen-clan-academy/) is a different half of the old city.
 
-The city directory is the [Guangzhou city guide](/places/guangzhou/). A [Guangzhou day](/experiences/guangzhou/) is the hosted version. This page is a guide. It is not a hosted day.
+The city hill and the legend that named it are on [Yuexiu Park and the Five Rams](/guides/yuexiu-park-five-rams/). The city directory is the [Guangzhou city guide](/places/guangzhou/). A [Guangzhou day](/experiences/guangzhou/) is the hosted version. This page is a guide. It is not a hosted day.
