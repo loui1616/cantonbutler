@@ -15,7 +15,15 @@ The pattern for each day is the same. Morning tea or a simple breakfast, early. 
 
 Start with [morning tea](/experiences/guangzhou/yum-cha/). On a weekday it is breakfast. On a Saturday, the famous rooms are a queue by half past eight.
 
+![A yum cha table with bamboo steamers and rice-noodle rolls in Guangzhou](/photos/guangzhou-food.jpg)
+
+Morning tea, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
 Then walk up [Yuexiu Park](/guides/yuexiu-park-five-rams/). The Five Rams statue is the legend that named the city, and Zhenhai Tower above it has held the Guangzhou Museum since 1929. An hour and a half is enough.
+
+![The Five Rams statue in Yuexiu Park](/photos/five-rams.jpg)
+
+Five Rams statue, Yuexiu Park · xiquinhosilva, CC BY 2.0
 
 The [Nanyue King Museum](/guides/nanyue-king-museum/) is across the road from the park's main gate. It is the tomb of a king buried more than two thousand years ago, found unrobbed in 1983. Give it two hours.
 
@@ -25,11 +33,19 @@ Lunch around [Beijing Road](/guides/beijing-road/). The glass panels in the pave
 
 The [Chen Clan Ancestral Hall](/guides/chen-clan-academy/) first, at opening, before the coaches. The roof ridges are the best craft in the city.
 
+![The front of the Chen Clan Ancestral Hall](/photos/chen.jpg)
+
+Chen Clan Ancestral Hall, Guangzhou · Shujianyang, CC BY-SA 4.0
+
 From there it is a walk or a short ride to [Yongqing Fang](/guides/yongqing-fang/) and the [arcade streets](/guides/guangzhou-arcade-streets/) of Enning Road and Shangxiajiu. The opera museum sits at the edge of Yongqing Fang, in a garden. Lunch in Liwan: a rice-noodle roll, a clay-pot rice, or a bowl of congee.
 
 Keep [Shamian Island](/guides/shamian-island/) for the afternoon. The banyan streets and the old buildings are flat, shaded, and short, which is what the third hour of a hot afternoon needs.
 
 In the evening, take the [Pearl River](/experiences/guangzhou/pearl-river/) by boat, or cross to [Canton Tower and the new town](/guides/canton-tower/) and watch the city light up from the south bank.
+
+![Canton Tower seen from Huacheng Square](/photos/canton-tower.jpg)
+
+Canton Tower, Guangzhou · そらみみ, CC BY-SA 4.0
 
 ## Day three: choose one
 

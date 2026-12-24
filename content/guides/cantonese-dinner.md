@@ -35,6 +35,14 @@ If you are still hungry, order one more dish. An untouched fish is a worse resul
 - Soup, if the table eats soup. It is not a starter you must finish before the rest.
 - Rice, 米饭, or a noodle if the noodle is the meal. Wonton noodles, 云吞面, are a bowl meal, better at lunch than as one dish among six.
 
+![White-cut chicken with greens in a light broth](/photos/white-cut-chicken.jpg)
+
+White-cut chicken with greens and broth · Sjschen, CC BY-SA 3.0
+
+![A whole steamed fish with ginger, scallion, and sauce](/photos/steamed-fish.jpg)
+
+Steamed fish, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
 Cold cuts can start the table. They are optional. Dessert is optional too: double-skin milk or a sweet soup. Neither has to follow every dinner.
 
 ## Budget, without a fake menu

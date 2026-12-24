@@ -13,6 +13,10 @@ Yum cha, 饮茶, is tea and dim sum, eaten from early morning into the early aft
 
 The old measure is 一盅两件: one pot of tea and two dishes. The pot is the meal. The steamers are what you add.
 
+![Har gow in a bamboo steamer](/photos/har-gow.jpg)
+
+Har gow, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
 This page does not rank tea houses. A famous room is a queue. A neighborhood room is breakfast. Both can be the right choice.
 
 ## Before you sit
@@ -44,6 +48,10 @@ Order a first round, eat it, then order again. The steamer is small and the tabl
 Three baskets of the same bun is how a first morning tea becomes a story you do not want. Empty steamers are often stacked at the corner of the table. That stack is the count. Do not hide it, and do not treat it as clutter to clear away yourself.
 
 The dish names, for when the English on the picture is unreliable, are on [eating in Canton](/guides/guangzhou-food/). Har gow, 虾饺, siu mai, 烧卖, and cheung fun, 肠粉, are the safe first three. Chicken feet, 凤爪, are a real order. Skip them if you do not want them.
+
+![Prawn siu mai in a bamboo steamer](/photos/siu-mai.jpg)
+
+Siu mai, Guangzhou · MeiOLA 2290 WMENSZ, CC0
 
 ## The bill
 

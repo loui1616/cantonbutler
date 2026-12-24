@@ -20,21 +20,43 @@ Start at Senado Square before the coaches arrive, which means before eleven. The
 - The staircase and the facade of the Ruins of St. Paul's. The view from the top step, old stone in front and the towers behind, is the photograph.
 - Monte Fort behind the ruins, for the view over the peninsula.
 
+![The Ruins of St. Paul's above the staircase in Macau](/photos/macau.jpg)
+
+Ruins of St. Paul's, Macau · GG001213, CC0
+
 The walk is on the [historic center page](/guides/macau-historic-centre/), stop by stop. Three hours at an easy pace. The Historic Centre has been a World Heritage site since 2005.
 
 ## Lunch: the Macanese table
 
 Book the lunch before you leave home. The Macanese rooms are small, and they fill on weekends. Minchi, African chicken, and bacalhau are the dishes you cannot order properly anywhere else. The detail is on [eating in Macau](/guides/macau-food/). If the room is shut at lunch, have a pork-chop bun instead, and move the Macanese meal to dinner.
 
+![Portuguese egg tarts with blistered tops](/photos/macau-tart.jpg)
+
+Egg tarts, Macau · K.Y.K.Z.K., CC BY-SA 4.0
+
 ## Afternoon: choose one
 
-- **Guia Hill.** The lighthouse of 1865 and the old chapel stand on the highest hill of the peninsula, with the view back over the roofs. An hour and a half, with the climb.
-- **A-Ma Temple and Barra.** Walk south through the St. Lawrence quarter, twenty to twenty-five minutes of lanes and parish churches, to the temple that tradition dates to 1488. The name Macau is often traced to "A-Ma-Gau", the bay of A-Ma. From Barra you can see [Zhuhai](/guides/zhuhai/) across the water.
-- **A museum, if it rains.** The Macau Museum stands in Monte Fort. It has had renovation closures, and it closes on one weekday. Check that it is open.
+**Guia Hill.** The lighthouse of 1865 and the old chapel stand on the highest hill of the peninsula, with the view back over the roofs. An hour and a half, with the climb.
+
+![The Guia lighthouse and chapel on Guia Hill](/photos/guia-lighthouse.jpg)
+
+Guia lighthouse, Macau · LN9267, CC BY-SA 4.0
+
+**A-Ma Temple and Barra.** Walk south through the St. Lawrence quarter, twenty to twenty-five minutes of lanes and parish churches, to the temple that tradition dates to 1488. The name Macau is often traced to "A-Ma-Gau", the bay of A-Ma. From Barra you can see [Zhuhai](/guides/zhuhai/) across the water.
+
+![The stone gate of A-Ma Temple](/photos/ama-temple.jpg)
+
+A-Ma Temple, Macau · Diego Delso, delso.photo, CC BY-SA 3.0
+
+**A museum, if it rains.** The Macau Museum stands in Monte Fort. It has had renovation closures, and it closes on one weekday. Check that it is open.
 
 ## Late afternoon: Taipa
 
 Cross to [Taipa Old Town](/guides/taipa-old-town/) for the last hours. Rua do Cunha for the almond cookies and the jerky. The five mint-green Taipa Houses of 1921. The village lanes beside the resort towers. Two hours. It is a different Macau from the morning's, and the ferry terminal and the bridge port are on that side of the territory.
+
+![The mint-green Taipa Houses](/photos/taipa.jpg)
+
+Taipa Houses, Macau · LN9267, CC BY-SA 4.0
 
 ## Evening: leaving
 

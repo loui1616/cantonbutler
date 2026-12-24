@@ -4,7 +4,7 @@ description: "Things to do in Macau: the historic center, Taipa, Coloane, and th
 city: "Macau"
 region: "autonomous"
 hosted: "yes"
-updated: "2026-12-20"
+updated: "2026-12-24"
 ---
 
 Macau is a Special Administrative Region at the mouth of the Pearl River. The Historic Centre was inscribed as World Heritage in 2005. UNESCO named the city a Creative City of Gastronomy in 2017. A hosted day stays on the Macau side of the border. It does not continue into Zhuhai. Hong Kong is outside the service area. A guide is not a hosted day.

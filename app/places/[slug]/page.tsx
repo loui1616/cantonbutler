@@ -3,13 +3,28 @@ import { notFound } from "next/navigation";
 import { ClosingCta } from "@/components/closing-cta";
 import { JsonLd } from "@/components/json-ld";
 import { placeParams } from "@/data/place-slugs";
-import { cityPhoto } from "@/data/photos";
+import { cityPhoto, photos, type Photo } from "@/data/photos";
 import { areaServed, site } from "@/data/site";
 import { formatDate, getGuide } from "@/lib/content";
 import { cityGuideSlug, getPlace, placeCity, placeHub } from "@/lib/places";
 import { pageMeta } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
+
+const cityGalleries: Record<string, { photo: Photo; href: string; label: string }[]> = {
+  guangzhou: [
+    { photo: photos.guangzhouFood, href: "/guides/yum-cha-guide/", label: "Morning tea" },
+    { photo: photos.fiveRams, href: "/guides/yuexiu-park-five-rams/", label: "Yuexiu Park" },
+    { photo: photos.chen, href: "/guides/chen-clan-academy/", label: "Chen Clan Ancestral Hall" },
+    { photo: photos.cantonTower, href: "/guides/canton-tower/", label: "Canton Tower" },
+  ],
+  macau: [
+    { photo: photos.senado, href: "/guides/macau-historic-centre/", label: "Senado Square" },
+    { photo: photos.amaTemple, href: "/guides/macau-in-one-day/", label: "A-Ma Temple" },
+    { photo: photos.guiaLighthouse, href: "/guides/macau-in-one-day/", label: "Guia lighthouse" },
+    { photo: photos.taipa, href: "/guides/taipa-old-town/", label: "Taipa Houses" },
+  ],
+};
 
 export function generateStaticParams() {
   return placeParams;
@@ -137,6 +152,25 @@ export default async function PlacePage({ params }: Props) {
           ) : null}
         </div>
       </header>
+      {cityGalleries[place.slug] ? (
+        <section className="border-b border-line">
+          <div className="mx-auto grid max-w-[1120px] gap-4 px-6 py-8 sm:grid-cols-2 lg:grid-cols-4">
+            {cityGalleries[place.slug].map((item) => (
+              <Link key={item.href + item.label} href={item.href} className="group block">
+                <img
+                  src={item.photo.src}
+                  alt={item.photo.alt}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <p className="mt-2 text-sm text-ink group-hover:text-brass">{item.label}</p>
+                <p className="mt-1 text-[11px] text-stone">
+                  {item.photo.place} · {item.photo.credit}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
       <section className="border-b border-line">
         <div className="mx-auto grid max-w-[1120px] gap-10 px-6 py-12 lg:grid-cols-12 lg:py-16">
           <div className="lg:col-span-4">

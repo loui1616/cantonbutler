@@ -4,7 +4,7 @@ description: "Things to do in Guangzhou: morning tea, the arcade streets, Shamia
 city: "Guangzhou"
 region: "Guangdong"
 hosted: "yes"
-updated: "2026-12-20"
+updated: "2026-12-24"
 ---
 
 Guangzhou, the city the West long called Canton, is the home base. Liwan is Shamian, the arcades, Yongqing Fang, and the Chen Clan hall. Yuexiu is the older middle: Beijing Road and the temples. Tianhe is the newer east. The river is an evening. From 1757 to 1842 this was the only Chinese port open to Western trade. The useful fact for a traveler is simpler: the city is large, the mornings are specific, and a hotel marked central can still be forty minutes from the tea house. A guide is not a hosted day.

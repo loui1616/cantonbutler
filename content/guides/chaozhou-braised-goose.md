@@ -13,6 +13,8 @@ Braised goose, 卤鹅, is goose cooked in a master stock, 卤水, then chopped a
 
 The stock is the shop's asset. A good plate tastes of the goose and of that stock. A poor plate tastes of salt and not much else. This page does not name the shop that does it best. Busy shops with local customers are the usual first choice. Ask the price before the goose is weighed or chopped.
 
+The plate at the top of this page was photographed in Bangkok. The dish is the same Chaozhou braise: sliced goose, the master stock, and a sauce on the side.
+
 ## The cuts
 
 Shops sell the bird by the part. Names vary by shop, and the useful distinction is texture.
@@ -35,6 +37,8 @@ For two to four people, a mixed plate plus one extra cut is enough if other dish
 Say whether you are eating there or taking it away. Takeaway is ordinary. Ask for the sauce on the side if the bag has to travel.
 
 The sauce is part of the dish. Many shops serve a vinegar dip, sometimes with garlic. Taste the goose first. The dip should sharpen it, not hide it. If the shop offers more than one sauce, start with the house dip.
+
+The goose on the header plate is served with a chili sauce and slices of goose blood. In Chaozhou the house dip is often vinegar. Taste the meat before the sauce.
 
 ## Price and weight
 
