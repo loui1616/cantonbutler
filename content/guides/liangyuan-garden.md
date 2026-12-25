@@ -2,7 +2,7 @@
 title: "Liangyuan, the garden in Foshan"
 description: "Liangyuan is a Lingnan garden in Chancheng, laid out by the Liang family from 1796 to 1850. Colored-glass windows, water, and a compact site. It sits near Zumiao, and it is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What Liangyuan is
@@ -15,7 +15,15 @@ The garden is at 93 Xianfeng Gudao, Songfeng Road. It is a compact site of studi
 
 A Lingnan garden was a house as well as a view. Water is shade and air in this climate, so the corridors run beside it. Interiors keep furniture, because the rooms were lived in. The detail visitors photograph is the Manchu window, 满洲窗: lattice filled with squares of colored glass. Low sun through those panes is the hour the rooms change color. Morning light is the usual advice. A cloudy Foshan day still shows the glass. It simply does not glow.
 
+![Colored-glass Manchu windows in a hall at Liangyuan, Foshan](/photos/liangyuan-windows.jpg)
+
+Colored-glass windows, Liangyuan, Foshan · 钉钉, CC BY-SA 4.0
+
 The other things to look for are the stones and the studies. Twelve Stones Studio, 十二石斋, was built for a collection of scholar's rocks. Fenjiang Study, 汾江草庐, is the waterside reading pavilion. Qunxing Hall, 群星草堂, is the reception hall. Read the labels. The garden is small enough that skipping the rooms and walking only the pond misses the point.
+
+![Scholar's rocks and a courtyard corridor at Liangyuan, Foshan](/photos/liangyuan-rocks.jpg)
+
+Scholar's rocks, Liangyuan, Foshan · 钉钉, CC BY-SA 4.0
 
 ## How long, and when
 

@@ -2,7 +2,7 @@
 title: "Yuexiu Park, the Five Rams and Zhenhai Tower"
 description: "Yuexiu Park is the city hill in old Guangzhou. The Five Rams statue tells the legend that named the city, and Zhenhai Tower, built in 1380, has held the Guangzhou Museum since 1929. An hour and a half, in the old city. A host works in Guangzhou."
 category: "Historic places"
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 ## The legend
@@ -23,11 +23,19 @@ On the highest point of the hill stands Zhenhai Tower, 镇海楼, the tower that
 
 Since 1929 the tower has held the Guangzhou Museum, one of the oldest museums in China. The exhibits tell the city's history floor by floor, from the founding of Panyu in 214 BC onward. Take the view as part of the exhibit. From the top, the old city is on one side and the new towers on the other.
 
+![Zhenhai Tower, the Guangzhou Museum, on the wall in Yuexiu Park](/photos/zhenhai-tower.jpg)
+
+Zhenhai Tower, Yuexiu Park, Guangzhou · 钉钉, CC BY-SA 4.0
+
 ## The rest of the hill
 
 - **The Ming city wall.** Short stretches of the wall Zhu Liangzu built still run along the ridge.
 - **The Sun Yat-sen Monument**, on the summit. A tall stone shaft, put up in 1929.
 - **The Sun Yat-sen Memorial Hall**, at the southern foot of the hill, outside the park. An octagonal hall under a blue-tiled roof, built between 1929 and 1931 on the site of Sun Yat-sen's presidential office.
+
+![The Sun Yat-sen Memorial Hall in Guangzhou, with a blue-tiled roof](/photos/sun-yat-sen-hall.jpg)
+
+Sun Yat-sen Memorial Hall, Guangzhou · Shujianyang, CC BY 4.0
 
 ## How to do it
 

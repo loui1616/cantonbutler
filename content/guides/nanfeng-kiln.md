@@ -2,7 +2,7 @@
 title: "Nanfeng Ancient Kiln, in Shiwan"
 description: "Nanfeng is the dragon kiln in Shiwan, Foshan, built in the Ming Zhengde reign. The visit is the kiln, the workshops, and the ceramics town around it. A pottery session, if you want one, is booked on the day. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the kiln is
@@ -11,11 +11,19 @@ Nanfeng Ancient Kiln, 南风古灶, is a dragon kiln in Shiwan, Chancheng, Fosha
 
 A dragon kiln is a long brick tunnel climbing a slope. Fire enters at the lower mouth. Heat travels up the chamber. The Nanfeng kiln faces south, which is the usual explanation of the name: the south wind feeds the fire. The kiln is about 34 metres long. You walk beside it and above it. You do not treat it as a sculpture in a courtyard.
 
+![The sloping brick body and fireboxes of the Nanfeng dragon kiln in Foshan](/photos/nanfeng-kiln-body.jpg)
+
+Dragon kiln and fireboxes, Nanfeng, Foshan · Yumeto, CC BY-SA 4.0
+
 Gao Kiln, 高灶, stands in the same protected group. Both were listed as major national heritage sites in 2001. The visit is the pair, the old workshops, and the lanes of the kiln town.
 
 ## What you actually see
 
 Start at the fireboxes and the kiln body. The side holes are where fuel was fed. The slope is the technology. Then walk the lanes: old workshops, walls built of discarded jars, and the Shiwan figurines the town is known for. Those figurines are the same craft that sits on the roof ridges of [Zumiao](/guides/zumiao/). Seeing both in one Foshan stay is the point of the pairing. Seeing both in one rushed morning is how neither gets an hour.
+
+![A Shiwan ceramic figure displayed at Nanfeng Kiln in Foshan](/photos/nanfeng-figurine.jpg)
+
+Shiwan figurine, Nanfeng Kiln, Foshan · xiquinhosilva, CC BY 2.0
 
 The kiln is not fired for visitors on a timetable a blog can print. Some days the chambers are simply there. If a firing is what you came for, check the scenic area's own notice the week you go.
 

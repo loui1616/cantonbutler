@@ -2,7 +2,7 @@
 title: "Temple of the Six Banyan Trees, Guangzhou"
 description: "The Temple of the Six Banyan Trees, Liurong Temple, is a working Buddhist temple in Yuexiu. The Flower Pagoda is the landmark. Guangxiao Temple is a short walk away. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the temple is
@@ -11,9 +11,17 @@ The Temple of the Six Banyan Trees, 六榕寺, also called Liurong Temple, is a 
 
 The Flower Pagoda, 花塔, is the landmark: a tall brick pagoda with painted eaves, visible above the old streets. Climbing is not always open. The courtyard, the halls, and the pagoda overhead are the visit even when the stair is closed.
 
+![Banyan trees and the stone courtyard of the Temple of the Six Banyan Trees, Guangzhou](/photos/six-banyans-courtyard.jpg)
+
+Courtyard, Temple of the Six Banyan Trees, Guangzhou · Deepak-nsk, CC0
+
 ## Guangxiao, a short walk away
 
 Guangxiao Temple, 光孝寺, stands a short walk west. A local saying puts it older than the city: before there was Guangzhou, there was Guangxiao. The grounds are associated with the Chan patriarch Huineng, and a hair pagoda in the courtyard marks the traditional site of his tonsure. It is a working temple. Dress for a temple. Keep voices down near the halls.
+
+![A hall and courtyard at Guangxiao Temple, Guangzhou](/photos/guangxiao-temple.jpg)
+
+Guangxiao Temple, Guangzhou · Windmemories, CC BY-SA 4.0
 
 The two temples make one Yuexiu morning. Yuexiu Park, the Five Rams statue, and Zhenhai Tower are the hill above the same district if the legs still want a walk. They are optional. The temples are the reason for the morning.
 

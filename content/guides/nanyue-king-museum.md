@@ -2,7 +2,7 @@
 title: "The Nanyue King Museum in Guangzhou"
 description: "The Nanyue King Museum is the tomb of a king buried more than two thousand years ago, found unrobbed under a hill in central Guangzhou in 1983. Its jade burial suit and gold seal are the treasures. Two hours. A host works in Guangzhou."
 category: "Historic places"
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 ## A kingdom at the edge of the empire
@@ -15,6 +15,10 @@ The second king, Zhao Mo, was the founder's grandson. He was buried around 120 B
 
 More than a thousand sets of objects came out of it, over ten thousand pieces: bronze, iron, pottery, jade, gold, and silver.
 
+![The stone chambers of the Nanyue king's tomb in Guangzhou, seen from above](/photos/nanyue-tomb.jpg)
+
+Tomb chambers, Nanyue King Museum, Guangzhou · Pubuhan, CC BY-SA 2.5
+
 ## What to look for
 
 - **The jade burial suit.** The king was sewn into a suit of 2,291 jade plaques, joined with silk thread. It is the only suit of its kind found. The others are joined with gold or silver wire.
@@ -23,11 +27,19 @@ More than a thousand sets of objects came out of it, over ten thousand pieces: b
 - **The Persian silver box and the African ivory.** They show that the city was trading by sea two thousand years ago.
 - **The tomb itself**, left where it was found. You look down into chambers lined with red sandstone blocks.
 
+![The jade burial suit of Zhao Mo, king of Nanyue, displayed in the Guangzhou museum](/photos/nanyue-jade-suit.jpg)
+
+Jade burial suit of Zhao Mo, Nanyue King Museum, Guangzhou · Gary Todd, CC0
+
 ## Two sites, two kilometers apart
 
 The museum has two parts. The tomb site on Jiefang North Road holds everything above.
 
 The palace site, near [Beijing Road](/guides/beijing-road/), is where the kings lived. It was excavated in 1995 and 1997. What survives is a garden of the palace: a large stone pool, and a winding stone channel that carried water through it. It is among the earliest royal gardens found in China. Above it lie the foundations of palace buildings from dynasty after dynasty, down to the Qing.
+
+![The winding stone water channel of the Nanyue palace garden in Guangzhou](/photos/nanyue-palace-channel.jpg)
+
+Winding stone channel, Nanyue palace site, Guangzhou · 古海岸遗址, CC BY-SA 4.0
 
 A third piece lies under a shopping mall. A wooden water gate of the same age was found in 2000 beneath Guangming Plaza on Xihu Road. It is shown in the basement there.
 

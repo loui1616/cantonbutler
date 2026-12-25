@@ -2,7 +2,7 @@
 title: "Nantou Ancient City, Shenzhen"
 description: "Nantou is the old quarter in Nanshan, inside modern Shenzhen. Restored lanes, small museums, and people who still live there. Entry to the quarter is free. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What Nantou is
@@ -15,7 +15,15 @@ The paint is new. The lanes are still lived in. That combination is the visit: l
 
 Enter by the restored gate. The main lane is laid out as a timeline of what stood here: commandery, garrison, markets, and then the megacity. Read a few plaques. Do not try to collect every one.
 
+![A restored gate opening onto a lived-in lane in Nantou Ancient City, Shenzhen](/photos/nantou-lane.jpg)
+
+Lane gate, Nantou Ancient City, Shenzhen · BMSBridge, CC BY-SA 4.0
+
 Small museums sit in old buildings along the lanes. Most labels are in Chinese. The rooms are short. Together they explain why Shenzhen talks about itself as a young city and still keeps this quarter.
+
+![The entrance of the Nantou Ancient City Museum in Shenzhen](/photos/nantou-museum.jpg)
+
+Nantou Ancient City Museum, Shenzhen · Mx. Granger, CC0
 
 The side lanes are the real walk. Residents still live here. Stay on the public lanes. Do not treat a doorway as an exhibit.
 
