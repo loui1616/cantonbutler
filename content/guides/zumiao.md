@@ -2,7 +2,7 @@
 title: "Zumiao, the Ancestral Temple in Foshan"
 description: "Zumiao is the temple compound at 21 Zumiao Road, in Chancheng. The visit is the halls, the roof ridges, Wanfutai, and whichever memorial rooms are open that week. Lion dance belongs to this place. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the compound is
@@ -17,7 +17,19 @@ The [ancestral halls](/guides/ancestral-halls/) page sets Zumiao beside the Chen
 
 The thing people miss is the roof. The ridges carry Shiwan ceramic figures: opera scenes, generals, and court groups, fired in the ceramics town covered on the [Nanfeng kiln](/guides/nanfeng-kiln/) page. You read the building from the roof downward. Pick one ridge, follow one scene across, and only then go inside.
 
+![Ceramic figures crowded along a roof ridge at the Foshan Ancestral Temple](/photos/zumiao-ridges.jpg)
+
+Roof ridge, Ancestral Temple, Foshan · Eduardo M. C., CC BY 2.0
+
 The halls themselves are timber, brick, and stone. The main hall still holds the cult of Beidi. Give the compound a proper hour even if no performance is on. A courtyard photograph is not the visit.
+
+![The main hall of the Foshan Ancestral Temple, with ceramic figures along the roof](/photos/zumiao-hall.jpg)
+
+Main hall, Ancestral Temple, Foshan · Yumeto, CC BY-SA 4.0
+
+![The seated figure of Beidi in the main hall of the Foshan Ancestral Temple](/photos/zumiao-beidi.jpg)
+
+Beidi in the main hall, Ancestral Temple, Foshan · Yumeto, CC BY-SA 4.0
 
 ## Wanfutai
 
@@ -33,6 +45,10 @@ Two modern memorial halls sit on the same grounds and are why many foreign itine
 Both halls opened in 2001. Exhibition rooms close for works. Wong Fei-hung Memorial Hall has been closed for works since 26 May 2026, and a reopening date is not printed here. A lion dance on the day does not prove that every hall is open. Check the museum's own notice the week you go.
 
 The [lion dance](/experiences/foshan/lion-dance/) is the performance attached to this compound. Classes in Wing Chun, if you want them, are arranged ahead. This page does not name a school and does not promise a class.
+
+![A southern lion dance in the courtyard of the Wong Fei-hung Memorial Hall, Foshan](/photos/lion-dance.jpg)
+
+Lion dance, Wong Fei-hung Memorial Hall, Foshan · 钉钉, CC BY-SA 4.0
 
 ## Tickets, hours, and the street outside
 

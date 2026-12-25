@@ -9,25 +9,25 @@ updated: "2026-12-25"
 
 The Lianzhou underground river, 连州地下河, is a show cave in Lianzhou, in the north of Qingyuan. The visit starts at the cave mouth. A stair goes down into the rock. Visitors then walk dry upper galleries under stalactites, cross stone bridges, and take a boat on the river at the lowest level. It is a managed cave, not a wild caving trip.
 
-![The cave mouth and stair at the Lianzhou underground river](/photos/lianzhou-mouth.jpg)
-
-Cave mouth, Lianzhou · drnan tu, CC BY-SA 2.0, cropped
-
 The cave keeps a cool, steady temperature. Bring a layer even in summer. The paths can be wet. Wear shoes with grip. A visit is commonly an hour and a half to two hours. The rock is lit in colours, and the underground water takes the same light. Some visitors like that. Others do not.
 
-![Orange-lit rimstone pools inside the Lianzhou underground river](/photos/lianzhou-pools.jpg)
+![A tall lit formation and a small waterfall reflected in underground water in the Lianzhou cave](/photos/lianzhou-chamber.jpg)
 
-Rimstone pools, Lianzhou underground river · drnan tu, CC BY-SA 2.0, cropped
+Lit chamber, Lianzhou underground river · Canton Butler
 
-The walking route stays on built paths and bridges. The boat is the last stretch, on the river at the bottom of the cave. It is a group boat on a managed route. This is not a glass-bottom kayak trip.
+One named stop on the walking route is 地心之门, the Gate to the Earth's Core. The name is projected in blue on the rock.
 
-![A lit stone bridge inside the Lianzhou underground river](/photos/lianzhou-bridge.jpg)
+![Blue characters reading 地心之门 projected on a rock wall in the Lianzhou cave](/photos/lianzhou-gate.jpg)
 
-Cave bridge, Lianzhou underground river · drnan tu, CC BY-SA 2.0, cropped
+地心之门, Lianzhou underground river · Canton Butler
 
-![A stalagmite column lit in blue, pink, and red inside the Lianzhou underground river](/photos/lianzhou-column.jpg)
+The walking route stays on built paths and bridges. Flowstone and columns take the same coloured light.
 
-Lit column, Lianzhou underground river · drnan tu, CC BY-SA 2.0, cropped
+![Flowstone lit in blue, green, and yellow inside the Lianzhou cave](/photos/lianzhou-flowstone.jpg)
+
+Lit flowstone, Lianzhou underground river · Canton Butler
+
+The boat is the last stretch, on the river at the bottom of the cave. It is a group boat on a managed route. This is not a glass-bottom kayak trip.
 
 Tickets and hours change. Confirm them the week you go. This page does not print a fare.
 

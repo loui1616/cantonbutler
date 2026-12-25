@@ -2,7 +2,7 @@
 title: "Shamian Island, Guangzhou"
 description: "Shamian is a small island on the Pearl River in Liwan, with banyan streets and the old concession buildings. The walk is free. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the island is
@@ -17,7 +17,19 @@ The hosted hour is [Shamian on foot](/experiences/guangzhou/shamian/). This page
 
 One street faces the river. The other faces the old city. The canopy covers both. Many buildings carry a plaque with the former use: a bank, a consulate, a customs house. Read a few of them. Do not try to enter every door.
 
+![A pale concession facade under the trees on Shamian Island, Guangzhou](/photos/shamian-facade.jpg)
+
+Concession facade, Shamian, Guangzhou · Bernardmarianovella, CC BY-SA 3.0
+
+![A plaque on Shamian Street recording the former Chartered Bank building](/photos/shamian-plaque.jpg)
+
+Building plaque, Shamian, Guangzhou · Gzdavidwong, CC BY-SA 3.0
+
 Two churches survive on the island, a reminder that the concession was also a religious quarter. Weekend afternoons often bring wedding parties with photographers. That is ordinary Guangzhou use of the island, not a performance staged for visitors.
+
+![Our Lady of Lourdes Chapel on Shamian Island, Guangzhou](/photos/shamian-chapel.jpg)
+
+Our Lady of Lourdes Chapel, Shamian, Guangzhou · JULIANISME, CC BY-SA 4.0
 
 The river side faces west. Late afternoon light on the old facades is the reason many people stay. Midday in summer is the poor hour.
 

@@ -2,7 +2,7 @@
 title: "Eating in Shenzhen"
 description: "Shenzhen eats Cantonese food and the food of everyone who moved there. Oysters from Shajing, roast pigeon from Guangming, coconut chicken, and Chaoshan beef are the local names. No ranked list of restaurants."
 category: "Food"
-updated: "2026-12-22"
+updated: "2026-12-25"
 ---
 
 ## A city of arrivals
@@ -16,7 +16,17 @@ So the rule for a short visit is not to hunt a "Shenzhen restaurant". It is to e
 - **Shajing oysters**, 沙井蚝. Shajing, in Bao'an, has grown oysters since at least the Song, and claims to be one of the oldest places on earth to farm them. They are eaten grilled with garlic, steamed, or dried. An oyster festival has been held there each winter since 2004.
 - **Guangming roast pigeon**, 光明乳鸽. Guangming began as a state farm in 1958. A pigeon farm set up with a Hong Kong partner in 1982 first supplied Hong Kong, and the guesthouse on the farm then turned the bird into a roast dish. It is crisp-skinned and small, and ordered by the bird.
 - **Coconut chicken**, 椰子鸡. The account usually told puts its start in the 1990s, near the Wenjindu crossing in Luohu, where a cook from Hainan simmered Wenchang chicken in fresh coconut water. It is a hotpot: chicken and coconut in the pot, a small dish of ginger and lime for dipping, and vegetables added after. It is the taste of the new city.
+
+![Coconut chicken soup with chicken and coconut pieces in the pot](/photos/coconut-chicken.jpg)
+
+Coconut chicken soup · Jpatokal, CC BY-SA 4.0
+
 - **Chaoshan beef hotpot**, 潮汕牛肉火锅. Thin cuts of beef, dropped in a clear broth for a few seconds. It is not Shenzhen's own, but Shenzhen has very good ones. The detail is on [Shantou beef hotpot](/guides/shantou-beef-hotpot/).
+
+![Chaoshan beef hotpot cuts laid out around the pot](/photos/shantou-hotpot.jpg)
+
+Chaoshan beef hotpot · Clarayyt, CC BY-SA 4.0
+
 - **Morning tea**. It exists in Shenzhen, and it is weaker than Guangzhou's. If morning tea is the point of the trip, take it in Guangzhou, on [yum cha](/experiences/guangzhou/yum-cha/).
 
 ## Where, without a list

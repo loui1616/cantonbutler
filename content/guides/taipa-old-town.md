@@ -2,7 +2,7 @@
 title: "Taipa Old Town, Macau"
 description: "Taipa Old Town is the village quarter on Taipa, beside Cotai. Rua do Cunha, the Taipa Houses, and Pak Tai Temple make a short walk. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-20"
+updated: "2026-12-25"
 ---
 
 ## What Taipa is
@@ -15,9 +15,17 @@ The [historic center](/guides/macau-historic-centre/) on the peninsula is the mo
 
 Rua do Cunha is the snack street. You can cross it in a few minutes if you do not stop. Almond cookies, egg tarts, jerky, and souvenir boxes fill the counters. Half the street is chain retail. Weekends are a slow crush. A weekday late afternoon is a gentler street. Ask the price at the counter. This page does not print one.
 
+![Shopfronts and walkers along Rua do Cunha in Taipa, Macau](/photos/rua-do-cunha.jpg)
+
+Rua do Cunha, Taipa, Macau · LN9267, CC BY-SA 4.0
+
 The Taipa Houses are the mint-green villas on the old seafront, commonly dated to 1921. Some rooms hold small exhibitions. Hours end in the early evening. Confirm them before you go. Come for the color and the wetland in front. Do not come expecting a large museum.
 
 Pak Tai Temple stands north of the main street. It is a small temple raised by the fishing community. Entry is free. Keep the visit quiet.
+
+![Pak Tai Temple in Taipa, Macau, with wet paving in front](/photos/pak-tai-taipa.jpg)
+
+Pak Tai Temple, Taipa, Macau · Yumeto, CC BY-SA 4.0
 
 ## How the two hours go
 

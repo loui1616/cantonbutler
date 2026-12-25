@@ -2,12 +2,16 @@
 title: "Double-skin milk in Shunde"
 description: "Double-skin milk, 双皮奶, is a Shunde dessert from Daliang. This page is the dish, the two shops people look for, and how the trip sits beside a Foshan day. It is a guide, not a hosted day."
 category: "Food"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the bowl is
 
 Double-skin milk is a steamed milk custard. The name is literal. A skin forms on the milk, the milk is poured out from under it, the milk is mixed with egg white and sugar and returned under that skin, and steaming raises a second skin. Two skins, one bowl.
+
+![A bowl of double-skin milk with the skin lifted on a spoon](/photos/double-skin-milk.jpg)
+
+Double-skin milk · 钉钉, CC BY-SA 4.0
 
 The milk traditionally used in Shunde is water-buffalo milk. It carries more fat than ordinary cow's milk, which is why the skin holds and the custard sets without flour or gelatin. The dessert is associated with Daliang, in Shunde. Shunde is a district of Foshan. It is not a neighborhood of the Ancestral Temple.
 
@@ -23,6 +27,10 @@ The method is the reason the bowl exists.
 - The bowl is steamed. A second skin forms. The custard underneath should stay soft.
 
 Shops now make variations: red beans, lotus seeds, coconut, and chilled bowls. The plain bowl is still the one to order first.
+
+![A bowl of double-skin milk topped with red beans](/photos/double-skin-red-bean.jpg)
+
+Double-skin milk with red beans · ZhengZhou, CC BY-SA 4.0
 
 ## Where people go
 

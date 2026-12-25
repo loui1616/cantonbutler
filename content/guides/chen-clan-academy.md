@@ -2,7 +2,7 @@
 title: "Chen Clan Ancestral Hall, Guangzhou"
 description: "The Chen Clan Ancestral Hall in Liwan is the Guangdong Folk Art Museum. The visit is the roof ridges, the carved halls, and a proper hour inside. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the building is
@@ -15,7 +15,15 @@ The [ancestral halls](/guides/ancestral-halls/) page sets this hall beside Zumia
 
 The famous part is the roof: Shiwan ceramic figures crowded along the ridges, opera scenes and court groups fired in the same workshop tradition as the [Nanfeng kiln](/guides/nanfeng-kiln/). Look up before you go in.
 
+![Ceramic figures along the roof ridge of the Chen Clan Ancestral Hall in Guangzhou](/photos/chen-ridges.jpg)
+
+Roof ridge, Chen Clan Ancestral Hall, Guangzhou · Yumeto, CC BY-SA 4.0
+
 Inside, the same crafts sit at eye level. Wood screens carry carved scenes. Brick and stone carry others. Plaster figures curl around the gables. Stand close to one panel and follow the scene across. A courtyard photograph is not the visit.
+
+![A carved stone panel of figures and halls at the Chen Clan Ancestral Hall in Guangzhou](/photos/chen-carving.jpg)
+
+Stone carving, Chen Clan Ancestral Hall, Guangzhou · Chinatravelsavvy, CC BY-SA 3.0
 
 The halls also hold the museum displays of Lingnan craft. Give the building a proper hour. It is a poor stop between two taxi rides.
 
