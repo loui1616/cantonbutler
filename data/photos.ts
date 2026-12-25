@@ -665,6 +665,48 @@ export const photos = {
     credit: "LN9267, CC BY-SA 4.0",
     href: "https://commons.wikimedia.org/wiki/File:Capela_de_Nossa_Senhora_da_Guia_and_Macau_Guia_Lighthouse_22-02-2023(1).jpg",
   },
+  lianzhouWater: {
+    src: "/photos/lianzhou-water.jpg",
+    alt: "Colored lights reflected in the underground water of the Lianzhou cave",
+    place: "Lianzhou underground river",
+    credit: "drnan tu, CC BY-SA 2.0, cropped",
+    href: "https://www.flickr.com/photos/drnantu/7975387298/",
+  },
+  lianzhouMouth: {
+    src: "/photos/lianzhou-mouth.jpg",
+    alt: "The cave mouth and stair at the Lianzhou underground river",
+    place: "Lianzhou underground river",
+    credit: "drnan tu, CC BY-SA 2.0, cropped",
+    href: "https://www.flickr.com/photos/drnantu/7975387095/",
+  },
+  lianzhouPools: {
+    src: "/photos/lianzhou-pools.jpg",
+    alt: "Orange-lit rimstone pools inside the Lianzhou underground river",
+    place: "Lianzhou underground river",
+    credit: "drnan tu, CC BY-SA 2.0, cropped",
+    href: "https://www.flickr.com/photos/drnantu/7975386461/",
+  },
+  lianzhouBridge: {
+    src: "/photos/lianzhou-bridge.jpg",
+    alt: "A lit stone bridge inside the Lianzhou underground river",
+    place: "Lianzhou underground river",
+    credit: "drnan tu, CC BY-SA 2.0, cropped",
+    href: "https://www.flickr.com/photos/drnantu/7975386605/",
+  },
+  lianzhouColumn: {
+    src: "/photos/lianzhou-column.jpg",
+    alt: "A stalagmite column lit in blue, pink, and red inside the Lianzhou underground river",
+    place: "Lianzhou underground river",
+    credit: "drnan tu, CC BY-SA 2.0, cropped",
+    href: "https://www.flickr.com/photos/drnantu/7975387422/",
+  },
+  porkChopBun: {
+    src: "/photos/pork-chop-bun.jpg",
+    alt: "A pork chop bun and an iced milk tea on a cafe table in Macau",
+    place: "Pork chop bun, Macau",
+    credit: "K.Y.K.Z.K., CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Pork_chop_bun_with_ice_milk_tea.jpg",
+  },
 } as const satisfies Record<string, Photo>;
 
 export const photoCredits = Object.values(photos);
@@ -741,6 +783,7 @@ const guidePhotos: Record<string, Photo> = {
   qingyuan: photos.qingyuan,
   "yingxi-peak-forest": photos.yingxi,
   "qingyuan-gulong-gorge": photos.gulong,
+  "lianzhou-underground-river": photos.lianzhouWater,
   shaoguan: photos.shaoguan,
   "danxia-mountain": photos.danxia,
   "nanhua-temple": photos.nanhua,

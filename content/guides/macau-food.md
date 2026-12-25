@@ -2,7 +2,7 @@
 title: "Eating in Macau"
 description: "Macau eats Cantonese food and a Macanese table. Portuguese egg tarts, pork-chop buns, and the peninsula dinner are different meals. A guide is not a hosted day."
 category: "Food"
-updated: "2026-12-20"
+updated: "2026-12-25"
 ---
 
 ## Two menus, not one
@@ -18,6 +18,12 @@ A hosted Macau day stays in Macau. It does not continue into Zhuhai.
 The Portuguese egg tart, 葡式蛋挞, is the one with the blistered top. It is a Macau tart, related to the Lisbon pastry and not the same as a Guangzhou egg tart. Eat it warm. A famous shop with a cold tart is a worse buy than an unknown counter with a warm one.
 
 The pork-chop bun, 猪扒包, is a fried pork chop in a small local bun. Eat it standing, while it is hot. Taipa is the usual place people look for it.
+
+![A pork chop bun and an iced milk tea on a cafe table in Macau](/photos/pork-chop-bun.jpg)
+
+Pork chop bun and iced milk tea, Macau · K.Y.K.Z.K., CC BY-SA 4.0
+
+A bun and a tart are snacks, not the day's meal. The Macanese dinner is a sit-down table, and it is the meal to book.
 
 Almond cookies and jerky are the souvenir sweets, especially on Rua do Cunha in [Taipa](/guides/taipa-old-town/). Sample, then buy what you actually finished.
 

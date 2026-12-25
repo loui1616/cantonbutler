@@ -4,7 +4,7 @@ description: "Things to do in Shenzhen: Huaqiangbei, Nantou, Dafen, Dapeng, OCT-
 city: "Shenzhen"
 region: "Guangdong"
 hosted: "yes"
-updated: "2026-12-22"
+updated: "2026-12-25"
 ---
 
 Shenzhen is a longer day. The high-speed train from Guangzhou is part of the plan. Until 1979 this was Bao'an County. It became China's first Special Economic Zone in 1980, and it is now a city of design, electronics, and a coastline that runs east toward Dapeng. Hong Kong is outside the service area. The crossing is a plan, and the city on the other side is not a hosted day. A guide is not a hosted day.
@@ -27,11 +27,13 @@ Nantou is the old quarter in Nanshan. Dapeng is the walled garrison on the easte
 
 ## Food
 
-Shenzhen eats Cantonese food and the cuisines of the people who moved here. Chaoshan beef hotpot is the regional meal after morning tea in Guangzhou. The Chaoshan cities themselves are [Chaozhou](/guides/chaozhou/) and [Shantou](/guides/shantou/), and they are not a Shenzhen afternoon.
+Shenzhen eats Cantonese food and the cuisines of the people who moved here. Chaoshan beef hotpot is the regional meal after morning tea in Guangzhou. The Chaoshan cities themselves are Chaozhou and Shantou, and they are not a Shenzhen afternoon.
 
 - [Eating in Canton](/guides/guangzhou-food/)
 - [Eating in Shenzhen](/guides/shenzhen-food/)
 - [Shantou beef hotpot](/guides/shantou-beef-hotpot/)
+- [Chaozhou](/guides/chaozhou/)
+- [Shantou](/guides/shantou/)
 
 ## Culture
 

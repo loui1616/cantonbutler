@@ -2,7 +2,7 @@
 title: "Macau's historic center on foot"
 description: "The Historic Centre of Macau is a walked morning on the peninsula: Senado Square, the Ruins of St. Paul's, Monte Fort, and the old streets. Most stops are free. A guide is not a hosted day."
 category: "Historic places"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 
 ## What the center is
@@ -19,11 +19,25 @@ St. Dominic's Church stands a short walk north. It is a working church. Hours an
 
 The Ruins of St. Paul's are the facade and the granite stair. Fire left the front of the church. The carving mixes European, Chinese, and Japanese motifs. Climb if your legs agree. Then turn around: the old stone in front, the newer towers behind, is the view that explains Macau.
 
+![The Ruins of St. Paul's above the staircase in Macau](/photos/macau.jpg)
+
+Ruins of St. Paul's, Macau · GG001213, CC0
+
 Monte Fort sits behind the ruins. The ramparts are a free viewpoint. The Macau Museum inside has had closures. Confirm whether it is open before you plan the visit around it.
 
 Walk south through the older parish streets toward A-Ma Temple, at the Barra end of the peninsula. The temple is the older Chinese stop on this route. Dress for a temple. Hours change.
 
+![The stone gate of A-Ma Temple in Macau](/photos/ama-temple.jpg)
+
+A-Ma Temple, Macau · Diego Delso, delso.photo, CC BY-SA 3.0
+
 Guia Hill and the lighthouse, and Mandarin's House, are worth adding if the morning is still easy. They are optional. The square, the ruins, and the fort are the core.
+
+![The Guia lighthouse and chapel on Guia Hill, Macau](/photos/guia-lighthouse.jpg)
+
+Guia lighthouse, Macau · LN9267, CC BY-SA 4.0
+
+The lighthouse is the optional climb. Add it only if the square, the ruins, and the fort are already done and the legs still agree.
 
 ## Honest limits
 

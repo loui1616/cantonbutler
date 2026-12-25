@@ -2,7 +2,7 @@
 title: "Eating in Canton"
 description: "Eating in Canton is morning tea, a plain lunch, and a dinner you either book or leave alone. This page is the Guangzhou table: what to plan, what to order, and where the longer notes now live."
 category: "Food"
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 ## How the day of meals works
@@ -35,6 +35,16 @@ Names worth knowing, because the English on a picture menu is unreliable:
 - Cheung fun, 肠粉. A rice-noodle roll, also a breakfast on its own.
 - Feng zhao, 凤爪. Chicken feet. Skip them if you want. Do not order them by accident from a photo.
 
+![Har gow shrimp dumplings in a bamboo steamer](/photos/har-gow.jpg)
+
+Har gow, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
+![Prawn siu mai in a bamboo steamer](/photos/siu-mai.jpg)
+
+Siu mai, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
+A first order does not need the whole list. Har gow, siu mai, and one rice-noodle roll are enough to learn the table. The room, the tea charge, and the bill are on [yum cha for first-timers](/guides/yum-cha-guide/).
+
 ## The rest of the Cantonese table
 
 Lunch and dinner are rice, vegetables, a roast, and a steamed thing, not a second round of dumplings. A simple meal is white-cut chicken, 白切鸡, a green vegetable, rice, and soup. A more serious one adds roast goose, 烧鹅, or char siu, 叉烧, a steamed fish, 清蒸鱼, and a noodle.
@@ -47,6 +57,20 @@ Dishes you will actually see:
 - Clay-pot rice, 煲仔饭, is lunch. It takes time because the crust has to form. Order it when you sit.
 - Double-skin milk, 双皮奶, and ginger milk curd, 姜撞奶, are desserts. Shunde is the district these are associated with. The bowl itself is on [double-skin milk in Shunde](/guides/shunde-double-skin-milk/).
 - Sweet soups, 糖水, are the late bowl. They are not Western puddings.
+
+![White-cut chicken with greens in a light broth](/photos/white-cut-chicken.jpg)
+
+White-cut chicken with greens and a light broth · Sjschen, CC BY-SA 3.0
+
+![Sliced roast goose with a bowl of sauce](/photos/roast-goose.jpg)
+
+Roast goose, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
+![A whole steamed fish with ginger, scallion, and sauce](/photos/steamed-fish.jpg)
+
+Steamed fish, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
+These are the dishes a plain Cantonese meal is built from. Two people do not need all of them. The order for the table is on [a Cantonese dinner](/guides/cantonese-dinner/).
 
 Season matters. In [summer](/guides/climate/) people still eat hot soup, and they also want bitter melon and a cold herbal tea, 凉茶, which is bitter on purpose. Around Lunar New Year many family rooms close. Do not fly in for a specific dish during the public holiday without a reservation you already hold.
 

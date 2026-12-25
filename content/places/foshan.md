@@ -4,7 +4,7 @@ description: "Things to do in Foshan: Zumiao, lion dance, Liangyuan, the Nanfeng
 city: "Foshan"
 region: "Guangdong"
 hosted: "yes"
-updated: "2026-12-21"
+updated: "2026-12-25"
 ---
 
 Foshan is the day most visitors miss, about half an hour from Guangzhou by high-speed rail, or a longer ride on the Guangfo metro. Chancheng is the old city: Zumiao, Liangyuan, and the kiln in Shiwan. Nanhai holds Qiandeng Lake and Xiqiao. Shunde is the food district, a long ride from the temple. UNESCO named Shunde a City of Gastronomy in 2014. The southern lion dance is the tradition this city is known for. A guide is not a hosted day.

@@ -2,7 +2,7 @@
 title: "Eating in Shunde"
 description: "Shunde is the food district of Foshan. Double-skin milk, steamed fish, private kitchens, and a table that rewards a booking. Go when the meal is the reason. A guide is not a hosted day."
 category: "Food"
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 ## Why Shunde is a separate meal
@@ -17,9 +17,19 @@ UNESCO named Shunde a Creative City of Gastronomy in 2014. That title is about t
 
 Double-skin milk, 双皮奶, is the dessert visitors ask for by name. The method and the two Daliang shop names people look for are on [double-skin milk in Shunde](/guides/shunde-double-skin-milk/).
 
+![A bowl of double-skin milk with the skin lifted on a spoon](/photos/double-skin-milk.jpg)
+
+Double-skin milk · 钉钉, CC BY-SA 4.0
+
 Fried milk, 炒牛奶, is the same milk cooked into pale curds, often with shrimp. It is a different dish from the steamed bowl. Ginger milk curd, 姜撞奶, is the other milk dessert on the same kind of menu.
 
 Steamed fish is the serious lunch or dinner: a fresh fish, cooked simply, so the flesh stays the point. Some rooms steam thin slices and then cook the broth into congee. Order the fish by the fish. Ask the weight before it is cooked.
+
+![A whole steamed fish with ginger, scallion, and sauce](/photos/steamed-fish.jpg)
+
+Steamed fish, Guangzhou · MeiOLA 2290 WMENSZ, CC0
+
+The fish in this photograph was cooked in Guangzhou. The Shunde meal is the same idea: a whole fish, steamed, with the flesh left as the point. Ask the weight and the price before the kitchen starts.
 
 Clay-pot rice, 煲仔饭, is a rice meal with a crust. It takes time. Order it when you sit.
 

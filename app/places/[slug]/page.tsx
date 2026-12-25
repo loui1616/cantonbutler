@@ -24,6 +24,18 @@ const cityGalleries: Record<string, { photo: Photo; href: string; label: string 
     { photo: photos.guiaLighthouse, href: "/guides/macau-in-one-day/", label: "Guia lighthouse" },
     { photo: photos.taipa, href: "/guides/taipa-old-town/", label: "Taipa Houses" },
   ],
+  foshan: [
+    { photo: photos.zumiao, href: "/guides/zumiao/", label: "Zumiao" },
+    { photo: photos.liangyuan, href: "/guides/liangyuan-garden/", label: "Liangyuan" },
+    { photo: photos.kiln, href: "/guides/nanfeng-kiln/", label: "Nanfeng kiln" },
+    { photo: photos.lionDance, href: "/experiences/foshan/lion-dance/", label: "Lion dance" },
+  ],
+  shenzhen: [
+    { photo: photos.huaqiangbei, href: "/guides/huaqiangbei/", label: "Huaqiangbei" },
+    { photo: photos.nantou, href: "/guides/nantou-ancient-city/", label: "Nantou" },
+    { photo: photos.dafen, href: "/guides/dafen-oil-painting-village/", label: "Dafen" },
+    { photo: photos.shenzhenBay, href: "/guides/shenzhen-bay/", label: "Shenzhen Bay" },
+  ],
 };
 
 export function generateStaticParams() {
